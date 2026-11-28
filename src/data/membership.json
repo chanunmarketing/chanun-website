@@ -35,78 +35,78 @@
       "threshold_th": "เริ่มต้นทันทีเมื่อสมัคร",
       "threshold_en": "From the day you join",
       "desc_th": "จุดเริ่มต้นของการดูแลกับเรา",
-      "desc_en": "Where attentive care begins",
+      "desc_en": "Where your skin journey begins",
       "privileges_th": [
-        "สะสมดาวทุก 5,000 บาท",
-        "ใช้ดาวรับสิทธิ์พิเศษได้ทันทีที่มีดาว",
+        "สะสมดาวทุก 5,000 บาท ใช้ดาวรับสิทธิ์ได้ทันทีที่มีดาว",
         "ของขวัญต้อนรับสมาชิกใหม่ และของขวัญเดือนเกิด",
+        "รับสิทธิ์ A Private Invitation",
         "ราคาสมาชิกสำหรับ Seasonal Wellness"
       ],
       "privileges_en": [
-        "One star for every 5,000 THB",
-        "Use stars for privileges as soon as you have them",
+        "One star for every 5,000 THB, ready to use as soon as you have it",
         "A welcome gift and a birthday-month gift",
+        "Access to A Private Invitation",
         "Member pricing for Seasonal Wellness"
       ]
     },
     {
       "name": "SIGNATURE",
       "color": "#9B918D",
-      "threshold_th": "ยอดใช้บริการ 12 เดือน 50,000 บาท (10 ดาว)",
-      "threshold_en": "50,000 THB in 12 months (10 stars)",
+      "threshold_th": "ยอดใช้บริการ 12 เดือน 80,000 บาท (16 ดาว)",
+      "threshold_en": "80,000 THB in 12 months (16 stars)",
       "desc_th": "สิทธิ์ที่มากขึ้นสำหรับคนที่ดูแลตัวเองกับเราสม่ำเสมอ",
-      "desc_en": "Beauty with a signature of your own",
+      "desc_en": "Beauty, signed by you",
       "privileges_th": [
-        "ราคาสมาชิกสำหรับบริการเครื่อง IV เลเซอร์ และพลาสม่า",
-        "รู้ข่าว Edition ใหม่ก่อน 24 ชั่วโมง และจองคิวก่อน",
+        "ราคาสมาชิกทั้งบริการและสินค้า",
         "ของขวัญเมื่อเลื่อนระดับ และของขวัญเดือนเกิด",
+        "รับสิทธิ์ A Private Invitation",
         "ใช้ดาวรับสิทธิ์ Seasonal Wellness"
       ],
       "privileges_en": [
-        "Member pricing on devices, IV, laser and plasma",
-        "Hear about new Editions 24 hours early, with priority booking",
+        "Member pricing on treatments and products",
         "A gift when you reach the tier, and a birthday-month gift",
+        "Access to A Private Invitation",
         "Use stars for Seasonal Wellness"
       ]
     },
     {
       "name": "PRESTIGE",
       "color": "#182E56",
-      "threshold_th": "ยอดใช้บริการ 12 เดือน 100,000 บาท (20 ดาว)",
-      "threshold_en": "100,000 THB in 12 months (20 stars)",
+      "threshold_th": "ยอดใช้บริการ 12 เดือน 150,000 บาท (30 ดาว)",
+      "threshold_en": "150,000 THB in 12 months (30 stars)",
       "desc_th": "การดูแลที่ปรับให้เข้ากับคุณมากขึ้นในทุกนัด",
-      "desc_en": "Care designed around you",
+      "desc_en": "Care, tailored to you",
       "privileges_th": [
-        "ราคาสมาชิกระดับสูงขึ้น ทั้งบริการรายครั้งและคอร์ส",
-        "สิทธิ์พิเศษเพิ่มเติมปีละ 2 ครั้ง และ Priority booking",
-        "วางแผนผิวรายปีกับแพทย์ ปีละ 2 ครั้ง",
+        "ราคาสมาชิกระดับสูงขึ้น ทั้งบริการและสินค้า",
+        "วางแผนผิวและสุขภาพรายปีกับคุณหมอ ปีละ 2 ครั้ง",
+        "ร่วม Private Member Event และรับของขวัญตามเทศกาล",
         "Seasonal Wellness และ Wellness Check ประจำปี"
       ],
       "privileges_en": [
-        "Higher member pricing on single treatments and courses",
-        "Two extra privileges a year, with priority booking",
-        "A yearly skin plan with your doctor, twice a year",
+        "Higher member pricing on treatments and products",
+        "A yearly skin and health plan with your doctor, twice a year",
+        "Invitations to Private Member Events, and seasonal gifts",
         "Annual Seasonal Wellness and Wellness Check"
       ]
     },
     {
       "name": "PRIVATE",
       "color": "#141414",
-      "threshold_th": "ยอดใช้บริการ 12 เดือน 150,000 บาท (30 ดาว)",
-      "threshold_en": "150,000 THB in 12 months (30 stars)",
-      "desc_th": "การดูแลแบบส่วนตัวกับคุณหมอปิงปอง",
-      "desc_en": "Personal attention, from doctor to you",
+      "threshold_th": "ยอดใช้บริการ 12 เดือน 250,000 บาท (50 ดาว)",
+      "threshold_en": "250,000 THB in 12 months (50 stars)",
+      "desc_th": "การดูแลแบบส่วนตัว จากคุณหมอถึงคุณ",
+      "desc_en": "Personal care, from your doctor",
       "privileges_th": [
         "ราคาสมาชิกระดับสูงสุด",
-        "สิทธิ์พิเศษเพิ่มเติมปีละ 4 ครั้ง และ Price Protection 14 วัน",
-        "ปรึกษาหมอปิงปองก่อนใคร พร้อม Personal concierge ทาง LINE และนัดนอกเวลาทำการได้",
-        "Wellness ประจำปี ดูแลถึงคนในครอบครัว 1 ท่าน"
+        "วางแผนผิวและสุขภาพรายปีกับคุณหมอ ปีละ 2 ครั้ง และนัดนอกเวลาทำการได้",
+        "ได้รับเชิญทดลองหัตถการใหม่แบบส่วนตัว ร่วม Private Member Event และรับของขวัญตามเทศกาล",
+        "Seasonal Wellness และ Wellness Check ประจำปี ดูแลถึงคนในครอบครัว"
       ],
       "privileges_en": [
         "Our highest member pricing",
-        "Four extra privileges a year, plus 14-day price protection",
-        "Priority consultations with Dr. PP, a personal concierge on LINE and out-of-hours appointments",
-        "Annual wellness care, extended to one family member"
+        "A yearly skin and health plan with your doctor, twice a year, with out-of-hours appointments",
+        "Private invitations to try new treatments, Private Member Events and seasonal gifts",
+        "Annual Seasonal Wellness and Wellness Check, extended to your family"
       ]
     }
   ],
