@@ -26,7 +26,7 @@ faq:
     q_en: "What is Hydrobooster?"
     a_en: "Hydrobooster is a skin booster by Definisse from Italy, made of long-chain, high-molecular-weight hyaluronic acid with glycerol. It goes into the upper dermis to hydrate and smooth the skin."
   - q_th: "กลีเซอรอลช่วยอะไร"
-    a_th: "กลีเซอรอลเป็นสารดูดความชุ่มชื้นที่ผิวเราก็มีอยู่แล้ว ช่วยดึงน้ำเข้ามาและเก็บไว้ในผิว พอทำงานคู่กับไฮยาลูรอนิก ผิวเลยอุ้มน้ำได้ดีขึ้น ดูฉ่ำขึ้น"
+    a_th: "กลีเซอรอลเป็นสารดูดความชุ่มชื้นที่ผิวเราก็มีอยู่แล้ว ช่วยดึงน้ำเข้ามาและเก็บไว้ในผิว พอทำงานคู่กับไฮยาลูรอนิก ผิวจึงอุ้มน้ำได้ดีขึ้นและดูฉ่ำขึ้น"
     q_en: "What does glycerol do?"
     a_en: "Glycerol is a moisture-attracting molecule your skin already has. It pulls water in and holds it there, so alongside hyaluronic acid the skin stays plumper and dewier."
   - q_th: "ต้องทำกี่ครั้ง"
@@ -42,7 +42,7 @@ faq:
     q_en: "How is Hydrobooster different from Ejal40?"
     a_en: "Hydrobooster sits in the upper dermis and works on hydration and texture. Ejal40 goes deeper, working on collagen and the ECM. They pair well, and both are in Skin Trio."
   - q_th: "ฉีดใต้ตาได้ไหม"
-    a_th: "ได้ และใต้ตาเป็นจุดที่ได้ผลดีมาก คุณหมอใช้ cannula เกลี่ยเนื้อให้เรียบ เหมาะกับคนที่ยังไม่อยากฉีดฟิลเลอร์ ผิวใต้ตาจะดูอิ่มน้ำและฉ่ำขึ้น
+    a_th: "ได้ และใต้ตาเป็นจุดที่เห็นความต่างชัด คุณหมอใช้ cannula เกลี่ยเนื้อให้เรียบ เหมาะกับคนที่ยังไม่อยากฉีดฟิลเลอร์ ผิวใต้ตาจะดูอิ่มน้ำและฉ่ำขึ้น
 
 ด้วยเทคนิคของคุณหมอปิงปอง Ejal40 ก็ฉีดใต้ตาได้เหมือนกัน เป็นเทคนิคที่ต้องใช้ความชำนาญ คุณหมอจะเลือกตัวที่เหมาะกับใต้ตาของแต่ละคน"
     q_en: "Can it be used under the eyes?"
@@ -95,7 +95,7 @@ Hydrobooster เป็นสกินบูสเตอร์ของ Definisse
 
 **เทคนิคของคุณหมอปิงปอง**
 
-- **ฉีดตามจุดที่ออกแบบเฉพาะบุคคล** คุณหมอเลือกตำแหน่งและความลึกตามสภาพผิวของแต่ละคน เพื่อปรับสมดุลน้ำในผิวให้ทั่วถึง
+- **ฉีดตามจุดที่ออกแบบเฉพาะบุคคล** คุณหมอเลือกตำแหน่งและความลึกตามสภาพผิวของแต่ละคน ให้ความชุ่มชื้นกระจายได้ทั่วถึง
 - **ใช้ cannula (เข็มปลายมน)** สำหรับบริเวณที่ต้องการความอิ่ม เช่น ใต้ตา หรือบริเวณที่ปกติต้องใช้ฟิลเลอร์ แต่คนไข้ยังไม่ต้องการฉีดฟิลเลอร์ หลักการคล้าย Ejal40 แต่ Hydrobooster จะให้ผิวฉ่ำวาวและอิ่มน้ำมากกว่า เพราะมีกลีเซอรอลช่วยเก็บความชุ่มชื้น
 
 **อยู่ตรงไหนใน Triple Derma Layer**

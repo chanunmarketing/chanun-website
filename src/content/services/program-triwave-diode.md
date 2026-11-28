@@ -225,7 +225,7 @@ faq:
     q_en: "How many laser hair removal sessions do I need?"
     a_en: "Usually 4–8 sessions, every 3–4 weeks. It depends on hair colour, hair thickness, skin tone, how regularly you come, and getting the energy settings right."
   - q_th: "ทำไมต้องเว้นระยะ ทำถี่ๆ ไม่ได้หรือ"
-    a_th: "เส้นขนแต่ละเส้นอยู่คนละช่วงของวงจร เลเซอร์ได้ผลกับเส้นที่อยู่ในช่วงกำลังโต (Anagen) เพราะมีเม็ดสีที่รากมาก ส่วนเส้นที่อยู่ในช่วงพักแทบไม่ได้ผล การเว้น 3–4 สัปดาห์คือการรอให้ขนชุดใหม่เข้าสู่ช่วงกำลังโต แล้วค่อยจับรอบถัดไป"
+    a_th: "เส้นขนแต่ละเส้นอยู่คนละช่วงของวงจร เลเซอร์ได้ผลกับเส้นที่อยู่ในช่วงกำลังโต (Anagen) เพราะมีเม็ดสีที่รากมาก ส่วนเส้นที่อยู่ในช่วงพักแทบไม่ได้ผล เว้น 3–4 สัปดาห์เพื่อรอให้ขนชุดใหม่เข้าสู่ช่วงกำลังโต แล้วค่อยทำรอบถัดไป"
     q_en: "Why do sessions need to be spaced apart?"
     a_en: "Each hair is at a different stage of its cycle. Laser works on hairs in the growing (anagen) phase, when the root holds the most pigment, and barely affects resting hairs. Waiting 3–4 weeks lets the next set of hairs enter the growing phase for the following session."
   - q_th: "ทำครบแล้ว ขนจะหายไปเลยไหม"
@@ -237,7 +237,7 @@ faq:
     q_en: "How is Triwave Diode different from regular laser hair removal?"
     a_en: "Regular lasers often use a single wavelength. Triwave Diode fires three at once, 755, 810 and 1064 nm, each reaching a different depth and absorbing pigment differently, so it treats fine hair, deep-rooted hair and darker skin tones."
   - q_th: "ผิวสีแทนหรือผิวคล้ำทำได้ไหม"
-    a_th: "ได้ คลื่น 1064 nm ลงลึกและถูกดูดซับโดยเม็ดสีที่ผิวน้อยกว่า จึงเหมาะกับผิวคล้ำ งานวิจัยในอินเดียกับผู้ที่มีผิวสีเข้ม (Fitzpatrick IV–V) 25 คน ทำครบ 6 ครั้ง พบว่าได้ผลดีและปลอดภัย ตั้งค่าพลังงานตามสีผิวของแต่ละคน"
+    a_th: "ได้ คลื่น 1064 nm ลงลึกและถูกดูดซับโดยเม็ดสีที่ผิวน้อยกว่า จึงเหมาะกับผิวคล้ำ งานวิจัยในอินเดียกับผู้ที่มีผิวสีเข้ม (Fitzpatrick IV–V) 25 คน ทำครบ 6 ครั้ง พบว่าได้ผลดีและปลอดภัย และเราตั้งค่าพลังงานตามสีผิวของคุณทุกครั้ง"
     q_en: "Can tanned or darker skin be treated?"
     a_en: "Yes. The 1064 nm wavelength goes deep and is absorbed less by the pigment in the skin, so it suits darker skin. A study in India of 25 people with darker skin (Fitzpatrick IV–V) who completed six sessions found it effective and safe. Energy is set for each person's skin tone."
   - q_th: "ช่วยเรื่องขนคุดไหม"
@@ -291,7 +291,7 @@ body_en: |
 ---
 **Triwave Diode คืออะไร**
 
-เลเซอร์กำจัดขนทำงานโดยจับเม็ดสี (melanin) ที่รากขน แสงเปลี่ยนเป็นความร้อนที่รากขน ทำให้รากขนสร้างเส้นขนได้น้อยลง โดยไม่ทำร้ายผิวรอบๆ Triwave Diode ปล่อย 3 ความยาวคลื่นพร้อมกันในหัวยิงเดียว
+เลเซอร์กำจัดขนจับเม็ดสี (melanin) ที่รากขน แสงจะเปลี่ยนเป็นความร้อนตรงนั้น รากขนจึงสร้างเส้นขนได้น้อยลง โดยไม่ทำร้ายผิวรอบๆ Triwave Diode ปล่อย 3 ความยาวคลื่นพร้อมกันในหัวยิงเดียว
 
 - **755 nm:** จับเม็ดสีได้ดี เหมาะกับขนเส้นเล็กและขนสีอ่อน
 - **810 nm:** ความยาวคลื่นมาตรฐานของการกำจัดขน ลงลึกและจับเม็ดสีได้สมดุล

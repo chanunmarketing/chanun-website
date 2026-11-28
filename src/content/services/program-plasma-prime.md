@@ -59,7 +59,7 @@ faq:
     q_en: "What is Plasma Prime?"
     a_en: "Plasma Prime uses the Plasmalis device, a cold atmospheric plasma technology. It turns the air around the handpiece into plasma, producing molecules that help reduce bacteria and calm inflammation on the skin. The temperature at the skin stays close to body temperature, so it does not rely on heat the way lasers do."
   - q_th: "Cold Plasma (พลาสมาเย็น) รักษาสิวได้จริงไหม มีงานวิจัยไหม"
-    a_th: "มีครับ งานวิจัยแบบสุ่มเปรียบเทียบครึ่งหน้า (split-face) ตีพิมพ์ปี 2021 พบว่าฝั่งที่ทำ Cold Plasma มีสิวอักเสบลดลงชัดเจนกว่าฝั่งที่ไม่ได้ทำ และไม่พบผลข้างเคียงร้ายแรง Cold Plasma เด่นเรื่องสิวอักเสบ ส่วนสิวอุดตัน คุณหมอมักใช้ร่วมกับวิธีอื่น"
+    a_th: "มี งานวิจัยแบบสุ่มเปรียบเทียบครึ่งหน้า (split-face) ตีพิมพ์ปี 2021 พบว่าฝั่งที่ทำ Cold Plasma มีสิวอักเสบลดลงชัดเจนกว่าฝั่งที่ไม่ได้ทำ และไม่พบผลข้างเคียงร้ายแรง Cold Plasma เด่นเรื่องสิวอักเสบ ส่วนสิวอุดตัน คุณหมอมักใช้ร่วมกับวิธีอื่น"
     q_en: "Does cold plasma really work for acne? Is there research?"
     a_en: "Yes. A randomised split-face trial published in 2021 found that inflammatory acne fell significantly more on the plasma-treated side than on the untreated side, with no serious side effects. Cold plasma works best on inflamed spots; for clogged pores, the doctor usually combines it with other methods."
   - q_th: "Plasma Prime ต่างจากเลเซอร์อย่างไร"
@@ -75,7 +75,7 @@ faq:
     q_en: "How often, and how long does it take?"
     a_en: "Once a week. Each visit takes about 30–90 minutes, depending on the programme and area. A course gives clearer results."
   - q_th: "ทำคู่กับโปรแกรมอื่นได้ไหม"
-    a_th: "ได้ และคุณหมอปิงปองแนะนำ พลาสมาช่วยให้ผิวรับสารบำรุงที่ทาหรือผลักตามหลังได้ดีขึ้น และเมื่อใช้คู่กับ skin booster อย่าง PN หรือ Hydrobooster ผิวจะได้ทั้งการลดสิวที่ผิวด้านบนและการซ่อมแซมโครงสร้างด้านใน"
+    a_th: "ได้ และคุณหมอปิงปองก็แนะนำให้ทำคู่ หลังทำพลาสมา ผิวจะรับสารบำรุงที่ทาหรือผลักตามหลังได้ดีขึ้น ถ้าทำคู่กับ skin booster อย่าง PN หรือ Hydrobooster ผิวจะได้ทั้งการลดสิวที่ผิวด้านบน และการซ่อมแซมโครงสร้างด้านใน"
     q_en: "Can I combine it with other programmes?"
     a_en: "Yes, and Dr. PP recommends it. Plasma helps the skin take up serums applied afterwards, and paired with skin boosters such as PN or Hydrobooster, it calms acne on the surface while the boosters repair the structure beneath."
 avoid_th: ตั้งครรภ์ ใส่เครื่องกระตุ้นหัวใจหรืออุปกรณ์อิเล็กทรอนิกส์ฝังในร่างกาย มีโลหะฝังในบริเวณที่จะทำ โรคลมชัก มีเริมหรือการติดเชื้อไวรัสบริเวณที่จะทำ และควรแจ้งคุณหมอก่อนถ้ามีโรคผิวหนังเรื้อรัง ผิวไวต่อแสงหรือกำลังทานยาที่ทำให้ผิวไวต่อแสง
@@ -128,7 +128,7 @@ Plasma Prime ใช้เครื่อง Plasmalis ซึ่งเป็น�
 <details class="step-box"><summary><span class="sb-name">Plasma Armpit area</span><span class="sb-count">5 ขั้นตอน</span></summary><ol class="step-list"><li><strong>Glycolic Refine</strong><span>ทำความสะอาดด้วย Glycolic Acid จาก The Ordinary ผลัดเซลล์ผิวเก่าให้ผิวเรียบและสม่ำเสมอขึ้น</span></li><li><strong>Keratin Release</strong><span>5% Urea Lotion จาก Eucerin ช่วยละลายเคราตินที่อุดตันรูขุมขน</span></li><li><strong>Plasma Prime</strong><span>Cold Plasma จากเครื่อง Plasmalis ลดเชื้อ ลดการอักเสบ ฟื้นฟูผิว และช่วยให้ผิวผลัดเซลล์เก่าอย่างอ่อนโยน</span></li><li><strong>Collagen Calm</strong><span>ปลอบผิวด้วย Fresh Collagen Gel 5 นาที</span></li><li><strong>Atelier Finish</strong><span>บำรุงด้วย CHANUN Skin Care</span></li></ol></details>
 <details class="step-box"><summary><span class="sb-name">Plasma Back area</span><span class="sb-count">5 ขั้นตอน</span></summary><ol class="step-list"><li><strong>Glycolic Refine</strong><span>ทำความสะอาดด้วย Glycolic Acid จาก The Ordinary ผลัดเซลล์ผิวเก่าให้ผิวเรียบและสม่ำเสมอขึ้น</span></li><li><strong>Keratin Release</strong><span>5% Urea Lotion จาก Eucerin ช่วยละลายเคราตินที่อุดตันรูขุมขน</span></li><li><strong>Plasma Prime</strong><span>Cold Plasma จากเครื่อง Plasmalis ลดเชื้อ ลดการอักเสบ ฟื้นฟูผิว และช่วยให้ผิวผลัดเซลล์เก่าอย่างอ่อนโยน</span></li><li><strong>Triwave Smooth</strong><span>Triwave Diode Laser ดูแลขนอ่อนบนแผ่นหลัง ตรงไปที่ต้นเหตุของขนคุด</span></li><li><strong>Atelier Finish</strong><span>บำรุงด้วย CHANUN Skin Care</span></li></ol></details>
 
-นอกจากนี้ยังทำได้ที่คอ แขน และขา
+ทำได้ที่คอ แขน และขาด้วย
 
 **งานวิจัยว่าอย่างไร**
 
@@ -136,7 +136,7 @@ Plasma Prime ใช้เครื่อง Plasmalis ซึ่งเป็น�
 
 **Combined technique ของคุณหมอปิงปอง**
 
-หลังทำพลาสมา ผิวจะรับสารบำรุงที่ทาหรือผลักตามได้ดีขึ้น เมื่อใช้คู่กับ skin booster อย่าง PN หรือ Hydrobooster ผิวจะได้ทั้งการลดสิวที่ผิวด้านบน และการซ่อมแซมโครงสร้างด้านในตามหลัก Triple Derma Layer
+หลังทำพลาสมา ผิวจะรับสารบำรุงที่ทาหรือผลักตามได้ดีขึ้น ถ้าทำคู่กับ skin booster อย่าง PN หรือ Hydrobooster ผิวจะได้ทั้งการลดสิวที่ผิวด้านบน และการซ่อมแซมโครงสร้างด้านในตามหลัก Triple Derma Layer
 
 ถ้าอยากดูแลจากภายในไปพร้อมกัน [Program Inside-Out Duo](/services/program-inside-out-duo/) จับคู่ Plasma Prime กับ IV Drip วิตามินไว้ในนัดเดียว
 

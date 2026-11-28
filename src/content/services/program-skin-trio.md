@@ -24,7 +24,7 @@ seo_title_th: "Skin Trio ฉีดผิว 3 ชั้น PN + HA สกิน�
 seo_title_en: "Skin Trio: PN and HA Skin Booster in Bangkok"
 faq:
   - q_th: "Skin Trio ต่างจากการฉีด skin booster ทีละตัวอย่างไร"
-    a_th: "Skin Trio เอาสาร 3 ตัวที่ทำงานต่างกันมารวมไว้ในการฉีดครั้งเดียว ตามหลัก Triple Derma Layer แต่ละตัวช่วยเสริมกัน ผิวได้ทั้งความอิ่มฟู ความชุ่มชื้น และโครงสร้าง ECM โดยไม่ต้องนัดแยกทีละตัว"
+    a_th: "Skin Trio รวมสาร 3 ตัวที่ทำงานต่างกันไว้ในการฉีดครั้งเดียวตามหลัก Triple Derma Layer แต่ละตัวเสริมกัน ผิวจึงได้ทั้งความอิ่มฟู ความชุ่มชื้น และโครงสร้าง ECM โดยไม่ต้องนัดแยกทีละตัว"
     q_en: "How is Skin Trio different from having skin boosters one at a time?"
     a_en: "Skin Trio puts three actives that work differently into one session, following the Triple Derma Layer principle. They support each other, so the skin gets plumpness, hydration and ECM support without separate appointments."
   - q_th: "Luna Healer PN2% กับ Vitaran PN2% ต่างกันอย่างไร"
@@ -36,7 +36,7 @@ faq:
     q_en: "I don't want filler. Can Skin Trio help?"
     a_en: "It can. Dr. PP's injection technique makes the face look lifted and fuller in a natural way, which suits anyone who wants that look but is not ready for mid-layer filler or worries about lumps."
   - q_th: "แพ้อาหารทะเล ทำ Skin Trio ได้ไหม"
-    a_th: "ต้องบอกคุณหมอก่อน PN สกัดจากปลาแซลมอน คนที่แพ้ปลาหรืออาหารทะเลอาจไม่เหมาะกับสูตรนี้ คุณหมอจะหาทางเลือกอื่นที่ปลอดภัยให้"
+    a_th: "ต้องบอกคุณหมอก่อน PN สกัดจากปลาแซลมอน คนที่แพ้ปลาหรืออาหารทะเลอาจไม่เหมาะกับสูตรนี้ คุณหมอจะแนะนำทางเลือกอื่นที่เหมาะกับคุณ"
     q_en: "I'm allergic to seafood. Can I have Skin Trio?"
     a_en: "Tell the doctor first. PN comes from salmon, so people allergic to fish or seafood may not be suited to this formula. The doctor will find a safe alternative."
   - q_th: "ฉีดแล้วเจ็บไหม ต้องพักฟื้นหรือเปล่า"
@@ -76,7 +76,7 @@ body_en: |
   - No make-up for 12 hours; avoid saunas and strong sun for a few days
   - The doctor will advise how often to repeat, based on your skin
 ---
-Program Skin Trio คือสูตรที่คุณหมอปิงปองออกแบบตามเทคนิค Triple Derma Layer รวมสาร 3 ชนิดที่ทำงานต่างกันไว้ในการฉีดครั้งเดียว แทนที่จะต้องแยกทำทีละตัว ผิวจึงได้รับการดูแลพร้อมกันทั้ง 3 ชั้น ตั้งแต่ผิวด้านบนลงไปถึงชั้นลึกที่มีคอลลาเจน อีลาสติน และ ECM คอยค้ำผิวไว้
+Program Skin Trio คือสูตรที่คุณหมอปิงปองออกแบบตามเทคนิค Triple Derma Layer รวมสาร 3 ตัวที่ทำงานต่างกันไว้ในการฉีดครั้งเดียว ไม่ต้องแยกนัดทีละตัว ผิวได้รับการดูแลพร้อมกันทั้ง 3 ชั้น ตั้งแต่ผิวด้านบนลงไปถึงชั้นลึกที่คอลลาเจน อีลาสติน และ ECM ช่วยค้ำผิวไว้
 
 **3 สารใน Skin Trio**
 
@@ -86,11 +86,11 @@ Program Skin Trio คือสูตรที่คุณหมอปิงป�
 
 **ทำไมคุณหมอแนะนำสูตรนี้**
 
-เมื่อรวม 3 ตัวไว้ในครั้งเดียว แต่ละตัวจะช่วยเสริมกัน ผลลัพธ์จึงครอบคลุมทั้งความอิ่มฟู ความชุ่มชื้น และโครงสร้างผิวไปพร้อมกัน มากกว่าการเลือกทำตัวใดตัวหนึ่ง
+สาร 3 ตัวนี้ทำงานเสริมกัน ผิวจึงได้ทั้งความอิ่มฟู ความชุ่มชื้น และโครงสร้างที่แข็งแรงในคราวเดียว ซึ่งการทำตัวใดตัวหนึ่งให้ได้ไม่ครบ
 
-เทคนิคการฉีดของคุณหมอปิงปองยังช่วยให้หน้าดูยกกระชับและอิ่มขึ้นอย่างเป็นธรรมชาติ จึงเหมาะกับคนที่อยากให้หน้าดูอิ่มขึ้น แต่ยังไม่พร้อมฉีดฟิลเลอร์ในชั้นกลาง หรือกังวลว่าฟิลเลอร์จะเป็นก้อน เพราะสารใน Skin Trio เป็นสารบำรุงผิวเนื้อบางที่กระจายตัวไปกับผิว ไม่ได้เป็นเนื้อเจลแบบฟิลเลอร์
+เทคนิคการฉีดของคุณหมอปิงปองยังช่วยให้หน้าดูยกและอิ่มขึ้นแบบธรรมชาติ เหมาะกับคนที่อยากให้หน้าอิ่มขึ้นแต่ยังไม่พร้อมฉีดฟิลเลอร์ หรือกังวลว่าจะเป็นก้อน สารใน Skin Trio เป็นเนื้อบางที่กระจายไปกับผิว ไม่ได้เป็นเจลแบบฟิลเลอร์
 
-คุณหมอปรับสัดส่วนและตำแหน่งของแต่ละตัวให้เข้ากับผิวของคุณ และที่ CHANUN ทุกเคสของ Skin Trio ทำโดยคุณหมอปิงปองเอง
+คุณหมอปรับสัดส่วนและตำแหน่งของแต่ละตัวตามผิวของคุณ และทุกเคสของ Skin Trio คุณหมอปิงปองทำเอง
 
 **เลือกได้ 2 สูตร**
 

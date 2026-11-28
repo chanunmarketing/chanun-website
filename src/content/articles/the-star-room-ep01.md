@@ -5,7 +5,7 @@ title_en: "The Star Room by Dr.PP EP01: Auspicious timing for beauty"
 type: video
 date: 2026-10-14
 cover: /uploads/article-starroom.jpg
-excerpt_th: รายการใหม่จากช่อง CHANUN Clinic by Dr. PP คุยเรื่องความงามผสมโหราศาสตร์แบบสบายๆ ตอนแรกว่าด้วยฤกษ์ในการทำสวย
+excerpt_th: รายการใหม่ของคุณหมอปิงปองทางช่อง Just Talk With Dr.PP คุยเรื่องความงามผสมโหราศาสตร์แบบสบายๆ ตอนแรกว่าด้วยฤกษ์ในการทำสวย
 excerpt_en: A new show from CHANUN Clinic by Dr. PP mixing beauty and astrology. Episode one is about auspicious timing.
 youtube: ""
 published: true

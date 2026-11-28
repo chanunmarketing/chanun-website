@@ -26,9 +26,9 @@ faq:
     q_en: "How is Ejal40 different from filler?"
     a_en: "Filler is a cross-linked HA gel that adds shape, to the chin or jawline for example. Ejal40 is non-cross-linked HA that spreads through the skin. It does not add shape; it makes the skin more hydrated, firmer and better in quality from within."
   - q_th: "ใช้แทนฟิลเลอร์ได้ไหม"
-    a_th: "ในบางชั้นและบางจุดใช้แทนได้ และหลายจุดยังดูเป็นธรรมชาติกว่าด้วย เพราะเนื้อ HA กระจายไปกับผิว โอกาสเป็นก้อนน้อย และผิวบริเวณนั้นยังแข็งแรงและดูสดใสขึ้นด้วย
+    a_th: "บางชั้นและบางจุดใช้แทนได้ และหลายจุดดูเป็นธรรมชาติกว่า เพราะเนื้อ HA กระจายไปกับผิว โอกาสเป็นก้อนน้อย ผิวบริเวณนั้นยังแข็งแรงและดูสดใสขึ้น
 
-คุณหมอปิงปองจึงชอบใช้ combined technique คือ Ejal40 คู่กับฟิลเลอร์ปริมาณน้อยลง ได้ทั้งรูปทรงที่ต้องการและผิวที่ดีขึ้น"
+คุณหมอปิงปองจึงมักใช้ combined technique คือ Ejal40 คู่กับฟิลเลอร์ในปริมาณที่น้อยลง ได้ทั้งรูปทรงที่ต้องการและผิวที่ดีขึ้น"
     q_en: "Can it be used instead of filler?"
     a_en: "In some layers and spots, yes, and it often looks more natural, because the HA spreads with the skin, lumps are less likely, and the skin there grows stronger and brighter too.
 
@@ -92,7 +92,7 @@ body_en: |
 ---
 **Bioremodeling คืออะไร**
 
-Bioremodeling คือการใช้ไฮยาลูรอนิก (HA) เข้มข้นที่ไม่ผ่านการเชื่อมโมเลกุล ฉีดเข้าไปในผิว HA ชนิดนี้ไม่ได้เพิ่มรูปทรงแบบฟิลเลอร์ แต่จะกระจายตัวไปในผิว ดึงน้ำเข้ามา และกระตุ้นไฟโบรบลาสต์ ซึ่งเป็นเซลล์ที่สร้างคอลลาเจนและอีลาสติน ให้กลับมาทำงานอีกครั้ง เป้าหมายคือผิวที่แข็งแรงและมีคุณภาพดีขึ้นจากด้านใน
+Bioremodeling คือการใช้ไฮยาลูรอนิก (HA) เข้มข้นที่ไม่ผ่านการเชื่อมโมเลกุล ฉีดเข้าไปในผิว HA ชนิดนี้ไม่ได้เพิ่มรูปทรงแบบฟิลเลอร์ แต่จะกระจายตัวไปในผิว ดึงน้ำเข้ามา และกระตุ้นไฟโบรบลาสต์ ซึ่งเป็นเซลล์ที่สร้างคอลลาเจนและอีลาสติน ให้กลับมาทำงานอีกครั้ง ผิวจึงค่อยๆ แข็งแรงและมีคุณภาพดีขึ้นจากด้านใน
 
 **ข้อมูลของ Ejal40**
 

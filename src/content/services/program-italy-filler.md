@@ -37,7 +37,7 @@ faq:
 - RESTORE ยืดหยุ่นสูง ใช้ชั้นกลาง เช่น ปาก คาง ขมับ
 - TOUCH เนื้อนุ่ม ใช้ชั้นตื้นและริมฝีปาก
 
-ใส่แค่เท่าที่จำเป็น เพื่อไม่ให้เกิด overfill syndrome หน้าจะยังดูเป็นธรรมชาติ"
+และใส่แค่เท่าที่จำเป็น ไม่ให้เกิด overfill syndrome หน้าจึงยังดูเป็นธรรมชาติ"
     q_en: "How are CORE, RESTORE and TOUCH chosen?"
     a_en: "Dr. PP chooses by your concern and the layer being treated.
 
@@ -55,7 +55,7 @@ He uses only what is needed, to avoid overfill syndrome and keep the face natura
     q_en: "Can it be corrected if I don't like the result?"
     a_en: "Yes. Definisse Italy Filler is hyaluronic acid, so if needed the doctor can dissolve it with the enzyme hyaluronidase."
   - q_th: "ฉีดฟิลเลอร์คาง กรอบหน้า หรือขมับ ต้องใช้กี่ c.c."
-    a_th: "แต่ละบริเวณใช้ไม่เท่ากัน คุณหมอจะบอกได้หลังดูหน้าจริง บางจุดใช้หัตถการอื่นช่วย เช่น HIFU หรือ Ejal40 จะสวยกว่าการเติมฟิลเลอร์อย่างเดียว ฉีดฟิลเลอร์ครบ 2 c.c. รับสิทธิ์ Definisse Italy Hydrobooster 1 c.c."
+    a_th: "แต่ละบริเวณใช้ไม่เท่ากัน คุณหมอจะบอกได้หลังดูหน้าจริง บางจุดใช้หัตถการอื่นช่วย เช่น HIFU หรือ Ejal40 แล้วจะดูสวยกว่าเติมฟิลเลอร์อย่างเดียว ฉีดฟิลเลอร์ครบ 2 c.c. รับสิทธิ์ Definisse Italy Hydrobooster 1 c.c."
     q_en: "How many c.c. are needed for the chin, jawline or temples?"
     a_en: "Each area is different, and the doctor can only tell after seeing your face. Some spots look better with help from another treatment, such as HIFU or Ejal40, rather than filler alone. With 2 c.c. of filler, you receive 1 c.c. of Definisse Italy Hydrobooster."
 avoid_th: ตั้งครรภ์หรือให้นมบุตร แพ้ไฮยาลูรอนิก ยาชากลุ่มลิโดเคน หรือเคยแพ้รุนแรงจนช็อก มีการติดเชื้อ สิวอักเสบ หรือเริมบริเวณที่จะฉีด มีแนวโน้มเกิดแผลเป็นนูน โรคลมชักที่ยังควบคุมไม่ได้ โรคพอร์ฟิเรีย เคยฉีดสารชนิดที่ร่างกายสลายไม่ได้ (เช่น ซิลิโคน) ในบริเวณนั้น และควรแจ้งคุณหมอก่อนถ้าทานยาละลายลิ่มเลือด ยาต้านเกล็ดเลือด ยาแก้ปวดกลุ่ม NSAIDs หรืออาหารเสริมอย่างกระเทียมหรือแปะก๊วย มีโรคภูมิคุ้มกันหรือทานยากดภูมิ แพ้หลายอย่าง หรือเพิ่งทำเลเซอร์หรือพีลลึก
@@ -85,7 +85,7 @@ body_en: |
 ---
 Program Definisse Italy Filler ใช้ฟิลเลอร์จากอิตาลี เนื้อเนียนกลืนไปกับผิว ดูละมุนเป็นธรรมชาติ และคงรูปได้ดี บรรจุในหลอดแก้ว (glass syringe)
 
-คุณหมอปิงปองฉีดตามหลักโครงสร้าง 5 ชั้นของใบหน้า เลือกชนิดของฟิลเลอร์ให้ตรงกับชั้นที่ฉีด และวางทีละจุดเท่าที่จำเป็น จึงใช้ปริมาณน้อยแต่ได้รูปทรงที่ชัด ผลลัพธ์มาจากทั้งฝีมือแพทย์และคุณภาพของตัวฟิลเลอร์ไปพร้อมกัน
+คุณหมอปิงปองฉีดตามหลักโครงสร้าง 5 ชั้นของใบหน้า เลือกชนิดของฟิลเลอร์ให้ตรงกับชั้นที่ฉีด และวางทีละจุดเท่าที่จำเป็น จึงใช้ปริมาณน้อยแต่ได้รูปทรงที่ชัด ผลที่ดีจึงมาจากทั้งฝีมือแพทย์และคุณภาพของฟิลเลอร์
 
 **CORE, RESTORE และ TOUCH**
 

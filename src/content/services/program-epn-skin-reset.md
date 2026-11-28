@@ -39,7 +39,7 @@ faq:
     q_en: "How is EPN different from regular microneedling?"
     a_en: "Regular microneedling uses needles alone. EPN adds electroporation. A laboratory study from Silpakorn University found that combining microneedles with electroporation helped large molecules pass through the skin better than either method alone, without noticeable skin damage, so serums such as hyaluronic acid can work deeper in the skin."
   - q_th: "รักษาหลุมสิวได้ไหม ต้องทำกี่ครั้ง"
-    a_th: "ได้ เห็นผลตั้งแต่ครั้งแรก แต่จำนวนครั้งขึ้นกับปัญหาผิวของแต่ละคน ถ้าหลุมสิวลึกและชัด คุณหมอแนะนำทำ 2–3 ครั้ง ห่างกันอย่างน้อย 1 เดือน และทำร่วมกับงานฉีดผิวที่กระตุ้น Collagen และ Hyaluronic Acid ผลจะชัดกว่า"
+    a_th: "ช่วยได้ จำนวนครั้งขึ้นกับปัญหาผิวของแต่ละคน ถ้าหลุมสิวลึกและชัด คุณหมอแนะนำ 2–3 ครั้ง ห่างกันอย่างน้อย 1 เดือน และถ้าทำร่วมกับงานฉีดผิวที่กระตุ้น Collagen และ Hyaluronic Acid ผลจะชัดกว่า"
     q_en: "Can it treat acne scars? How many sessions?"
     a_en: "Yes. You can see a difference from the first session, but how many you need depends on your skin. For deep, visible acne scars, the doctor recommends 2–3 sessions at least a month apart, combined with skin injections that boost collagen and hyaluronic acid, for a clearer result."
   - q_th: "ทำที่หนังศีรษะได้ไหม"
@@ -92,7 +92,7 @@ EPN รวม 2 เทคโนโลยีไว้ในหัวเดีย�
 
 **สารบำรุงที่ใช้**
 
-ทุกครั้งใช้ **High Concentration HYA** ที่ผ่าน อย. ไทยอย่างถูกต้อง พาลงสู่ผิวพร้อมกับการเปิดช่อง และปิดท้ายด้วย **Sterile Mask Pure BIM** ทุกเคส เพื่อปลอบผิว
+ทุกครั้งใช้ **High Concentration HYA** ที่ขึ้นทะเบียน อย. ไทย พาลงผิวไปพร้อมกับการเปิดช่อง และปิดท้ายด้วย **Sterile Mask Pure BIM** ทุกเคส เพื่อปลอบผิว
 
 **งานวิจัยว่าอย่างไร**
 
@@ -100,7 +100,7 @@ EPN รวม 2 เทคโนโลยีไว้ในหัวเดีย�
 
 **ผลลัพธ์และแผนการทำ**
 
-- เห็นผลตั้งแต่ครั้งแรก แต่จำนวนครั้งขึ้นกับปัญหาผิวของแต่ละคน
+- จำนวนครั้งขึ้นกับปัญหาผิวของแต่ละคน
 - หลุมสิวลึกและชัด แนะนำ 2–3 ครั้ง ห่างกันอย่างน้อย 1 เดือน ทำร่วมกับงานฉีดผิวที่กระตุ้น Collagen และ Hyaluronic Acid
 - ใช้ได้ทั้งผิวหน้าและหนังศีรษะ
 

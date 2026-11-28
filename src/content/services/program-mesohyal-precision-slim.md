@@ -19,7 +19,7 @@ suits_th: ไขมันสะสมที่แก้ม เหนียง �
 suits_en: Fullness from fat in the cheeks, jowls or under the chin that softens the jawline, for anyone who wants a slimmer-looking face without surgery.
 faq:
   - q_th: "ฉีดลดไขมันหน้าต่างจากการดูดไขมันอย่างไร"
-    a_th: "ดูดไขมันคือการผ่าตัด ต้องพักฟื้นและมีความเสี่ยงแบบงานผ่าตัด ส่วน Mesohyal Precision Slim ฉีดเป็นจุดเล็กๆ เจ็บตัวน้อย ทำเสร็จก็ใช้ชีวิตต่อได้เลย"
+    a_th: "ดูดไขมันคือการผ่าตัด ต้องพักฟื้นและมีความเสี่ยงแบบงานผ่าตัด ส่วน Mesohyal Precision Slim ฉีดเป็นจุดเล็กๆ เจ็บตัวน้อย ทำเสร็จก็กลับไปใช้ชีวิตได้เลย"
     q_en: "How is fat-reduction injection different from liposuction?"
     a_en: "Liposuction is surgery, with recovery time and the risks that come with it. Mesohyal Precision Slim is a series of small injections with little discomfort, and you can get on with your day straight after."
   - q_th: "ต้องทำกี่ครั้ง"
@@ -33,7 +33,7 @@ faq:
   - q_th: "หลังฉีดบวมไหม หน้าจะหย่อนหรือเปล่า"
     a_th: "บวมน้อย เพราะคุณหมอผสม 2 สูตร Carnitine ช่วยลดไขมัน Melilot ช่วยลดบวม และมีไฮยาลูรอนิกช่วยดูแลผิว
 
-แต่ถ้าลดไขมันออกไปเยอะโดยไม่ใช้เครื่องยกกระชับช่วย ผิวอาจหย่อนตามมาได้ คุณหมอเลยมักแนะนำให้ทำคู่กับ HIFU หรือ Monopolar-RF"
+แต่ถ้าลดไขมันออกไปเยอะโดยไม่ใช้เครื่องยกกระชับช่วย ผิวอาจหย่อนตามมาได้ คุณหมอจึงมักแนะนำให้ทำคู่กับ HIFU หรือ Monopolar-RF"
     q_en: "Will it swell? Will my skin look loose afterwards?"
     a_en: "Swelling is minimal, because the doctor blends two formulas: Carnitine to reduce fat, Melilot to reduce swelling, plus hyaluronic acid to care for the skin.
 

@@ -35,11 +35,11 @@ faq:
     q_en: "What is HIFU and how does it work?"
     a_en: "HIFU (High-Intensity Focused Ultrasound) gathers ultrasound into tiny points that reach the SMAS, the layer that holds the face up. The heat at each point tightens the tissue and triggers new collagen, with no wound on the surface."
   - q_th: "ทำ HIFU ต้องใช้กี่ shot"
-    a_th: "ขึ้นกับปัญหาของแต่ละคน ที่ CHANUN คุณหมอปิงปองวางพลังงานเป็นแบบตาข่าย ให้พลังงานกระจายคลุมทั้งบริเวณ จึงไม่ต้องยิงเยอะก็ได้ผลคุ้ม คิดเงินตาม shot ที่ใช้จริง ถ้าจะทำหลายจุด Course Privilege 200 + 50 shots คุ้มกว่า"
+    a_th: "ขึ้นกับปัญหาของแต่ละคน ที่ CHANUN คุณหมอปิงปองวางพลังงานเป็นแบบตาข่าย ให้พลังงานกระจายคลุมทั้งบริเวณ จึงไม่ต้องยิงเยอะ และคิดเงินตาม shot ที่ใช้จริง ถ้าต้องทำหลายจุด Course Privilege 200 + 50 shots จะคุ้มกว่า"
     q_en: "How many HIFU shots will I need?"
     a_en: "That depends on your concerns. At CHANUN, Dr. PP lays the energy out in a mesh pattern so it covers the whole area evenly, which means fewer shots for a worthwhile result. You pay for the shots used. For several areas, the 200 + 50 shot Course Privilege is better value."
   - q_th: "HIFU เห็นผลเมื่อไหร่"
-    a_th: "วันรุ่งขึ้นก็เริ่มเห็นแล้ว และจะชัดขึ้นเรื่อยๆ ภายใน 1 เดือน หลังจากนั้นคอลลาเจนใหม่ยังทำงานต่อ ผิวจะค่อยๆ กระชับขึ้นอีก"
+    a_th: "เริ่มเห็นตั้งแต่วันรุ่งขึ้น และชัดขึ้นเรื่อยๆ ภายใน 1 เดือน หลังจากนั้นคอลลาเจนที่สร้างใหม่ยังทำงานต่อ ผิวจึงค่อยๆ กระชับขึ้นอีก"
     q_en: "When will I see HIFU results?"
     a_en: "You will start to notice it the next day, and it gets clearer over the first month. After that, new collagen keeps working and the skin keeps firming."
   - q_th: "ทำ HIFU เจ็บไหม"
@@ -72,9 +72,9 @@ body_en: |
 
   Collagen is not rebuilt in one visit; regular care is what makes results last. *For one person only, valid 12 months from purchase. Missed weeks do not carry over. Please book in advance. HIFU sessions are spaced as the doctor advises.*
 ---
-HIFU (High-Intensity Focused Ultrasound) รวมคลื่นอัลตราซาวด์เป็นจุดเล็กๆ ลงลึกถึงชั้น SMAS ซึ่งเป็นชั้นที่ช่วยพยุงใบหน้า ลงลึกกว่า RF จึงเหมาะกับการเก็บกรอบหน้า แก้มที่เริ่มตก และใต้คาง
+HIFU (High-Intensity Focused Ultrasound) คือคลื่นอัลตราซาวด์ที่รวมเป็นจุดเล็กๆ ลงไปถึงชั้น SMAS ชั้นที่พยุงใบหน้าไว้ ซึ่งลึกกว่าที่ RF ไปถึง จึงเหมาะกับกรอบหน้าที่เริ่มไม่ชัด แก้มที่เริ่มตก และใต้คาง
 
-Program U-One HIFU ใช้เครื่อง HIFU Premium จากเกาหลี จุดสำคัญอยู่ที่การวางพลังงาน คุณหมอปิงปองเลือกแนว ความลึก และจำนวน shot ตามโครงหน้าของแต่ละคน และวางพลังงานแบบตาข่ายให้กระจายครอบคลุม พลังงานจึงลงตรงตำแหน่งที่ช่วยยกกระชับ โดยไม่ต้องยิงจำนวนมาก คุณไม่ต้องซื้อเป็นแพ็กเกจตายตัว และจ่ายตามจำนวน shot ที่ใช้จริง
+Program U-One HIFU ใช้เครื่อง HIFU Premium จากเกาหลี แต่สิ่งที่ทำให้ผลต่างกันคือการวางพลังงาน คุณหมอปิงปองเลือกแนว ความลึก และจำนวน shot ตามโครงหน้าของคุณ แล้ววางพลังงานแบบตาข่ายให้กระจายทั่วบริเวณ จึงไม่ต้องยิงเยอะ ไม่ต้องซื้อแพ็กเกจตายตัว และจ่ายตาม shot ที่ใช้จริง
 
 **ระหว่างทำและหลังทำ**
 
@@ -90,4 +90,4 @@ Program U-One HIFU ใช้เครื่อง HIFU Premium จากเก�
 - HIFU 500 shots ใช้ได้ตลอดปี คุณหมอแบ่งยิงตามจุดที่ต้องการ
 - อยากเพิ่ม HIFU สมาชิกเติมได้ shot ละ 9 บาท
 
-คอลลาเจนไม่ได้สร้างเสร็จในครั้งเดียว การมาสม่ำเสมอคือสิ่งที่ทำให้ผลอยู่กับผิวได้นาน *สิทธิ์เฉพาะผู้ซื้อ 1 ท่าน นับ 12 เดือนจากวันซื้อ สัปดาห์ที่ไม่ได้มาไม่สะสม ต้องจองคิวล่วงหน้า และ HIFU เว้นระยะตามที่คุณหมอกำหนด*
+คอลลาเจนไม่ได้สร้างเสร็จในครั้งเดียว การมาสม่ำเสมอช่วยให้ผลอยู่กับผิวได้นานขึ้น *สิทธิ์เฉพาะผู้ซื้อ 1 ท่าน นับ 12 เดือนจากวันซื้อ สัปดาห์ที่ไม่ได้มาไม่สะสม ต้องจองคิวล่วงหน้า และ HIFU เว้นระยะตามที่คุณหมอกำหนด*

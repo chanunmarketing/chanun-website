@@ -99,7 +99,7 @@ faq:
     q_en: "What is an IV drip, and how is it different from taking vitamins by mouth?"
     a_en: "An IV drip gives vitamins and minerals through a vein, so nutrients enter the bloodstream directly without relying on absorption in the gut. A study in the Annals of Internal Medicine (2004) found that intravenous vitamin C produced much higher blood levels than oral doses, while oral levels plateau as the dose goes up."
   - q_th: "ควรเลือกสูตรไหน"
-    a_th: "เริ่มจากสิ่งที่ร่างกายต้องการในช่วงนี้ ถ้าเหนื่อยล้า พักผ่อนน้อย เริ่มที่ The Restorative ถ้าออกกำลังกายหนัก The Fortitude Formula ถ้าเจอฝุ่นและแดดทุกวัน The Clarity Formula ถ้ามาได้ไม่บ่อยและอยากได้ครบในถุงเดียว The Formulary Signature ถ้าไม่แน่ใจ คุณหมอจะซักประวัติแล้วแนะนำให้"
+    a_th: "ดูจากสิ่งที่ร่างกายต้องการในช่วงนี้ เหนื่อยล้าและพักผ่อนน้อย เริ่มที่ The Restorative ออกกำลังกายหนัก เลือก The Fortitude Formula เจอฝุ่นและแดดทุกวัน เลือก The Clarity Formula มาได้ไม่บ่อยและอยากได้ครบในถุงเดียว เลือก The Formulary Signature ถ้ายังไม่แน่ใจ คุณหมอจะซักประวัติแล้วแนะนำให้"
     q_en: "Which formula should I choose?"
     a_en: "Start with what your body needs right now. Tired and short on sleep: The Restorative. Training hard: The Fortitude Formula. Facing dust and sun daily: The Clarity Formula. Can't come often and want everything in one bag: The Formulary Signature. If unsure, the doctor will take your history and recommend one."
   - q_th: "ใครไม่ควรรับวิตามินซีขนาดสูง G6PD คืออะไร"
@@ -115,7 +115,7 @@ faq:
     q_en: "Do I need a blood test first?"
     a_en: "If you don't have recent results, the doctor recommends a blood panel first: CBC, electrolytes, kidney function (BUN, creatinine), vitamin D and CRP, all available at the clinic. The results help match the formula to your body and give a baseline to track over time."
   - q_th: "ใช้เวลานานแค่ไหน"
-    a_th: "สูตรทั่วไปใช้เวลาประมาณ 30 นาทีถึง 1 ชั่วโมง ขึ้นกับสูตรและปริมาณ ส่วน The Physician's Reserve ต้องให้ช้ากว่า ใช้เวลาประมาณ 1.5 ชั่วโมง ระหว่างนั้นนั่งพักหรือทำงานเบาๆ บนมือถือได้"
+    a_th: "สูตรทั่วไปใช้เวลาประมาณ 30 นาทีถึง 1 ชั่วโมง ขึ้นกับสูตรและปริมาณ ส่วน The Physician's Reserve ต้องให้ช้ากว่า ใช้เวลาประมาณ 1.5 ชั่วโมง ระหว่างนั้นนั่งพัก หรือใช้มือถือทำงานเบาๆ ได้"
     q_en: "How long does it take?"
     a_en: "Most formulas take about 30 minutes to 1 hour, depending on the formula and volume. The Physician's Reserve runs more slowly and takes about 1.5 hours. You can relax or do light work on your phone meanwhile."
   - q_th: "Booster คืออะไร เพิ่มได้กับสูตรไหน"
@@ -127,7 +127,7 @@ faq:
     q_en: "How is The Physician's Reserve different?"
     a_en: "It uses EDTA, which binds heavy metals in the blood so the kidneys can remove them, together with the Signature vitamin formula. It is infused slowly over about 1.5 hours with a doctor overseeing throughout. Because EDTA also binds calcium, calcium and kidney function are checked before every session."
   - q_th: "IV Drip ช่วยเรื่องผิวไหม"
-    a_th: "วิตามินซีเป็นตัวช่วยสำคัญของเอนไซม์ที่ร่างกายใช้สร้างคอลลาเจน การดูแลจากภายในจึงช่วยเสริมโปรแกรมผิวอื่นๆ ได้ แต่ IV Drip ไม่ได้แทนการรักษาผิวโดยตรง คุณหมอมักแนะนำให้ใช้คู่กับแผนดูแลผิวของแต่ละคน"
+    a_th: "ช่วยเสริมได้ ร่างกายต้องใช้วิตามินซีในการสร้างคอลลาเจน แต่ IV Drip ไม่ได้แทนการรักษาผิว คุณหมอจึงมักแนะนำให้ทำคู่กับแผนดูแลผิวของคุณ"
     q_en: "Does an IV drip help the skin?"
     a_en: "Vitamin C is a key helper for the enzymes the body uses to build collagen, so care from within can support other skin programmes. An IV drip doesn't replace skin treatment itself, though, and the doctor usually pairs it with your skin plan."
 avoid_th: ตั้งครรภ์หรือให้นมบุตร ภาวะพร่องเอนไซม์ G6PD และโรคไต (สำหรับสูตรวิตามินซีขนาดสูง) และควรแจ้งคุณหมอก่อนทุกครั้งถ้ามีโรคประจำตัว เช่น โรคไต โรคหัวใจ หรือหอบหืด เคยแพ้ยาหรือวิตามินชนิดฉีด หรือกำลังทานยาประจำทุกชนิด
@@ -186,13 +186,13 @@ body_en: |
 
 วิตามินที่ทานต้องผ่านการดูดซึมที่ลำไส้ และยิ่งทานขนาดสูง ร่างกายก็ดูดซึมได้น้อยลง IV Drip ส่งวิตามินและแร่ธาตุเข้าสู่กระแสเลือดโดยตรง งานวิจัยในวารสาร Annals of Internal Medicine (2004) พบว่าการให้วิตามินซีทางหลอดเลือดดำทำให้ระดับวิตามินซีในเลือดสูงกว่าการทานอย่างชัดเจน ส่วนการทานในขนาดที่สูงขึ้น ระดับในเลือดจะขึ้นไปถึงจุดหนึ่งแล้วไม่เพิ่มอีก
 
-อย่างไรก็ตาม สำหรับคนส่วนใหญ่ อาหารยังเป็นแหล่งสารอาหารหลัก IV Drip ช่วยเสริมในช่วงที่ร่างกายต้องการมากขึ้น หรือดูดซึมได้ไม่ดี
+แต่สำหรับคนส่วนใหญ่ อาหารยังเป็นแหล่งสารอาหารหลัก IV Drip เป็นตัวเสริมในช่วงที่ร่างกายต้องการมากขึ้น หรือดูดซึมได้ไม่ดี
 
 **คุณหมอเลือกสูตรให้**
 
 ก่อนรับบริการทุกครั้ง คุณหมอจะสอบถามโรคประจำตัว ยาที่ทานอยู่ และประวัติการแพ้ ถ้าเป็นสูตรวิตามินซีขนาดสูง จะถามเรื่องภาวะพร่องเอนไซม์ G6PD และการทำงานของไตด้วย แล้วจึงเลือกสูตรให้ตรงกับสิ่งที่ร่างกายต้องการในช่วงนั้น
 
-ถ้ายังไม่มีผลเลือดล่าสุด คุณหมอจะแนะนำให้ตรวจเลือดที่คลินิกก่อน ด้วย [Program Longevity Panel](/services/program-longevity-panel/) ที่รู้ผลภายใน 1 ชั่วโมง เพื่อให้เลือกสูตรจากข้อมูลจริงของร่างกาย ไม่ใช่จากความรู้สึกอย่างเดียว
+ถ้ายังไม่มีผลเลือดล่าสุด คุณหมอจะแนะนำให้ตรวจเลือดที่คลินิกก่อน ด้วย [Program Longevity Panel](/services/program-longevity-panel/) ที่รู้ผลภายใน 1 ชั่วโมง สูตรที่เลือกจะได้ตรงกับร่างกายของคุณจริงๆ
 
 - **CBC (ความสมบูรณ์ของเม็ดเลือด):** ดูภาวะโลหิตจาง และภาพรวมของเม็ดเลือด
 - **Electrolytes (เกลือแร่ในเลือด):** ดูความสมดุลของโซเดียม โพแทสเซียม และเกลือแร่อื่นๆ
@@ -217,7 +217,7 @@ body_en: |
 
 **ดูแลจากภายใน ควบคู่กับการดูแลผิว**
 
-วิตามินซีเป็นตัวช่วยสำคัญของเอนไซม์ที่ร่างกายใช้สร้างคอลลาเจน การดูแลจากภายในจึงช่วยเสริมโปรแกรมผิวที่ทำอยู่ที่ CHANUN IV Drip ไม่ได้แทนการรักษาผิวโดยตรง แต่ช่วยให้ร่างกายพร้อมสำหรับการฟื้นฟูผิว ถ้าอยากดูแลผิวไปพร้อมกันในนัดเดียว ดู [Program Inside-Out Duo](/services/program-inside-out-duo/) ที่จับคู่ IV Drip กับ Plasma Prime ไว้ให้แล้ว
+ร่างกายต้องใช้วิตามินซีในการสร้างคอลลาเจน การดูแลจากภายในจึงช่วยเสริมโปรแกรมผิวที่คุณทำอยู่ IV Drip ไม่ได้แทนการรักษาผิว แต่ช่วยให้ร่างกายพร้อมฟื้นฟูผิวได้ดีขึ้น ถ้าอยากดูแลผิวไปพร้อมกันในนัดเดียว ดู [Program Inside-Out Duo](/services/program-inside-out-duo/) ที่จับคู่ IV Drip กับ Plasma Prime ไว้ให้แล้ว
 
 **ระหว่างและหลังรับบริการ**
 

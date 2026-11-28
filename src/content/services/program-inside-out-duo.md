@@ -38,7 +38,7 @@ seo_title_th: "ดริปวิตามินคู่ Cold Plasma Inside-Out
 seo_title_en: "IV Drip and Cold Plasma Duo in Bangkok"
 faq:
   - q_th: "Inside-Out Duo คืออะไร"
-    a_th: "เป็นโปรแกรมที่จับคู่ IV Drip วิตามินจาก The Formulary กับ Plasma Prime ไว้ในนัดเดียว IV ดูแลจากภายใน Plasma ดูแลผิวจากภายนอก แต่ละคู่จับตามเป้าหมายผิว คือ ผิวกระจ่าง ผิวเป็นสิว และคนที่ออกกำลังกายเป็นประจำ"
+    a_th: "เป็นโปรแกรมที่จับคู่ IV Drip วิตามินจาก The Formulary กับ Plasma Prime ไว้ในนัดเดียว IV ดูแลจากภายใน Plasma ดูแลผิวจากภายนอก แต่ละคู่จับตามเป้าหมาย คือ ผิวกระจ่าง ผิวเป็นสิว และคนที่ออกกำลังกายเป็นประจำ"
     q_en: "What is Inside-Out Duo?"
     a_en: "A programme that pairs an IV vitamin drip from The Formulary with Plasma Prime in one visit: the drip works from within, the plasma on the skin. Each pair is matched to a goal: brighter skin, acne-prone skin, or an active lifestyle."
   - q_th: "ควรเลือกคู่ไหน"
@@ -54,7 +54,7 @@ faq:
     q_en: "Do I need a blood test first?"
     a_en: "If you don't have recent results, the doctor recommends a blood panel first: CBC, electrolytes, kidney function, vitamin D and CRP. For Clear, which uses high-dose vitamin C, the doctor always asks about G6PD deficiency and kidney disease."
   - q_th: "เปลี่ยนสูตร IV หรือแบบ Plasma ในคู่ได้ไหม"
-    a_th: "แต่ละคู่จับมาให้ทำงานเสริมกันแล้ว จึงใช้ตามคู่ที่กำหนด ถ้าอยากได้สูตรอื่น เลือกทำ The Formulary IV Drip และ Plasma Prime แยกกันได้ในนัดเดียวกัน"
+    a_th: "แต่ละคู่จับมาให้ทำงานเสริมกันแล้ว จึงไม่เปลี่ยนสูตรในคู่ ถ้าอยากได้สูตรอื่น เลือกทำ The Formulary IV Drip และ Plasma Prime แยกกันได้ในนัดเดียวกัน"
     q_en: "Can I swap the drip or the plasma in a pair?"
     a_en: "Each pair is built to work together, so it stays as set. If you'd like a different combination, you can book The Formulary IV Drip and Plasma Prime separately in the same visit."
 avoid_th: ตั้งครรภ์หรือให้นมบุตร ภาวะพร่องเอนไซม์ G6PD และโรคไต (สำหรับคู่ที่ใช้วิตามินซีขนาดสูง) ใส่เครื่องกระตุ้นหัวใจหรืออุปกรณ์อิเล็กทรอนิกส์ฝังในร่างกาย มีโลหะฝังในบริเวณที่จะทำ โรคลมชัก มีเริมหรือการติดเชื้อไวรัสบริเวณที่จะทำ และควรแจ้งคุณหมอก่อนถ้ามีโรคประจำตัว เช่น โรคหัวใจหรือหอบหืด เคยแพ้ยาหรือวิตามินชนิดฉีด ผิวไวต่อแสง หรือกำลังทานยาประจำทุกชนิด
@@ -95,7 +95,7 @@ body_en: |
 ---
 **ทำไมต้องจับคู่**
 
-ผิวสะท้อนสิ่งที่เกิดขึ้นในร่างกาย ทั้งการนอน ความเครียด การออกกำลังกาย และอาหารที่ทาน ล้วนแสดงออกมาที่ผิว การดูแลแค่ด้านใดด้านหนึ่งจึงมักไม่พอ Inside-Out Duo รวมทั้งสองด้านไว้ในนัดเดียว IV Drip จาก The Formulary ส่งวิตามินเข้าสู่กระแสเลือดโดยตรง ส่วน Plasma Prime ใช้ Cold Plasma ดูแลผิวตรงจุดที่ต้องการ
+การนอน ความเครียด การออกกำลังกาย และอาหารที่ทาน ล้วนแสดงออกมาที่ผิว ดูแลแค่ด้านเดียวจึงมักไม่พอ Inside-Out Duo รวมทั้งสองด้านไว้ในนัดเดียว IV Drip จาก The Formulary ส่งวิตามินเข้าสู่กระแสเลือดโดยตรง ส่วน Plasma Prime ใช้ Cold Plasma ดูแลผิวตรงจุดที่ต้องการ
 
 **3 คู่ของ Inside-Out Duo**
 

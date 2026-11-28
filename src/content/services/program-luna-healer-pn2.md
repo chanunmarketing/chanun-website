@@ -29,11 +29,11 @@ faq:
     q_en: "What is PN?"
     a_en: "PN (polynucleotide) is purified DNA from salmon. Injected into the skin, it holds water and acts like a temporary scaffold that signals collagen-making cells to get back to work, so the skin gradually becomes stronger, more hydrated and better at repairing itself."
   - q_th: "Vitaran กับ Luna Healer ต่างกันอย่างไร เลือกแบบไหนดี"
-    a_th: "ต่างกันที่ขนาดของสาย PN Luna Healer สายยาวกว่าและมีจำนวนเบส (base pair) มากกว่า เด่นเรื่องการแสดงผลและอยู่ในผิวได้นานกว่า ส่วน Vitaran สายสั้นกว่า เนื้อเบาและกระจายตัวในผิวได้ง่าย\n\nทั้งสองตัวใช้ได้กับทุกปัญหาผิวเหมือนกัน ทั้งผิวบาง ผิวแพ้ง่าย รอยสิว ใต้ตา และผิวหลังเลเซอร์ ที่ต่างคืออยากได้ PN สายสั้นหรือสายยาว คุณหมอปิงปองช่วยเลือกให้ได้หลังดูผิว"
+    a_th: "ต่างกันที่ขนาดของสาย PN Luna Healer สายยาวกว่าและมีจำนวนเบส (base pair) มากกว่า จึงอยู่ในผิวได้นานกว่า ส่วน Vitaran สายสั้นกว่า เนื้อเบาและกระจายตัวในผิวได้ง่าย\n\nทั้งสองตัวใช้ได้กับทุกปัญหาผิวเหมือนกัน ทั้งผิวบาง ผิวแพ้ง่าย รอยสิว ใต้ตา และผิวหลังเลเซอร์ ต่างกันแค่ว่าอยากได้ PN สายสั้นหรือสายยาว คุณหมอปิงปองช่วยเลือกให้ได้หลังดูผิว"
     q_en: "How are Vitaran and Luna Healer different, and which should I choose?"
     a_en: "The difference is the length of the PN chains. Luna Healer has longer chains with more base pairs, which gives a stronger visible effect and lasts longer in the skin. Vitaran has shorter chains, so it feels lighter and spreads through the skin easily.\n\nBoth suit the same concerns: thin or sensitive skin, acne marks, the under-eye area and skin after laser. It comes down to whether you want shorter or longer PN, and Dr. PP can help you choose after seeing your skin."
   - q_th: "ฉีด PN คู่กับไฮยาลูรอนิกได้ไหม"
-    a_th: "ได้ และคุณหมอปิงปองแนะนำด้วย การฉีด PN คู่กับไฮยาลูรอนิก อย่าง Ejal40 หรือ Hydrobooster เหมือนสร้างบ้านให้ PN อยู่ PN จึงอยู่ทำงานในผิวได้นานขึ้น นี่คือหลักเดียวกับที่ใช้ใน Program Skin Trio"
+    a_th: "ได้ และคุณหมอปิงปองแนะนำด้วย ไฮยาลูรอนิกอย่าง Ejal40 หรือ Hydrobooster เปรียบเหมือนบ้านให้ PN อยู่ PN จึงทำงานในผิวได้นานขึ้น เป็นหลักเดียวกับที่ใช้ใน Program Skin Trio"
     q_en: "Can PN be combined with hyaluronic acid?"
     a_en: "Yes, and Dr. PP recommends it. Pairing PN with hyaluronic acid such as Ejal40 or Hydrobooster is like building PN a home, so it stays and works in the skin for longer. It is the same idea behind Program Skin Trio."
   - q_th: "ต้องทำกี่ครั้ง"
@@ -71,7 +71,7 @@ body_en: |
 ---
 **ข้อมูลของ Luna Healer PN2%**
 
-Luna Healer เป็น PN ความเข้มข้น 2% จุดเด่นคือสาย PN ที่ยาวกว่าและมีจำนวนเบส (base pair) มากกว่า จึงเด่นเรื่องการแสดงผล และอยู่ในผิวได้นานกว่า 1 กล่องมี 4 c.c. (2 หลอด หลอดละ 2 c.c.) เลือกทำทีละหลอดได้
+Luna Healer เป็น PN ความเข้มข้น 2% จุดเด่นคือสาย PN ที่ยาวกว่าและมีจำนวนเบส (base pair) มากกว่า จึงอยู่ในผิวได้นานกว่า 1 กล่องมี 4 c.c. (2 หลอด หลอดละ 2 c.c.) เลือกทำทีละหลอดได้
 
 **PN ทำงานอย่างไร**
 
@@ -79,7 +79,7 @@ PN (Polynucleotide) คือสาย DNA จากปลาแซลมอน�
 
 **ฉีดคู่กับไฮยาลูรอนิก PN อยู่ได้นานขึ้น**
 
-คุณหมอปิงปองมักแนะนำให้ฉีด PN คู่กับไฮยาลูรอนิก อย่าง Ejal40 Italy Bioremodeling หรือ Definisse Italy Hydrobooster เหมือนสร้างบ้านให้ PN อยู่ PN จึงอยู่ทำงานในผิวได้นานขึ้น นี่คือหลักเดียวกับ Program Skin Trio
+คุณหมอปิงปองมักแนะนำให้ฉีด PN คู่กับไฮยาลูรอนิก อย่าง Ejal40 Italy Bioremodeling หรือ Definisse Italy Hydrobooster ไฮยาลูรอนิกเปรียบเหมือนบ้านให้ PN อยู่ PN จึงทำงานในผิวได้นานขึ้น เป็นหลักเดียวกับ Program Skin Trio
 
 **ระหว่างทำและหลังทำ**
 
