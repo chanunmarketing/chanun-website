@@ -10,7 +10,7 @@ const articles = await getArticles();
 const types = ['all', 'article', 'news', 'video'].filter((ty) => ty === 'all' || articles.some((a) => a.data.type === ty));
 const intro = lang === 'th'
   ? 'บันทึกเรื่องผิวและ longevity จากงานวิจัยที่คุณหมอปิงปองอ่าน แล้วเล่าให้เข้าใจได้ในไม่กี่นาที พร้อมคลิปจาก Just Talk With Dr.PP'
-  : 'Notes from the Atelier on skin and longevity, distilled from research by Dr. PP and told in a few minutes, with episodes from Just Talk With Dr.PP.';
+  : 'Notes on skin and longevity from the research Dr. PP reads, told in a few minutes, with episodes from Just Talk With Dr.PP.';
 ---
 <Base lang={lang} title={t.journalTitle} description={intro}>
   <section class="page-head sand">

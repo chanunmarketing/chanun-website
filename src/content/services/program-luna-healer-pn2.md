@@ -5,7 +5,7 @@ category: skin
 subgroup: regeneration
 image: /uploads/service-luna-healer.jpg
 summary_th: "PN 2% สายยาว อยู่ในผิวได้นาน ช่วยให้ผิวแข็งแรง ชุ่มชื้น และซ่อมแซมตัวเองได้ดีขึ้น เหมาะกับผิวบาง ผิวแพ้ง่าย รอยสิว ใต้ตา และผิวหลังเลเซอร์"
-summary_en: "PN 2% with longer chains and more base pairs, for a stronger visible effect that stays in the skin longer. It helps the skin grow stronger, more hydrated and better at repairing itself, for thin or sensitive skin, acne marks, the under-eye area and skin after laser."
+summary_en: "PN 2% with longer chains and more base pairs, so it stays in the skin longer. It helps the skin grow stronger, more hydrated and better at repairing itself, for thin or sensitive skin, acne marks, the under-eye area and skin after laser."
 price_from: "6900"
 prices:
   - item_th: "Program Luna Healer PN2% · 1 หลอด (2 c.c.)"
@@ -31,7 +31,7 @@ faq:
   - q_th: "Vitaran กับ Luna Healer ต่างกันอย่างไร เลือกแบบไหนดี"
     a_th: "ต่างกันที่ขนาดของสาย PN Luna Healer สายยาวกว่าและมีจำนวนเบส (base pair) มากกว่า จึงอยู่ในผิวได้นานกว่า ส่วน Vitaran สายสั้นกว่า เนื้อเบาและกระจายตัวในผิวได้ง่าย\n\nทั้งสองตัวใช้ได้กับทุกปัญหาผิวเหมือนกัน ทั้งผิวบาง ผิวแพ้ง่าย รอยสิว ใต้ตา และผิวหลังเลเซอร์ ต่างกันแค่ว่าอยากได้ PN สายสั้นหรือสายยาว คุณหมอปิงปองช่วยเลือกให้ได้หลังดูผิว"
     q_en: "How are Vitaran and Luna Healer different, and which should I choose?"
-    a_en: "The difference is the length of the PN chains. Luna Healer has longer chains with more base pairs, which gives a stronger visible effect and lasts longer in the skin. Vitaran has shorter chains, so it feels lighter and spreads through the skin easily.\n\nBoth suit the same concerns: thin or sensitive skin, acne marks, the under-eye area and skin after laser. It comes down to whether you want shorter or longer PN, and Dr. PP can help you choose after seeing your skin."
+    a_en: "The difference is the length of the PN chains. Luna Healer has longer chains with more base pairs, so it lasts longer in the skin. Vitaran has shorter chains, so it feels lighter and spreads through the skin easily.\n\nBoth suit the same concerns: thin or sensitive skin, acne marks, the under-eye area and skin after laser. It comes down to whether you want shorter or longer PN, and Dr. PP can help you choose after seeing your skin."
   - q_th: "ฉีด PN คู่กับไฮยาลูรอนิกได้ไหม"
     a_th: "ได้ และคุณหมอปิงปองแนะนำด้วย ไฮยาลูรอนิกอย่าง Ejal40 หรือ Hydrobooster เปรียบเหมือนบ้านให้ PN อยู่ PN จึงทำงานในผิวได้นานขึ้น เป็นหลักเดียวกับที่ใช้ใน Program Skin Trio"
     q_en: "Can PN be combined with hyaluronic acid?"
@@ -52,7 +52,7 @@ published: true
 body_en: |
   **About Luna Healer PN2%**
 
-  Luna Healer is a 2% PN. Its chains are longer, with more base pairs, which gives a stronger visible effect and a longer stay in the skin. One box contains 4 c.c. (two 2 c.c. syringes), and you can start with a single syringe.
+  Luna Healer is a 2% PN. Its chains are longer, with more base pairs, so it stays in the skin longer. One box contains 4 c.c. (two 2 c.c. syringes), and you can start with a single syringe.
 
   **How PN works**
 

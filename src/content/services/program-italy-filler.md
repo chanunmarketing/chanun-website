@@ -4,7 +4,7 @@ name_th: ฟิลเลอร์ปรับรูปหน้า เนีย�
 category: lifting
 image: /uploads/service-italy-filler.jpg
 summary_th: "ฟิลเลอร์จากอิตาลี เนื้อเนียนกลืนไปกับผิว คุณหมอวางทีละจุดตามชั้นโครงสร้างใบหน้า จึงใช้ปริมาณไม่มาก แต่ได้รูปหน้าที่ชัดและยังเป็นธรรมชาติ"
-summary_en: "An Italian filler that blends softly into the skin, paired with Dr. PP’s technique of placing it point by point along the layers of the face. Less product, a clear and natural shape: the result comes from both the doctor’s hand and the quality of the filler."
+summary_en: "An Italian filler that blends softly into the skin. Dr. PP places it point by point along the layers of the face, so a small amount gives a clear shape that still looks natural."
 price_from: "14900/cc"
 prices:
   - item_th: Definisse Italy Filler CORE
@@ -22,11 +22,6 @@ prices:
     price: "14900/cc"
     note_th: เนื้อนุ่ม ชั้นตื้นและริมฝีปาก
     note_en: Soft, for the shallow layer and the lips
-  - item_th: "Course Privilege · ฉีดฟิลเลอร์ 2 cc รับสิทธิ์ Definisse Italy Hydrobooster (HMW-HA) 1 cc"
-    item_en: "Course Privilege · with 2 cc of filler, receive 1 cc of Definisse Italy Hydrobooster (HMW-HA)"
-    price: "-"
-    note_th: Hydrobooster มูลค่า 8,900 บาท
-    note_en: Hydrobooster valued at 8,900 THB
 suits_th: อยากปรับสัดส่วนใบหน้า เช่น คาง กรอบหน้า ขมับ ริมฝีปาก หรือร่องที่ลึกขึ้น โดยยังดูเป็นธรรมชาติ
 suits_en: Anyone who wants to rebalance the face, such as the chin, jawline, temples, lips or deepening folds, while still looking natural.
 faq:
@@ -55,9 +50,9 @@ He uses only what is needed, to avoid overfill syndrome and keep the face natura
     q_en: "Can it be corrected if I don't like the result?"
     a_en: "Yes. Definisse Italy Filler is hyaluronic acid, so if needed the doctor can dissolve it with the enzyme hyaluronidase."
   - q_th: "ฉีดฟิลเลอร์คาง กรอบหน้า หรือขมับ ต้องใช้กี่ c.c."
-    a_th: "แต่ละบริเวณใช้ไม่เท่ากัน คุณหมอจะบอกได้หลังดูหน้าจริง บางจุดใช้หัตถการอื่นช่วย เช่น HIFU หรือ Ejal40 แล้วจะดูสวยกว่าเติมฟิลเลอร์อย่างเดียว ฉีดฟิลเลอร์ครบ 2 c.c. รับสิทธิ์ Definisse Italy Hydrobooster 1 c.c."
+    a_th: "แต่ละบริเวณใช้ไม่เท่ากัน คุณหมอจะบอกได้หลังดูหน้าจริง บางจุดใช้หัตถการอื่นช่วย เช่น HIFU หรือ Ejal40 แล้วจะดูสวยกว่าเติมฟิลเลอร์อย่างเดียว"
     q_en: "How many c.c. are needed for the chin, jawline or temples?"
-    a_en: "Each area is different, and the doctor can only tell after seeing your face. Some spots look better with help from another treatment, such as HIFU or Ejal40, rather than filler alone. With 2 c.c. of filler, you receive 1 c.c. of Definisse Italy Hydrobooster."
+    a_en: "Each area is different, and the doctor can only tell after seeing your face. Some spots look better when another treatment, such as HIFU or Ejal40, does part of the work alongside the filler."
 avoid_th: ตั้งครรภ์หรือให้นมบุตร แพ้ไฮยาลูรอนิก ยาชากลุ่มลิโดเคน หรือเคยแพ้รุนแรงจนช็อก มีการติดเชื้อ สิวอักเสบ หรือเริมบริเวณที่จะฉีด มีแนวโน้มเกิดแผลเป็นนูน โรคลมชักที่ยังควบคุมไม่ได้ โรคพอร์ฟิเรีย เคยฉีดสารชนิดที่ร่างกายสลายไม่ได้ (เช่น ซิลิโคน) ในบริเวณนั้น และควรแจ้งคุณหมอก่อนถ้าทานยาละลายลิ่มเลือด ยาต้านเกล็ดเลือด ยาแก้ปวดกลุ่ม NSAIDs หรืออาหารเสริมอย่างกระเทียมหรือแปะก๊วย มีโรคภูมิคุ้มกันหรือทานยากดภูมิ แพ้หลายอย่าง หรือเพิ่งทำเลเซอร์หรือพีลลึก
 avoid_en: Pregnancy or breastfeeding; allergy to hyaluronic acid or lidocaine-type anaesthetics, or a history of anaphylaxis; infection, inflamed acne or cold sores at the area; a tendency to raised scars; uncontrolled epilepsy; porphyria; non-dissolvable fillers (such as silicone) previously injected in the area. Please tell the doctor first if you take blood thinners, antiplatelet drugs, NSAID painkillers or supplements such as garlic or ginkgo; have an autoimmune condition or take immunosuppressants; have multiple allergies; or have recently had laser or a deep peel.
 featured: false

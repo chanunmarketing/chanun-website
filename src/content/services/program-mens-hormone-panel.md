@@ -59,7 +59,7 @@ body_en: |
   - **Testosterone:** the main male hormone; low levels are linked with fatigue, reduced sex drive, muscle loss and mood changes
   - **E2 (estradiol):** oestrogen in men, made from testosterone; it matters for bones and sex drive, and levels that are too high can cause breast enlargement or fluid retention
 
-  Reading both together shows the balance between them, which a single value can't.
+  Reading both together gives the doctor a clearer view of your hormone balance than either value alone.
 
   **Lab standard, results within an hour**
 

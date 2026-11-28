@@ -59,7 +59,7 @@ body_en: |
 
   **Why Dr. PP recommends this formula**
 
-  Combined in one session, the three actives support each other, so the result covers plumpness, hydration and skin structure together, rather than one of them alone.
+  The three actives support each other, so your skin gets plumpness, hydration and stronger structure in one visit, which none of them gives alone.
 
   Dr. PP's injection technique also helps the face look lifted and fuller in a natural way. That makes Skin Trio a good fit for anyone who wants a fuller look but is not ready for mid-layer filler, or worries that filler might feel lumpy: the actives in Skin Trio are light skin boosters that spread through the skin, not a filler gel.
 

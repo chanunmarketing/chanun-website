@@ -4,7 +4,7 @@
   "title_th": "The Atelier Circle",
   "title_en": "The Atelier Circle",
   "intro_th": "The Atelier Circle คือโปรแกรมสมาชิกสำหรับคนที่ดูแลตัวเองกับเราในระยะยาว ยิ่งมาสม่ำเสมอ สิทธิ์ก็ยิ่งมากขึ้น ตั้งแต่ของขวัญเดือนเกิด ไปจนถึงการดูแลแบบส่วนตัวจากคุณหมอ",
-  "intro_en": "The Atelier Circle is a private space for those who choose long-term care. Every visit adds a little more longevity to you, and each tier opens deeper, more holistic care for your health and beauty, from a birthday-month gift to personal care with Dr. PP.",
+  "intro_en": "The Atelier Circle is our membership for people who look after themselves with us over the long term. The more regularly you visit, the more privileges you receive, from a birthday-month gift to personal care from your doctor.",
   "liff_url": "https://liff.line.me/2012246583-gTIDAHa2",
   "button_th": "สมัครหรือดูบัตรสมาชิกใน LINE",
   "button_en": "Join or view your card in LINE",
@@ -25,7 +25,7 @@
       "title_th": "รับสิทธิ์ตามระดับ",
       "title_en": "Enjoy your privileges",
       "text_th": "ใช้ดาวรับสิทธิ์พิเศษที่เคาน์เตอร์ และรับสิทธิ์เพิ่มขึ้นเมื่อเลื่อนระดับ ดูรายละเอียดทั้งหมดได้ในบัตรสมาชิก",
-      "text_en": "Use your stars for privileges at the counter, and unlock more as you move up a tier. Full details are on your card."
+      "text_en": "Use your stars for privileges at the counter, and receive more as you move up a tier. Full details are on your card."
     }
   ],
   "tiers": [
@@ -118,7 +118,7 @@
     "ราคาสมาชิกใช้กับราคาปกติรายครั้ง ใช้ร่วมกับราคาพิเศษอื่นไม่ได้ และใช้ได้เฉพาะเจ้าของบัตร",
     "การใช้ดาวรับสิทธิ์ทำที่เคาน์เตอร์คลินิก และไม่สามารถแลกเป็นเงินสด",
     "กรณีคืนเงิน ดาวที่ได้จากรายการนั้นจะถูกหักคืน",
-    "ระบบสมาชิกเก็บเฉพาะชื่อ เบอร์โทร วันเกิด และยอดชำระ ไม่เก็บข้อมูลหัตถการหรือข้อมูลสุขภาพ",
+    "คลินิกเก็บข้อมูลสมาชิก ได้แก่ ชื่อ เบอร์โทร วันเกิด ยอดชำระ นัดหมาย และโปรแกรมดูแลที่คุณใช้อยู่ เป็นความลับ และใช้เพื่อดูแลและแจ้งเตือนสมาชิกเท่านั้น",
     "คลินิกขอสงวนสิทธิ์ในการปรับเงื่อนไข โดยจะแจ้งสมาชิกล่วงหน้าทาง LINE OA"
   ],
   "terms_en": [
@@ -129,7 +129,7 @@
     "Member pricing applies to regular single-treatment prices, cannot be combined with other special pricing, and is for the card holder only.",
     "Stars are used at the clinic counter and cannot be exchanged for cash.",
     "If a payment is refunded, the stars earned from it are deducted.",
-    "The membership system stores only your name, phone number, birthday and payment totals. It does not store treatment or health information.",
+    "The clinic keeps your member details confidential: your name, phone number, birthday, payment totals, appointments and the care programmes you are using. They are used only to look after you and send you reminders.",
     "The clinic may update these terms and will notify members in advance via LINE OA."
   ]
 }

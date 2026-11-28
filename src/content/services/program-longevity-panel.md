@@ -69,7 +69,7 @@ faq:
   - q_th: "ตรวจเลือดสุขภาพที่ CHANUN ต่างจากที่อื่นอย่างไร"
     a_th: "รู้ผลภายใน 30–60 นาทีหลังเจาะเลือด และคุณหมออ่านผลให้ด้วยตัวเอง พร้อมอธิบายว่าค่าไหนควรดูแล และวางแผนต่อได้ทันที เช่น เลือกสูตร IV Drip ให้ตรงกับร่างกาย"
     q_en: "How is a blood test at CHANUN different?"
-    a_en: "Results are ready 30–60 minutes after the draw, and the doctor reviews them personally rather than just handing you a printout. The doctor explains which values need attention and can plan next steps straight away, such as choosing the right IV drip formula."
+    a_en: "Results are ready 30–60 minutes after the draw, and the doctor reviews them personally, explains which values need attention and can plan next steps straight away, such as choosing the right IV drip formula."
   - q_th: "ผลตรวจที่คลินิกเชื่อถือได้เท่าโรงพยาบาลไหม"
     a_th: "เชื่อถือได้ คลินิกใช้เครื่องวิเคราะห์ชีวเคมีอัตโนมัติที่ใช้หลักการวัดแบบเดียวกับห้องปฏิบัติการในโรงพยาบาล เครื่องสอบเทียบน้ำยาและควบคุมคุณภาพอัตโนมัติทุกครั้ง และคุณหมออ่านผลทุกรายการด้วยตัวเอง ข้อดีคือรู้ผลภายใน 1 ชั่วโมง ไม่ต้องรอส่งแล็บข้างนอก"
     q_en: "Are clinic results as reliable as a hospital's?"
@@ -106,7 +106,7 @@ published: true
 body_en: |
   **Know your body before you plan**
 
-  Longevity starts with knowing where your body stands today. A blood panel shows how your sugar, lipids, liver, kidneys and mineral balance are doing, so care is planned from real data rather than guesswork.
+  Longevity starts with knowing where your body stands today. A blood panel shows how your sugar, lipids, liver, kidneys and mineral balance are doing, so your care is planned from real data about your body.
 
   **Why every six months**
 

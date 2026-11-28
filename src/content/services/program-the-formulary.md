@@ -140,13 +140,13 @@ body_en: |
 
   Vitamins taken by mouth have to be absorbed in the gut, and the body absorbs less as the dose goes up. An IV drip delivers vitamins and minerals straight into the bloodstream. A study in the Annals of Internal Medicine (2004) found that intravenous vitamin C produced far higher blood levels than oral doses, and that oral levels level off at higher doses.
 
-  That said, for most people food is still the main source of nutrients. An IV drip helps during periods when the body needs more, or isn't absorbing well.
+  For most people, food is still the main source of nutrients. An IV drip adds support during periods when the body needs more, or isn't absorbing well.
 
   **The doctor chooses your formula**
 
   Before every session, the doctor asks about long-term conditions, medicines and allergies, and for high-dose vitamin C formulas, about G6PD deficiency and kidney health. Then the formula is matched to what your body needs right now.
 
-  If you don't have recent blood results, the doctor will suggest a blood panel at the clinic first with [Program Longevity Panel](/en/services/program-longevity-panel/), with results within an hour, so the formula is chosen from real data about your body rather than guesswork.
+  If you don't have recent blood results, the doctor will suggest a blood panel at the clinic first with [Program Longevity Panel](/en/services/program-longevity-panel/), with results within an hour, so the formula you get really fits your body.
 
   - **CBC (complete blood count):** checks for anaemia and gives an overview of your blood cells
   - **Electrolytes:** checks the balance of sodium, potassium and other minerals

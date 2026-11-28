@@ -11,7 +11,7 @@
           "q_th": "ยกกระชับหน้าแบบไม่ผ่าตัดที่ CHANUN มีอะไรบ้าง",
           "a_th": "ตัวหลักคือ U-One HIFU กับ Exilis Elite Monopolar-RF คุณหมอปิงปองมักแนะนำให้ทำคู่กัน เพราะสองเครื่องนี้ดูแลคนละชั้น HIFU ลงไปที่ SMAS ส่วน RF ดูแลชั้นไขมันใต้ผิวกับหนังแท้ ทำคู่กันจึงดูแลได้ครบ 3 ชั้น\n\nถ้าอยากปรับรูปทรงเพิ่ม มี Definisse Italy Filler และถ้ามีไขมันสะสมเฉพาะจุด มี Mesohyal Precision Slim",
           "q_en": "What non-surgical face lifting options does CHANUN offer?",
-          "a_en": "The main two are U-One HIFU and Exilis Elite Monopolar-RF, and Dr. PP usually suggests doing them together. They work on different layers: HIFU reaches the SMAS, while RF works on the fat beneath the skin and the dermis. Together they cover three layers, which gives a better result than either alone.\n\nTo reshape, there is Definisse Italy Filler, and for stubborn fat in specific spots, Mesohyal Precision Slim."
+          "a_en": "The main two are U-One HIFU and Exilis Elite Monopolar-RF, and Dr. PP usually suggests doing them together. They work on different layers: HIFU reaches the SMAS, while RF works on the fat beneath the skin and the dermis. Together they cover three layers.\n\nTo reshape, there is Definisse Italy Filler, and for stubborn fat in specific spots, Mesohyal Precision Slim."
         },
         {
           "q_th": "โครงสร้าง 5 ชั้นของใบหน้าคืออะไร",
@@ -23,7 +23,7 @@
           "q_th": "HIFU กับ RF ต่างกันอย่างไร ควรเลือกแบบไหน",
           "a_th": "HIFU ทำงานที่ชั้น SMAS ช่วยให้ชั้นนี้กระชับขึ้น และมีผลกับไขมันใต้ผิวบ้าง ส่วน Monopolar-RF ทำงานตื้นกว่า ที่ชั้นไขมันใต้ผิวกับหนังแท้ ช่วยลดไขมันและทำให้ผิวฟูขึ้นจากคอลลาเจนใหม่\n\nเพราะทำงานคนละชั้น คนส่วนใหญ่จึงได้ประโยชน์จากการทำคู่กันมากกว่าเลือกอย่างใดอย่างหนึ่ง",
           "q_en": "What is the difference between HIFU and RF, and which should I choose?",
-          "a_en": "HIFU works at the SMAS, tightening that layer with some effect on the fat beneath the skin. Monopolar-RF works higher up, in the subcutaneous layer and the dermis, reducing fat and plumping the skin with new collagen.\n\nBecause they work on different layers, the answer is usually not one or the other but both."
+          "a_en": "HIFU works at the SMAS, tightening that layer with some effect on the fat beneath the skin. Monopolar-RF works higher up, in the subcutaneous layer and the dermis, reducing fat and plumping the skin with new collagen.\n\nBecause they work on different layers, most people do better with both than with either one alone."
         },
         {
           "q_th": "ฟิลเลอร์กับ HIFU ต่างกันอย่างไร",
@@ -61,19 +61,19 @@
           "id": "signature",
           "name": "Signature Layers",
           "desc_th": "โปรแกรมผสมตามเทคนิค Triple Derma Layer ดูแลผิวครบ 3 ชั้นในครั้งเดียว",
-          "desc_en": "Combination programmes built on the Triple Derma Layer technique"
+          "desc_en": "Combination programmes built on the Triple Derma Layer technique, caring for all three layers in one session"
         },
         {
           "id": "hydration",
           "name": "Deep Hydration",
           "desc_th": "Hyaluronic Acid (HYA) · ผิวอิ่มน้ำ ฉ่ำ และดูสุขภาพดี",
-          "desc_en": "Hyaluronic Acid (HYA)"
+          "desc_en": "Hyaluronic Acid (HYA) · plump, dewy, healthy-looking skin"
         },
         {
           "id": "regeneration",
           "name": "Skin Regeneration",
           "desc_th": "Polynucleotide (PN) · ฟื้นฟูผิวให้แข็งแรงและซ่อมแซมตัวเองได้ดีขึ้น",
-          "desc_en": "Polynucleotide (PN)"
+          "desc_en": "Polynucleotide (PN) · helps skin grow stronger and repair itself better"
         },
         {
           "id": "pore",
@@ -222,7 +222,7 @@
           "q_th": "ECM คืออะไร ทำไมสำคัญกับผิว",
           "a_th": "ECM (Extracellular Matrix) คือโครงที่อยู่ระหว่างเซลล์ในชั้นหนังแท้ ประกอบด้วยคอลลาเจน อีลาสติน และไฮยาลูรอนิก ลองนึกถึงโครงที่ทำให้ผิวแน่น เด้ง และอุ้มน้ำได้\n\nอายุที่มากขึ้นกับแดดที่สะสมทำให้ ECM ค่อยๆ เสื่อม ผิวเลยบาง หย่อน และแห้งง่ายขึ้น Derma Longevity จึงเริ่มที่การดูแล ECM",
           "q_en": "What is the ECM, and why does it matter for skin?",
-          "a_en": "The ECM (extracellular matrix) is the framework between the cells of the dermis, made of collagen, elastin and hyaluronic acid. Think of it as what keeps skin firm, springy and able to hold water.\n\nAge and years of sun slowly wear it down, which is why skin turns thinner, looser and drier. Looking after the ECM is the heart of Derma Longevity."
+          "a_en": "The ECM (extracellular matrix) is the framework between the cells of the dermis, made of collagen, elastin and hyaluronic acid. Think of it as what keeps skin firm, springy and able to hold water.\n\nAge and years of sun slowly wear it down, which is why skin turns thinner, looser and drier. That is why Derma Longevity starts with caring for the ECM."
         },
         {
           "q_th": "ควรเริ่มจากโปรแกรมไหนดี",

@@ -62,7 +62,7 @@ body_en: |
 
   **Dosed by your blood level**
 
-  We don't inject everyone. The doctor checks your vitamin D level first, then decides:
+  The doctor always checks your vitamin D level first, then decides whether an injection is right for you:
 
   - **Below 20 ng/mL (deficient):** one injection, recheck at 3 months, and consider another only if still below 30
   - **20–29 ng/mL (insufficient):** one injection, or daily oral vitamin D instead

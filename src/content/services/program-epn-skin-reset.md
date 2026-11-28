@@ -6,7 +6,7 @@ subgroup: pore
 also_in: [scar, hair]
 image: /uploads/service-epn.jpg
 summary_th: "รวม Microneedling กับ Electroporation ไว้ในครั้งเดียว เปิดทางให้ High Concentration HYA ลงสู่ผิวได้ลึกขึ้น ช่วยเรื่องหลุมสิว รูขุมขน และเนื้อผิว ทำได้ทั้งผิวหน้าและหนังศีรษะ"
-summary_en: "EPN combines Microneedling and Electroporation in one session, opening tiny channels while carrying High Concentration HYA deeper into the skin. It helps acne scars, pores and texture and stimulates collagen, on the face or the scalp, with results visible from the first session."
+summary_en: "EPN combines Microneedling and Electroporation in one session, opening tiny channels while carrying High Concentration HYA deeper into the skin. It helps with acne scars, pores and texture, on the face or the scalp."
 price_from: "8900"
 price_grid:
   columns:
@@ -41,7 +41,7 @@ faq:
   - q_th: "รักษาหลุมสิวได้ไหม ต้องทำกี่ครั้ง"
     a_th: "ช่วยได้ จำนวนครั้งขึ้นกับปัญหาผิวของแต่ละคน ถ้าหลุมสิวลึกและชัด คุณหมอแนะนำ 2–3 ครั้ง ห่างกันอย่างน้อย 1 เดือน และถ้าทำร่วมกับงานฉีดผิวที่กระตุ้น Collagen และ Hyaluronic Acid ผลจะชัดกว่า"
     q_en: "Can it treat acne scars? How many sessions?"
-    a_en: "Yes. You can see a difference from the first session, but how many you need depends on your skin. For deep, visible acne scars, the doctor recommends 2–3 sessions at least a month apart, combined with skin injections that boost collagen and hyaluronic acid, for a clearer result."
+    a_en: "Yes. How many sessions you need depends on your skin. For deep, visible acne scars, the doctor recommends 2–3 sessions at least a month apart, combined with skin injections that boost collagen and hyaluronic acid, for a clearer result."
   - q_th: "ทำที่หนังศีรษะได้ไหม"
     a_th: "ได้ EPN ใช้ดูแลหนังศีรษะได้ ช่วยให้สารบำรุงซึมลงสู่หนังศีรษะได้ดีขึ้น คุณหมอจะประเมินสาเหตุของผมร่วงหรือผมบางก่อน แล้วออกแบบแผนให้เหมาะกับแต่ละคน"
     q_en: "Can it be used on the scalp?"
@@ -73,7 +73,7 @@ body_en: |
 
   **Results and plan**
 
-  - Results are visible from the first session, though the number of sessions depends on your skin
+  - The number of sessions depends on your skin
   - For deep, visible acne scars: 2–3 sessions, at least one month apart, combined with skin injections that boost collagen and hyaluronic acid
   - Suitable for the face and the scalp
 

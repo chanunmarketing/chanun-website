@@ -70,7 +70,7 @@ body_en: |
   - 500 HIFU shots to use across the year, placed by the doctor where you need them
   - Members can add more HIFU at 9 THB per shot
 
-  Collagen is not rebuilt in one visit; regular care is what makes results last. *For one person only, valid 12 months from purchase. Missed weeks do not carry over. Please book in advance. HIFU sessions are spaced as the doctor advises.*
+  Collagen isn't rebuilt in one visit, and regular care helps results last longer. *For one person only, valid 12 months from purchase. Missed weeks do not carry over. Please book in advance. HIFU sessions are spaced as the doctor advises.*
 ---
 HIFU (High-Intensity Focused Ultrasound) คือคลื่นอัลตราซาวด์ที่รวมเป็นจุดเล็กๆ ลงไปถึงชั้น SMAS ชั้นที่พยุงใบหน้าไว้ ซึ่งลึกกว่าที่ RF ไปถึง จึงเหมาะกับกรอบหน้าที่เริ่มไม่ชัด แก้มที่เริ่มตก และใต้คาง
 

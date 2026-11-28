@@ -11,12 +11,12 @@
   "welcome_subtitle_th": "Atelier of Longevity ดูแลคุณแบบ couture จากภายในสู่ภายนอก",
   "welcome_subtitle_en": "Atelier of Longevity. Couture care, from the inside out.",
   "hero_text_th": "ทุกแผนการดูแลที่ CHANUN เริ่มจากการพูดคุยและตรวจประเมินโดยแพทย์ เราอยากเข้าใจทั้งผิวและสุขภาพของคุณก่อน แล้วจึงออกแบบการดูแลที่พอดีกับคุณ ให้ผลลัพธ์ดูเป็นธรรมชาติและอยู่กับคุณได้นาน",
-  "hero_text_en": "Every plan at CHANUN begins with a doctor's assessment of your skin and your health, before we design personalised treatment for natural results that suit you over the long term.",
+  "hero_text_en": "Every plan at CHANUN begins with a conversation and a doctor's assessment. We want to understand your skin and your health first, then design care that fits you, for results that look natural and last.",
   "banner_image": "/uploads/banner.jpg",
   "banner_small_th": "แม่นยำในทุกชั้น",
   "banner_small_en": "Precision in every layer",
   "banner_title_th": "ดูแลให้ถูกชั้น ผลลัพธ์จึงเป็นธรรมชาติ",
-  "banner_title_en": "Treating the right layer is the key to a natural result.",
+  "banner_title_en": "Treat the right layer, and the result looks natural.",
   "pillars": [
     {
       "title_th": "แพทย์ลงมือเองทุกเคส",
@@ -54,5 +54,5 @@
   "cta_title_th": "เริ่ม Longevity Journey ของคุณ",
   "cta_title_en": "Begin your longevity journey",
   "cta_text_th": "การดูแลที่ดีเริ่มจากการพูดคุย ทัก LINE OA เพื่อนัดปรึกษาคุณหมอ แล้วเราจะออกแบบแผนที่พอดีกับคุณไปด้วยกัน",
-  "cta_text_en": "Fitted care begins with listening. Message our LINE OA to book an assessment with the doctor, and we'll design your plan together."
+  "cta_text_en": "Good care begins with a conversation. Message our LINE OA to book a consultation with the doctor, and we'll design a plan that fits you, together."
 }
