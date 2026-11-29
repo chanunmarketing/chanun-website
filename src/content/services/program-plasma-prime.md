@@ -59,9 +59,9 @@ faq:
     q_en: "What is Plasma Prime?"
     a_en: "Plasma Prime uses the Plasmalis device, a cold atmospheric plasma technology. It turns the air around the handpiece into plasma, producing molecules that help reduce bacteria and calm inflammation on the skin. The temperature at the skin stays close to body temperature, so it does not rely on heat the way lasers do."
   - q_th: "Cold Plasma (พลาสมาเย็น) รักษาสิวได้จริงไหม มีงานวิจัยไหม"
-    a_th: "มี งานวิจัยแบบสุ่มเปรียบเทียบครึ่งหน้า (split-face) ตีพิมพ์ปี 2021 พบว่าฝั่งที่ทำ Cold Plasma มีสิวอักเสบลดลงชัดเจนกว่าฝั่งที่ไม่ได้ทำ และไม่พบผลข้างเคียงร้ายแรง Cold Plasma เด่นเรื่องสิวอักเสบ ส่วนสิวอุดตัน คุณหมอมักใช้ร่วมกับวิธีอื่น"
+    a_th: "มี งานวิจัยแบบสุ่มเปรียบเทียบครึ่งหน้า (split-face) ตีพิมพ์ปี 2021 พบว่าฝั่งที่ทำ Cold Plasma สิวอักเสบลดลงราว 30–50% ในช่วงติดตามผล ขณะที่ฝั่งที่ไม่ได้ทำไม่ลดลงชัดเจน ความต่างของสองฝั่งเห็นชัดที่สุดในกลุ่มที่ทำครบ 10 ครั้ง และไม่พบผลข้างเคียงร้ายแรง Cold Plasma เด่นเรื่องสิวอักเสบ ส่วนสิวอุดตัน คุณหมอมักใช้ร่วมกับวิธีอื่น"
     q_en: "Does cold plasma really work for acne? Is there research?"
-    a_en: "Yes. A randomised split-face trial published in 2021 found that inflammatory acne fell significantly more on the plasma-treated side than on the untreated side, with no serious side effects. Cold plasma works best on inflamed spots; for clogged pores, the doctor usually combines it with other methods."
+    a_en: "Yes. A randomised split-face trial published in 2021 found that inflammatory acne on the plasma-treated side fell by roughly 30–50% over follow-up, while the untreated side showed no clear drop. The difference was clearest in people who completed 10 sessions, and there were no serious side effects. Cold plasma works best on inflamed spots; for clogged pores, the doctor usually combines it with other methods."
   - q_th: "Plasma Prime ต่างจากเลเซอร์อย่างไร"
     a_th: "เลเซอร์ใช้พลังงานแสงและความร้อน ส่วน Cold Plasma ใช้โมเลกุลที่เกิดจากพลาสมา ผิวไม่ร้อน จึงเหมาะกับผิวที่มีสิวอักเสบหรือผิวที่ไวต่อความร้อน และไม่ต้องพักหน้า ทำเสร็จแต่งหน้าได้ตามปกติ"
     q_en: "How is Plasma Prime different from laser?"
@@ -101,7 +101,7 @@ body_en: |
 
   **What the research says**
 
-  A randomised split-face trial published in 2021 found that inflammatory acne fell significantly more on the side treated with cold plasma than on the untreated side, with no serious side effects. Reviews of plasma dermatology describe its antibacterial and anti-inflammatory effects and its potential to support skin healing. The evidence is strongest for inflamed acne, which is why Dr. PP usually combines plasma with other methods for clogged pores and marks.
+  A randomised split-face trial published in 2021 found that inflammatory acne on the plasma-treated side fell by roughly 30–50% over follow-up, while the untreated side showed no clear drop. The difference was clearest in people who completed 10 sessions, and there were no serious side effects. Reviews of plasma dermatology describe its antibacterial and anti-inflammatory effects and its potential to support skin healing. The evidence is strongest for inflamed acne, which is why Dr. PP usually combines plasma with other methods for clogged pores and marks.
 
   **Dr. PP's combined technique**
 
@@ -132,7 +132,7 @@ Plasma Prime ใช้เครื่อง Plasmalis ซึ่งเป็น�
 
 **งานวิจัยว่าอย่างไร**
 
-งานวิจัยแบบสุ่มเปรียบเทียบครึ่งหน้า (split-face) ตีพิมพ์ปี 2021 พบว่าฝั่งที่ทำ Cold Plasma มีสิวอักเสบลดลงชัดเจนกว่าฝั่งที่ไม่ได้ทำ และไม่พบผลข้างเคียงร้ายแรง บทความทบทวนด้านพลาสมาในงานผิวหนังยังอธิบายว่า Cold Plasma ช่วยลดเชื้อ ลดการอักเสบ และช่วยการฟื้นตัวของผิว หลักฐานชัดที่สุดคือสิวอักเสบ คุณหมอปิงปองจึงมักใช้ร่วมกับวิธีอื่นเมื่อต้องดูแลสิวอุดตันและรอยสิว
+งานวิจัยแบบสุ่มเปรียบเทียบครึ่งหน้า (split-face) ตีพิมพ์ปี 2021 พบว่าฝั่งที่ทำ Cold Plasma สิวอักเสบลดลงราว 30–50% ในช่วงติดตามผล ขณะที่ฝั่งที่ไม่ได้ทำไม่ลดลงชัดเจน ความต่างของสองฝั่งเห็นชัดที่สุดในกลุ่มที่ทำครบ 10 ครั้ง และไม่พบผลข้างเคียงร้ายแรง บทความทบทวนด้านพลาสมาในงานผิวหนังยังอธิบายว่า Cold Plasma ช่วยลดเชื้อ ลดการอักเสบ และช่วยการฟื้นตัวของผิว หลักฐานชัดที่สุดคือสิวอักเสบ คุณหมอปิงปองจึงมักใช้ร่วมกับวิธีอื่นเมื่อต้องดูแลสิวอุดตันและรอยสิว
 
 **Combined technique ของคุณหมอปิงปอง**
 

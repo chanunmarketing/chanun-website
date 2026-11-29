@@ -77,7 +77,7 @@ body_en: |
   **What the research says**
 
   - A study in the Annals of Internal Medicine (2004) found that intravenous vitamin C produced far higher blood levels than oral doses, which level off as the dose rises.
-  - A randomised split-face trial published in 2021 found that inflamed acne fell significantly more on the side treated with cold plasma, with no serious side effects.
+  - A randomised split-face trial published in 2021 found that inflamed acne on the plasma-treated side fell by roughly 30–50%, while the untreated side showed no clear drop, with no serious side effects.
   - Vitamin C is a cofactor for the enzymes that build collagen, which is why caring from within supports skin repair.
 
   **Before you come**
@@ -106,7 +106,7 @@ body_en: |
 **งานวิจัยว่าอย่างไร**
 
 - งานวิจัยในวารสาร Annals of Internal Medicine (2004) พบว่าการให้วิตามินซีทางหลอดเลือดดำทำให้ระดับในเลือดสูงกว่าการทานอย่างชัดเจน ส่วนการทานขนาดสูงขึ้น ระดับในเลือดจะไม่เพิ่มตาม
-- งานวิจัยแบบสุ่มเปรียบเทียบครึ่งหน้า ตีพิมพ์ปี 2021 พบว่าฝั่งที่ทำ Cold Plasma มีสิวอักเสบลดลงชัดเจนกว่า และไม่พบผลข้างเคียงร้ายแรง
+- งานวิจัยแบบสุ่มเปรียบเทียบครึ่งหน้า ตีพิมพ์ปี 2021 พบว่าฝั่งที่ทำ Cold Plasma สิวอักเสบลดลงราว 30–50% ขณะที่ฝั่งที่ไม่ได้ทำไม่ลดลงชัดเจน และไม่พบผลข้างเคียงร้ายแรง
 - วิตามินซีเป็นตัวช่วยของเอนไซม์ที่ร่างกายใช้สร้างคอลลาเจน การดูแลจากภายในจึงช่วยเสริมการฟื้นตัวของผิว
 
 **ก่อนมาคลินิก**
