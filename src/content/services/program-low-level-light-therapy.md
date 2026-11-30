@@ -18,13 +18,13 @@ seo_title_th: "Low-Level Light Therapy แสงกระตุ้นราก�
 seo_title_en: "Low-Level Light Therapy for Hair Loss in Bangkok"
 faq:
   - q_th: "แสงช่วยเรื่องผมได้จริงไหม"
-    a_th: "มีงานวิจัยแบบสุ่มเทียบกับเครื่องหลอกหลายงาน เช่น งานวิจัยหลายศูนย์ใน American Journal of Clinical Dermatology (2014) พบว่าความหนาแน่นของเส้นผมเพิ่มขึ้นมากกว่ากลุ่มเครื่องหลอกทั้งในผู้ชายและผู้หญิง และไม่พบผลข้างเคียงร้ายแรง งานวิจัยเหล่านี้ใช้แสงอย่างสม่ำเสมอต่อเนื่องหลายเดือน"
+    a_th: "มีงานวิจัยแบบสุ่มเทียบกับเครื่องหลอกหลายงาน เช่น งานวิจัยหลายศูนย์ใน American Journal of Clinical Dermatology (2014) พบว่าความหนาแน่นของเส้นผมเพิ่มขึ้นมากกว่ากลุ่มเครื่องหลอกทั้งในผู้ชายและผู้หญิง และไม่พบผลข้างเคียงร้ายแรง งานวิจัยนี้ใช้แสงสัปดาห์ละ 3 ครั้ง ต่อเนื่อง 26 สัปดาห์"
     q_en: "Does light really help hair?"
-    a_en: "Several randomised, sham-controlled trials suggest it does. A multicentre study in the American Journal of Clinical Dermatology (2014) found a greater increase in hair density than with a sham device in both men and women, with no serious side effects. These studies used light regularly over several months."
+    a_en: "Several randomised, sham-controlled trials suggest it does. A multicentre study in the American Journal of Clinical Dermatology (2014) found a greater increase in hair density than with a sham device in both men and women, with no serious side effects. That study treated the scalp three times a week for 26 weeks."
   - q_th: "ต้องทำบ่อยแค่ไหน"
-    a_th: "แสงได้ผลเมื่อทำสม่ำเสมอ คุณหมอจะแนะนำความถี่ตามแผนของคุณ และมักใช้เสริมระหว่างนัดฉีด Program Hair Root Awakening หรือควบคู่กับยาที่คุณหมอสั่ง"
+    a_th: "งานวิจัยหลักใช้แสงสัปดาห์ละ 3 ครั้ง ต่อเนื่อง 26 สัปดาห์ คุณหมอจึงแนะนำช่วงแรกสัปดาห์ละ 2–3 ครั้ง อย่างน้อย 3 เดือน แล้วลดเหลือสัปดาห์ละครั้งเพื่อรักษาผล และมักใช้เสริมระหว่างนัดฉีด Program Hair Root Awakening หรือควบคู่กับยาที่คุณหมอสั่ง"
     q_en: "How often should I come?"
-    a_en: "Light works when it is used consistently. The doctor will suggest how often to come as part of your plan, often between Program Hair Root Awakening sessions or alongside prescribed medication."
+    a_en: "The main trials used light three times a week for 26 weeks, so the doctor usually suggests 2–3 sessions a week for at least 3 months, then once a week to maintain. It is often used between Program Hair Root Awakening sessions or alongside prescribed medication."
   - q_th: "รู้สึกอย่างไรระหว่างทำ"
     a_th: "รู้สึกสบาย ไม่ร้อน แค่นั่งหรือนอนพักใต้แสงสีแดง 30 นาที ระหว่างนั้นเราลงมาสก์ดูแลผิวหน้าให้ไปพร้อมกัน ทำเสร็จสระผมหรือแต่งผมได้ตามปกติ"
     q_en: "What does it feel like?"
@@ -44,7 +44,7 @@ body_en: |
   - A multicentre, randomised, sham-controlled study in the American Journal of Clinical Dermatology (2014) found a greater increase in hair density than with a sham device in both men and women, with no serious side effects.
   - A 24-week randomised, double-blind trial in Dermatologic Surgery (2013) found greater hair density and diameter with light therapy than with a sham device.
 
-  These studies used light regularly over several months, so results build with consistent sessions.
+  The main trial treated the scalp three times a week for 26 weeks, so results build with consistent sessions: usually 2–3 a week for the first 3 months, then once a week to maintain.
 
   **How Dr. PP uses it**
 
@@ -65,7 +65,7 @@ Low-Level Light Therapy ใช้แสงสีแดงพลังงาน�
 - งานวิจัยหลายศูนย์แบบสุ่มเทียบกับเครื่องหลอก ตีพิมพ์ใน American Journal of Clinical Dermatology (2014) พบว่าความหนาแน่นของเส้นผมเพิ่มขึ้นมากกว่ากลุ่มเครื่องหลอก ทั้งในผู้ชายและผู้หญิง และไม่พบผลข้างเคียงร้ายแรง
 - งานวิจัยแบบสุ่มปกปิดสองทาง 24 สัปดาห์ ใน Dermatologic Surgery (2013) พบว่ากลุ่มที่ได้รับแสงมีความหนาแน่นและขนาดเส้นผมเพิ่มขึ้นมากกว่ากลุ่มเครื่องหลอก
 
-งานวิจัยเหล่านี้ใช้แสงอย่างสม่ำเสมอต่อเนื่องหลายเดือน ผลจึงค่อยๆ เพิ่มขึ้นเมื่อทำต่อเนื่อง
+งานวิจัยหลักใช้แสงสัปดาห์ละ 3 ครั้ง ต่อเนื่อง 26 สัปดาห์ ผลจึงค่อยๆ เพิ่มขึ้นเมื่อทำสม่ำเสมอ คุณหมอแนะนำช่วงแรกสัปดาห์ละ 2–3 ครั้ง อย่างน้อย 3 เดือน แล้วลดเหลือสัปดาห์ละครั้งเพื่อรักษาผล
 
 **คุณหมอใช้อย่างไร**
 

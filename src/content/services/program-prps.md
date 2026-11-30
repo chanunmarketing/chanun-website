@@ -3,8 +3,8 @@ name_en: "Program PRPS"
 name_th: "พลาสมาเข้มข้นจากเลือดของคุณเอง"
 category: "hair"
 image: "/uploads/service-prps.jpg"
-summary_th: "PRPS คือพลาสมาที่มีเกล็ดเลือดเข้มข้น เตรียมจากเลือดของคุณเองด้วยระบบหลอดจากอเมริกา เกล็ดเลือดปล่อยสารช่วยการเจริญเติบโตที่ช่วยดูแลรากผม และใช้ฟื้นฟูผิวหน้าได้ด้วย โดยใช้หลอดแยกสำหรับหนังศีรษะและผิวหน้า"
-summary_en: "PRPS is plasma rich in platelets, prepared from your own blood with an American tube system. The platelets release growth factors that support hair roots, and it can also be used to refresh facial skin, with separate tubes for the scalp and the face."
+summary_th: "PRPS คือพลาสมาที่มีเกล็ดเลือดเข้มข้น เตรียมจากเลือดของคุณเองด้วยระบบ Selphyl จากอเมริกา เกล็ดเลือดปล่อยสารช่วยการเจริญเติบโตที่ช่วยดูแลรากผม และใช้ฟื้นฟูผิวหน้าได้ด้วย โดยใช้หลอดแยกสำหรับหนังศีรษะและผิวหน้า"
+summary_en: "PRPS is plasma rich in platelets, prepared from your own blood with the Selphyl system from the USA. The platelets release growth factors that support hair roots, and it can also be used to refresh facial skin, with separate tubes for the scalp and the face."
 price_from: "3900"
 prices:
   - item_th: "PRPS · 5 c.c."
@@ -24,9 +24,9 @@ seo_title_th: "ฉีด PRP ผมบาง ผมร่วง ฟื้นฟ�
 seo_title_en: "PRP for Hair Loss and Skin in Bangkok | Program PRPS"
 faq:
   - q_th: "PRPS คืออะไร ต่างจาก PRP ทั่วไปอย่างไร"
-    a_th: "PRPS คือพลาสมาที่มีเกล็ดเลือดเข้มข้น (Platelet-Rich Plasma) เตรียมจากเลือดของคุณเอง เราใช้ระบบหลอดและเครื่องปั่นจากอเมริกาที่ออกแบบมาให้แยกเกล็ดเลือดได้สม่ำเสมอ และมีหลอดแยกสำหรับฉีดหนังศีรษะและฉีดผิวหน้า"
+    a_th: "PRPS คือพลาสมาที่มีเกล็ดเลือดเข้มข้น (Platelet-Rich Plasma) เตรียมจากเลือดของคุณเอง เราใช้ระบบ Selphyl จากอเมริกา ซึ่งได้มาตรฐาน CE และผ่านการรับรองจาก FDA สหรัฐอเมริกาเป็นเครื่องมือแพทย์ ระบบนี้แยกเม็ดเลือดแดงและเม็ดเลือดขาวออกเกือบทั้งหมด ได้พลาสมาที่สม่ำเสมอ และมีหลอดแยกสำหรับฉีดหนังศีรษะและฉีดผิวหน้า"
     q_en: "What is PRPS, and how is it different from ordinary PRP?"
-    a_en: "PRPS is platelet-rich plasma prepared from your own blood. We use an American tube and centrifuge system designed to separate platelets consistently, with separate tubes for the scalp and for the face."
+    a_en: "PRPS is platelet-rich plasma prepared from your own blood. We use the Selphyl system from the USA, which is CE-marked and FDA-cleared as a medical device. It removes almost all red and white blood cells for a consistent plasma, with separate tubes for the scalp and for the face."
   - q_th: "ฉีดผมกับฉีดหน้าใช้ปริมาณเท่าไร"
     a_th: "ขึ้นกับขนาดของบริเวณที่ทำ ผมบางเฉพาะจุดอาจใช้ 5 c.c. ถ้าบางกว้างทั้งศีรษะมักใช้ 10–20 c.c. ส่วนผิวหน้าส่วนใหญ่ใช้ 5–10 c.c. คุณหมอแนะนำหลังดูหนังศีรษะหรือผิวของคุณ"
     q_en: "How much is needed for hair or face?"
@@ -47,7 +47,7 @@ published: true
 body_en: |
   **What PRPS is**
 
-  PRPS is plasma rich in platelets, made from a small amount of your own blood. We use an American tube and centrifuge system that separates platelets consistently, with separate tubes for the scalp and the face. Platelets carry growth factors, the body's own signals for repair. Placed in the scalp or skin, they help hair roots stay in their growing phase for longer and help skin repair itself.
+  PRPS is plasma rich in platelets, made from a small amount of your own blood. We use the Selphyl system from the USA, CE-marked and FDA-cleared as a medical device. It removes almost all red and white blood cells, with separate tubes for the scalp and the face. Platelets carry growth factors, the body's own signals for repair. Placed in the scalp or skin, they help hair roots stay in their growing phase for longer and help skin repair itself.
 
   **For hair**
 
@@ -66,7 +66,7 @@ body_en: |
 ---
 **PRPS คืออะไร**
 
-PRPS คือพลาสมาที่มีเกล็ดเลือดเข้มข้น เตรียมจากเลือดของคุณเองปริมาณเล็กน้อย เราใช้ระบบหลอดและเครื่องปั่นจากอเมริกาที่แยกเกล็ดเลือดได้สม่ำเสมอ และมีหลอดแยกสำหรับหนังศีรษะกับผิวหน้า เกล็ดเลือดมีสารช่วยการเจริญเติบโต ซึ่งเป็นสัญญาณซ่อมแซมตามธรรมชาติของร่างกาย เมื่อฉีดเข้าหนังศีรษะหรือผิว จะช่วยให้รากผมอยู่ในช่วงกำลังโตได้นานขึ้น และช่วยให้ผิวซ่อมแซมตัวเองได้ดีขึ้น
+PRPS คือพลาสมาที่มีเกล็ดเลือดเข้มข้น เตรียมจากเลือดของคุณเองปริมาณเล็กน้อย เราใช้ระบบ Selphyl จากอเมริกา ได้มาตรฐาน CE และผ่านการรับรองจาก FDA สหรัฐอเมริกาเป็นเครื่องมือแพทย์ ระบบนี้แยกเม็ดเลือดแดงและเม็ดเลือดขาวออกเกือบทั้งหมด และมีหลอดแยกสำหรับหนังศีรษะกับผิวหน้า เกล็ดเลือดมีสารช่วยการเจริญเติบโต ซึ่งเป็นสัญญาณซ่อมแซมตามธรรมชาติของร่างกาย เมื่อฉีดเข้าหนังศีรษะหรือผิว จะช่วยให้รากผมอยู่ในช่วงกำลังโตได้นานขึ้น และช่วยให้ผิวซ่อมแซมตัวเองได้ดีขึ้น
 
 **สำหรับผม**
 

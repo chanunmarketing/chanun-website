@@ -50,9 +50,9 @@ faq:
     q_en: "Do I also need medication?"
     a_en: "It depends on the cause and how advanced the thinning is. Hereditary thinning usually responds best when the injections are combined with medication prescribed by the doctor, who will always explain the benefits and side effects first. Medication is available at the clinic; please ask at the counter for prices."
   - q_th: "เจ็บไหม ต้องพักฟื้นหรือเปล่า"
-    a_th: "คุณหมอทายาชาก่อน ระหว่างฉีดจะรู้สึกตึงหรือแสบเป็นจุดๆ ใช้เวลารวมประมาณ 45–60 นาที รวมเจาะเลือดและปั่นแยกพลาสมา หลังทำหนังศีรษะอาจแดงหรือกดเจ็บเล็กน้อย 1–2 วัน กลับไปใช้ชีวิตได้ตามปกติ"
+    a_th: "คุณหมอทายาชาก่อน ระหว่างฉีดจะรู้สึกตึงหรือแสบเป็นจุดๆ ใช้เวลารวมประมาณ 45–60 นาที รวมเจาะเลือดและปั่นแยกพลาสมา หลังทำหนังศีรษะอาจแดงหรือกดเจ็บเล็กน้อย 1–2 วัน สระผมและใช้ชีวิตได้ตามปกติ แนะนำงดทำสีผมไปก่อนสักระยะ"
     q_en: "Does it hurt? Is there downtime?"
-    a_en: "Numbing cream is applied first. You will feel small points of pressure or stinging during the injections. The whole visit takes about 45–60 minutes, including the blood draw and spinning the plasma. Your scalp may be a little red or tender for 1–2 days, and you can go about your day as usual."
+    a_en: "Numbing cream is applied first. You will feel small points of pressure or stinging during the injections. The whole visit takes about 45–60 minutes, including the blood draw and spinning the plasma. Your scalp may be a little red or tender for 1–2 days. You can wash your hair and go about your day as usual; we suggest holding off on hair colouring for a while."
 avoid_th: "ตั้งครรภ์หรือให้นมบุตร แพ้ปลาหรืออาหารทะเล (PN สกัดจาก DNA ของปลาแซลมอน) มีโรคเลือดหรือเกล็ดเลือดต่ำ ทานยาละลายลิ่มเลือดหรือยาต้านเกล็ดเลือด (แจ้งคุณหมอก่อน) มีไข้หรือติดเชื้อในร่างกาย มีแผล การติดเชื้อ หรือโรคผิวหนังที่กำลังกำเริบบนหนังศีรษะ กำลังรักษามะเร็งหรือรับเคมีบำบัด และโรคภูมิคุ้มกันที่กำลังกำเริบ"
 avoid_en: "Pregnancy or breastfeeding; allergy to fish or seafood (PN is derived from salmon DNA); blood disorders or low platelets; blood thinners or antiplatelet drugs (please tell the doctor first); fever or an active infection; wounds, infection or an active skin condition on the scalp; current cancer treatment or chemotherapy; an active autoimmune flare."
 featured: false
@@ -68,7 +68,7 @@ body_en: |
   Program Hair Root Awakening combines two injections into the thinning areas of the scalp:
 
   - **PN 2% (polynucleotide)** helps calm inflammation around the roots, encourages growth factors and supports new blood vessels that feed the hair root.
-  - **PRPS** is plasma rich in platelets, prepared from a small amount of your own blood with an American tube system. The platelets release growth factors that help hair roots stay in their growing phase for longer.
+  - **PRPS** is plasma rich in platelets, prepared from a small amount of your own blood with the Selphyl system from the USA. The platelets release growth factors that help hair roots stay in their growing phase for longer.
 
   Dr. PP chooses the type of PN (Vitaran or Luna Healer) and the amount of PRPS for the size of the thinning area.
 
@@ -83,7 +83,7 @@ body_en: |
   - A small blood draw, then the plasma is spun and prepared while numbing cream takes effect; about 45–60 minutes in all
   - Tiny injections across the thinning areas
   - Mild redness or tenderness for 1–2 days
-  - Wash your hair from the next day; avoid colouring, perming or straightening for about a week, and saunas or hard exercise for 24 hours
+  - You can wash your hair and go about your day as usual; we suggest holding off on hair colouring for a while
   - Usually 4 sessions about 4 weeks apart, then maintenance as the doctor advises
 ---
 **ทำไมผมจึงบางลง**
@@ -95,7 +95,7 @@ body_en: |
 Program Hair Root Awakening ฉีดสองอย่างเข้าสู่หนังศีรษะบริเวณที่ผมบาง
 
 - **PN 2% (Polynucleotide)** ช่วยลดการอักเสบรอบรากผม กระตุ้นสารช่วยการเจริญเติบโต และช่วยให้มีเส้นเลือดมาเลี้ยงรากผมมากขึ้น
-- **PRPS** คือพลาสมาที่มีเกล็ดเลือดเข้มข้น เตรียมจากเลือดของคุณเองปริมาณเล็กน้อยด้วยระบบหลอดจากอเมริกา เกล็ดเลือดจะปล่อยสารช่วยการเจริญเติบโต ที่ช่วยให้รากผมอยู่ในช่วงกำลังโตได้นานขึ้น
+- **PRPS** คือพลาสมาที่มีเกล็ดเลือดเข้มข้น เตรียมจากเลือดของคุณเองปริมาณเล็กน้อยด้วยระบบ Selphyl จากอเมริกา เกล็ดเลือดจะปล่อยสารช่วยการเจริญเติบโต ที่ช่วยให้รากผมอยู่ในช่วงกำลังโตได้นานขึ้น
 
 คุณหมอเลือกชนิดของ PN (Vitaran หรือ Luna Healer) และปริมาณ PRPS ตามขนาดของบริเวณที่ผมบาง
 
@@ -110,5 +110,5 @@ Program Hair Root Awakening ฉีดสองอย่างเข้าสู�
 - เจาะเลือดเล็กน้อย แล้วปั่นแยกพลาสมาระหว่างรอยาชาออกฤทธิ์ ใช้เวลารวมประมาณ 45–60 นาที
 - ฉีดเป็นจุดเล็กๆ ทั่วบริเวณที่ผมบาง
 - หนังศีรษะอาจแดงหรือกดเจ็บเล็กน้อย 1–2 วัน
-- สระผมได้ตั้งแต่วันรุ่งขึ้น งดทำสี ดัด หรือยืดผมประมาณ 1 สัปดาห์ และงดซาวน่าหรือออกกำลังกายหนัก 24 ชั่วโมง
+- สระผมและใช้ชีวิตได้ตามปกติ แนะนำงดทำสีผมไปก่อนสักระยะ
 - ส่วนใหญ่ทำ 4 ครั้ง ห่างกันประมาณ 4 สัปดาห์ แล้วดูแลต่อตามที่คุณหมอแนะนำ
