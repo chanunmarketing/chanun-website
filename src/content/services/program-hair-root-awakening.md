@@ -3,20 +3,20 @@ name_en: "Program Hair Root Awakening"
 name_th: "ศิลปะแห่งการดูแลรากผม"
 category: "hair"
 image: "/uploads/service-hair-root.jpg"
-summary_th: "ฉีด PN 2% คู่กับ PRPS พลาสมาเข้มข้นจากเลือดของคุณเอง เข้าสู่หนังศีรษะบริเวณที่ผมบาง ช่วยลดการอักเสบรอบรากผมและส่งสารช่วยการเจริญเติบโตให้รากผม คุณหมอตรวจหนังศีรษะและหาสาเหตุก่อน แล้วเลือกแบบ Standard หรือ Intensive ตามพื้นที่ผมบางของคุณ"
-summary_en: "PN 2% paired with PRPS, a concentrated plasma made from your own blood, injected into thinning areas of the scalp. It helps calm inflammation around the hair roots and delivers growth factors to them. Dr. PP checks your scalp and the cause first, then chooses Standard or Intensive for the size of the thinning area."
+summary_th: "ฉีด PN 2% คู่กับ Bio-Active Repair (PRPS) พลาสมาเข้มข้นจากเลือดของคุณเอง เข้าสู่หนังศีรษะบริเวณที่ผมบาง ช่วยลดการอักเสบรอบรากผมและส่งสารช่วยการเจริญเติบโตให้รากผม คุณหมอตรวจหนังศีรษะและหาสาเหตุก่อน แล้วเลือกแบบ Standard หรือ Intensive ตามพื้นที่ผมบางของคุณ"
+summary_en: "PN 2% paired with Bio-Active Repair (PRPS), a concentrated plasma made from your own blood, injected into thinning areas of the scalp. It helps calm inflammation around the hair roots and delivers growth factors to them. Dr. PP checks your scalp and the cause first, then chooses Standard or Intensive for the size of the thinning area."
 price_from: "11900"
 prices:
-  - item_th: "Standard · Vitaran 2 c.c. + PRPS 5 c.c. · 1 ครั้ง"
-    item_en: "Standard · Vitaran 2 c.c. + PRPS 5 c.c. · 1 session"
+  - item_th: "Standard · Vitaran 2 c.c. + Bio-Active Repair 5 c.c. · 1 ครั้ง"
+    item_en: "Standard · Vitaran 2 c.c. + Bio-Active Repair 5 c.c. · 1 session"
     price: "11900"
   - item_th: "Course Privilege · Standard 4 ครั้ง"
     item_en: "Course Privilege · Standard, 4 sessions"
     price: "39900"
     note_th: "เฉลี่ยครั้งละ 9,975 บาท"
     note_en: "Averages 9,975 THB per session"
-  - item_th: "Intensive · Luna Healer 4 c.c. + PRPS 10 c.c. · 1 ครั้ง"
-    item_en: "Intensive · Luna Healer 4 c.c. + PRPS 10 c.c. · 1 session"
+  - item_th: "Intensive · Luna Healer 4 c.c. + Bio-Active Repair 10 c.c. · 1 ครั้ง"
+    item_en: "Intensive · Luna Healer 4 c.c. + Bio-Active Repair 10 c.c. · 1 session"
     price: "15900"
   - item_th: "Course Privilege · Intensive 4 ครั้ง"
     item_en: "Course Privilege · Intensive, 4 sessions"
@@ -32,9 +32,9 @@ faq:
     a_th: "ที่พบบ่อยที่สุดคือผมบางจากพันธุกรรมและฮอร์โมน รากผมค่อยๆ เล็กลง เส้นผมจึงบางและสั้นลงทีละรอบ ส่วนสาเหตุอื่นมีทั้งผมร่วงหลังเจ็บป่วยหรือช่วงเครียด ขาดธาตุเหล็ก ไทรอยด์ผิดปกติ และผมร่วงเป็นหย่อม คุณหมอจึงส่องดูหนังศีรษะและซักประวัติก่อน ถ้าจำเป็นจะแนะนำตรวจเลือดเพิ่ม เพราะแต่ละสาเหตุรักษาต่างกัน"
     q_en: "What causes hair loss and thinning?"
     a_en: "The most common cause is hereditary, hormone-related thinning: hair roots slowly shrink, so each new hair grows finer and shorter. Other causes include shedding after illness or stress, low iron, thyroid problems and patchy hair loss. The doctor examines your scalp and asks about your history first, and may suggest a blood test, because each cause is treated differently."
-  - q_th: "PN กับ PRPS ช่วยเรื่องผมอย่างไร"
+  - q_th: "PN กับ Bio-Active Repair (PRPS) ช่วยเรื่องผมอย่างไร"
     a_th: "PN ช่วยลดการอักเสบรอบรากผม กระตุ้นสารช่วยการเจริญเติบโต และช่วยให้มีเส้นเลือดมาเลี้ยงรากผมมากขึ้น ส่วน PRPS คือพลาสมาที่มีเกล็ดเลือดเข้มข้นจากเลือดของคุณเอง เกล็ดเลือดปล่อยสารช่วยการเจริญเติบโตที่ช่วยให้รากผมอยู่ในช่วงกำลังโตได้นานขึ้น ใช้คู่กันจึงดูแลรากผมได้จากหลายทาง"
-    q_en: "How do PN and PRPS help hair?"
+    q_en: "How do PN and Bio-Active Repair (PRPS) help hair?"
     a_en: "PN helps calm inflammation around the hair roots, encourages growth factors and supports new blood vessels that feed the roots. PRPS is plasma rich in platelets from your own blood; the platelets release growth factors that help hair roots stay in their growing phase for longer. Together they support the roots in more than one way."
   - q_th: "มีงานวิจัยรองรับไหม"
     a_th: "มี งานวิจัยในคนไทยตีพิมพ์ใน Archives of Dermatological Research ปี 2025 ฉีด PN ให้ผู้ที่ผมบางจากพันธุกรรม 28 คน 4 ครั้ง ห่างกัน 4 สัปดาห์ พบว่าเส้นผมหนาขึ้นและความหนาแน่นของผมเพิ่มขึ้นตั้งแต่ 1 เดือนหลังเริ่มฉีด ผู้ป่วย 82.1% ประเมินว่าดีขึ้น และไม่พบผลข้างเคียงร้ายแรง ส่วน PRP มีการรวบรวมงานวิจัยแบบสุ่ม 9 งาน 238 คน (2023) พบว่าความหนาแน่นของผมเพิ่มขึ้นมากกว่ากลุ่มยาหลอกที่ 3 และ 6 เดือน"
@@ -67,7 +67,7 @@ body_en: |
   Program Hair Root Awakening combines two injections into the thinning areas of the scalp:
 
   - **PN 2% (polynucleotide)** helps calm inflammation around the roots, encourages growth factors and supports new blood vessels that feed the hair root.
-  - **PRPS** is plasma rich in platelets, prepared from a small amount of your own blood with the Selphyl system from the USA. The platelets release growth factors that help hair roots stay in their growing phase for longer.
+  - **Bio-Active Repair (PRPS)** is plasma rich in platelets, prepared from a small amount of your own blood with the Selphyl system from the USA. The platelets release growth factors that help hair roots stay in their growing phase for longer.
 
   Dr. PP chooses the type of PN (Vitaran or Luna Healer) and the amount of PRPS for the size of the thinning area.
 
@@ -94,7 +94,7 @@ body_en: |
 Program Hair Root Awakening ฉีดสองอย่างเข้าสู่หนังศีรษะบริเวณที่ผมบาง
 
 - **PN 2% (Polynucleotide)** ช่วยลดการอักเสบรอบรากผม กระตุ้นสารช่วยการเจริญเติบโต และช่วยให้มีเส้นเลือดมาเลี้ยงรากผมมากขึ้น
-- **PRPS** คือพลาสมาที่มีเกล็ดเลือดเข้มข้น เตรียมจากเลือดของคุณเองปริมาณเล็กน้อยด้วยระบบ Selphyl จากอเมริกา เกล็ดเลือดจะปล่อยสารช่วยการเจริญเติบโต ที่ช่วยให้รากผมอยู่ในช่วงกำลังโตได้นานขึ้น
+- **Bio-Active Repair (PRPS)** คือพลาสมาที่มีเกล็ดเลือดเข้มข้น เตรียมจากเลือดของคุณเองปริมาณเล็กน้อยด้วยระบบ Selphyl จากอเมริกา เกล็ดเลือดจะปล่อยสารช่วยการเจริญเติบโต ที่ช่วยให้รากผมอยู่ในช่วงกำลังโตได้นานขึ้น
 
 คุณหมอเลือกชนิดของ PN (Vitaran หรือ Luna Healer) และปริมาณ PRPS ตามขนาดของบริเวณที่ผมบาง
 

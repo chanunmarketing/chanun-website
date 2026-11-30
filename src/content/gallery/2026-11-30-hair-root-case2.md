@@ -1,7 +1,7 @@
 ---
 images:
   - /uploads/muses/hair-root-case2.jpg
-program: Program Hair Root Awakening (PN 2% + PRPS)
+program: Program Hair Root Awakening (PN 2% + Bio-Active Repair)
 category: hair
 person: ""
 is_muse: false
