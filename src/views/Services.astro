@@ -5,7 +5,7 @@ import site from '../data/site.json';
 import { type Lang, href, pick, ui } from '../lib/i18n';
 import { md } from '../lib/md';
 import categoryData from '../data/categories.json';
-import { catDesc, catName, categoryOrder, getServices, subgroupsOf } from '../lib/data';
+import { catDesc, catName, categoryOrder, getServices, sortPrice, subgroupsOf } from '../lib/data';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = ui[lang];
@@ -13,7 +13,7 @@ const services = await getServices();
 const cats = [...new Set([...categoryOrder, ...services.map((s) => s.data.category)])]
   .map((c) => {
     const items = services.filter((s) => s.data.category === c || (s.data.also_in ?? []).includes(c))
-      .sort((x, y) => Number(x.data.category !== c) - Number(y.data.category !== c));
+      .sort((x, y) => sortPrice(x) - sortPrice(y) || x.data.order - y.data.order);
     const defs = subgroupsOf(c);
     const groups = defs.length
       ? [

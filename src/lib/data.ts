@@ -47,3 +47,18 @@ export async function getGallery() {
     (a, b) => a.data.order - b.data.order || a.id.localeCompare(b.id),
   );
 }
+
+/** Price used to order programmes from lowest to highest within a category. */
+export function sortPrice(s: { data: { price_from?: string | null; prices?: { price?: string | null }[] | null } }) {
+  const num = (v?: string | null) => {
+    const m = String(v ?? '').replace(/,/g, '').match(/\d+(\.\d+)?/);
+    return m ? Number(m[0]) : NaN;
+  };
+  const from = String(s.data.price_from ?? '');
+  if (from.includes('/shot')) {
+    const totals = (s.data.prices ?? []).map((p) => String(p.price ?? '')).filter((v) => v && !v.includes('/')).map(num).filter((n) => !isNaN(n));
+    if (totals.length) return Math.min(...totals);
+  }
+  const n = num(from);
+  return isNaN(n) ? Number.POSITIVE_INFINITY : n;
+}
