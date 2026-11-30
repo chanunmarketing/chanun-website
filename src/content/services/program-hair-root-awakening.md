@@ -50,9 +50,9 @@ faq:
     q_en: "Do I also need medication?"
     a_en: "It depends on the cause and how advanced the thinning is. Hereditary thinning usually responds best when the injections are combined with medication prescribed by the doctor, who will always explain the benefits and side effects first. Medication is available at the clinic; please ask at the counter for prices."
   - q_th: "เจ็บไหม ต้องพักฟื้นหรือเปล่า"
-    a_th: "คุณหมอทายาชาก่อน ระหว่างฉีดจะรู้สึกตึงหรือแสบเป็นจุดๆ ใช้เวลารวมประมาณ 45–60 นาที รวมเจาะเลือดและปั่นแยกพลาสมา หลังทำหนังศีรษะอาจแดงหรือกดเจ็บเล็กน้อย 1–2 วัน สระผมและใช้ชีวิตได้ตามปกติ แนะนำงดทำสีผมไปก่อนสักระยะ"
+    a_th: "คุณหมอทายาชาก่อน ระหว่างฉีดจะรู้สึกตึงหรือแสบเป็นจุดๆ ใช้เวลารวมประมาณ 45–60 นาที รวมเจาะเลือดและปั่นแยกพลาสมา หลังทำหนังศีรษะอาจแดงหรือกดเจ็บเล็กน้อย 1–2 วัน สระผมและใช้ชีวิตได้ตามปกติ แนะนำงดทำสีผม 2 สัปดาห์"
     q_en: "Does it hurt? Is there downtime?"
-    a_en: "Numbing cream is applied first. You will feel small points of pressure or stinging during the injections. The whole visit takes about 45–60 minutes, including the blood draw and spinning the plasma. Your scalp may be a little red or tender for 1–2 days. You can wash your hair and go about your day as usual; we suggest holding off on hair colouring for a while."
+    a_en: "Numbing cream is applied first. You will feel small points of pressure or stinging during the injections. The whole visit takes about 45–60 minutes, including the blood draw and spinning the plasma. Your scalp may be a little red or tender for 1–2 days. You can wash your hair and go about your day as usual; please avoid colouring your hair for 2 weeks."
 avoid_th: "ตั้งครรภ์หรือให้นมบุตร แพ้ปลาหรืออาหารทะเล (PN สกัดจาก DNA ของปลาแซลมอน) มีโรคเลือดหรือเกล็ดเลือดต่ำ ทานยาละลายลิ่มเลือดหรือยาต้านเกล็ดเลือด (แจ้งคุณหมอก่อน) มีไข้หรือติดเชื้อในร่างกาย มีแผล การติดเชื้อ หรือโรคผิวหนังที่กำลังกำเริบบนหนังศีรษะ กำลังรักษามะเร็งหรือรับเคมีบำบัด และโรคภูมิคุ้มกันที่กำลังกำเริบ"
 avoid_en: "Pregnancy or breastfeeding; allergy to fish or seafood (PN is derived from salmon DNA); blood disorders or low platelets; blood thinners or antiplatelet drugs (please tell the doctor first); fever or an active infection; wounds, infection or an active skin condition on the scalp; current cancer treatment or chemotherapy; an active autoimmune flare."
 featured: false
@@ -83,7 +83,7 @@ body_en: |
   - A small blood draw, then the plasma is spun and prepared while numbing cream takes effect; about 45–60 minutes in all
   - Tiny injections across the thinning areas
   - Mild redness or tenderness for 1–2 days
-  - You can wash your hair and go about your day as usual; we suggest holding off on hair colouring for a while
+  - You can wash your hair and go about your day as usual; please avoid colouring your hair for 2 weeks
   - Usually 4 sessions about 4 weeks apart, then maintenance as the doctor advises
 ---
 **ทำไมผมจึงบางลง**
@@ -110,5 +110,5 @@ Program Hair Root Awakening ฉีดสองอย่างเข้าสู�
 - เจาะเลือดเล็กน้อย แล้วปั่นแยกพลาสมาระหว่างรอยาชาออกฤทธิ์ ใช้เวลารวมประมาณ 45–60 นาที
 - ฉีดเป็นจุดเล็กๆ ทั่วบริเวณที่ผมบาง
 - หนังศีรษะอาจแดงหรือกดเจ็บเล็กน้อย 1–2 วัน
-- สระผมและใช้ชีวิตได้ตามปกติ แนะนำงดทำสีผมไปก่อนสักระยะ
+- สระผมและใช้ชีวิตได้ตามปกติ แนะนำงดทำสีผม 2 สัปดาห์
 - ส่วนใหญ่ทำ 4 ครั้ง ห่างกันประมาณ 4 สัปดาห์ แล้วดูแลต่อตามที่คุณหมอแนะนำ
