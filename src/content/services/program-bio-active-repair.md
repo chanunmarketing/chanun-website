@@ -1,10 +1,11 @@
 ---
 name_en: "Program Bio-Active Repair (PRPS)"
-name_th: "พลาสมาเข้มข้นจากเลือดของคุณเอง"
+name_th: "Autologous Bioactive · พลาสมาเข้มข้นจากเลือดของคุณเอง"
 category: "hair"
+also_in: ["skin", "regeneration"]
 image: "/uploads/service-prps.jpg"
-summary_th: "Program Bio-Active Repair ใช้ PRPS พลาสมาที่มีเกล็ดเลือดเข้มข้น เตรียมจากเลือดของคุณเองด้วยระบบ Selphyl จากอเมริกา เกล็ดเลือดปล่อยสารช่วยการเจริญเติบโตที่ช่วยดูแลรากผม และใช้ฟื้นฟูผิวหน้าได้ด้วย โดยใช้หลอดแยกสำหรับหนังศีรษะและผิวหน้า"
-summary_en: "Program Bio-Active Repair uses PRPS, plasma rich in platelets prepared from your own blood with the Selphyl system from the USA. The platelets release growth factors that support hair roots, and it can also be used to refresh facial skin, with separate tubes for the scalp and the face."
+summary_th: "PRPS สารชีวภาพจากร่างกายของคุณเอง (Autologous Bioactive) คือพลาสมาเกล็ดเลือดเข้มข้นที่เตรียมด้วยระบบ Selphyl จากอเมริกา ช่วยดูแลรากผมและฟื้นฟูผิวหน้า ฉีดได้ทั้งผมและหน้า โดยใช้หลอดแยกกัน"
+summary_en: "PRPS is an autologous bioactive made from your own body: platelet-rich plasma prepared with the Selphyl system from the USA. It helps care for hair roots and refresh facial skin, with separate tubes for the scalp and the face."
 price_from: "3900"
 prices:
   - item_th: "PRPS · 5 c.c."
@@ -47,7 +48,7 @@ published: true
 body_en: |
   **What PRPS is**
 
-  PRPS is plasma rich in platelets, made from a small amount of your own blood. We use the Selphyl system from the USA, CE-marked and FDA-cleared as a medical device. It removes almost all red and white blood cells, with separate tubes for the scalp and the face. Platelets carry growth factors, the body's own signals for repair. Placed in the scalp or skin, they help hair roots stay in their growing phase for longer and help skin repair itself.
+  PRPS is an autologous bioactive, meaning it comes from your own body: plasma rich in platelets, made from a small amount of your own blood. We use the Selphyl system from the USA, CE-marked and FDA-cleared as a medical device. It removes almost all red and white blood cells, with separate tubes for the scalp and the face. Platelets carry growth factors, the body's own signals for repair. Placed in the scalp or skin, they help hair roots stay in their growing phase for longer and help skin repair itself.
 
   **For hair**
 
@@ -66,7 +67,7 @@ body_en: |
 ---
 **PRPS คืออะไร**
 
-PRPS คือพลาสมาที่มีเกล็ดเลือดเข้มข้น เตรียมจากเลือดของคุณเองปริมาณเล็กน้อย เราใช้ระบบ Selphyl จากอเมริกา ได้มาตรฐาน CE และผ่านการรับรองจาก FDA สหรัฐอเมริกาเป็นเครื่องมือแพทย์ ระบบนี้แยกเม็ดเลือดแดงและเม็ดเลือดขาวออกเกือบทั้งหมด และมีหลอดแยกสำหรับหนังศีรษะกับผิวหน้า เกล็ดเลือดมีสารช่วยการเจริญเติบโต ซึ่งเป็นสัญญาณซ่อมแซมตามธรรมชาติของร่างกาย เมื่อฉีดเข้าหนังศีรษะหรือผิว จะช่วยให้รากผมอยู่ในช่วงกำลังโตได้นานขึ้น และช่วยให้ผิวซ่อมแซมตัวเองได้ดีขึ้น
+PRPS เป็น Autologous Bioactive คือสารชีวภาพที่ได้จากร่างกายของคุณเอง ได้แก่พลาสมาที่มีเกล็ดเลือดเข้มข้น เตรียมจากเลือดของคุณเองปริมาณเล็กน้อย เราใช้ระบบ Selphyl จากอเมริกา ได้มาตรฐาน CE และผ่านการรับรองจาก FDA สหรัฐอเมริกาเป็นเครื่องมือแพทย์ ระบบนี้แยกเม็ดเลือดแดงและเม็ดเลือดขาวออกเกือบทั้งหมด และมีหลอดแยกสำหรับหนังศีรษะกับผิวหน้า เกล็ดเลือดมีสารช่วยการเจริญเติบโต ซึ่งเป็นสัญญาณซ่อมแซมตามธรรมชาติของร่างกาย เมื่อฉีดเข้าหนังศีรษะหรือผิว จะช่วยให้รากผมอยู่ในช่วงกำลังโตได้นานขึ้น และช่วยให้ผิวซ่อมแซมตัวเองได้ดีขึ้น
 
 **สำหรับผม**
 

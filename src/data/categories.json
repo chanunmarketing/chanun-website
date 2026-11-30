@@ -72,8 +72,8 @@
         {
           "id": "regeneration",
           "name": "Skin Regeneration",
-          "desc_th": "Polynucleotide (PN) · ฟื้นฟูผิวให้แข็งแรงและซ่อมแซมตัวเองได้ดีขึ้น",
-          "desc_en": "Polynucleotide (PN) · helps skin grow stronger and repair itself better"
+          "desc_th": "Polynucleotide (PN) และ Autologous Bioactive (PRPS) · ฟื้นฟูผิวให้แข็งแรงและซ่อมแซมตัวเองได้ดีขึ้น",
+          "desc_en": "Polynucleotide (PN) and autologous bioactive (PRPS) · helps skin grow stronger and repair itself better"
         },
         {
           "id": "pore",
