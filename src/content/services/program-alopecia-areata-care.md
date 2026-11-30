@@ -3,8 +3,8 @@ name_en: "Program Alopecia Areata Care"
 name_th: "ดูแลผมร่วงเป็นหย่อม"
 category: "hair"
 image: "/uploads/service-alopecia-areata.jpg"
-summary_th: "ผมร่วงเป็นหย่อมเกิดจากภูมิคุ้มกันไปรบกวนรากผม คุณหมอฉีดยาลดการอักเสบกลุ่มสเตียรอยด์ขนาดต่ำเฉพาะจุดตรงหย่อมที่ร่วง ซึ่งเป็นการรักษาหลักตามแนวทางการแพทย์ ต่อด้วย Low-Level Light Therapy ในนัดเดียว ราคารวมยา ค่าตรวจแพทย์ และการฉายแสงแล้ว"
-summary_en: "Alopecia areata happens when the immune system disturbs the hair roots. Dr. PP injects a low-dose anti-inflammatory corticosteroid directly into each patch, the standard first-line medical treatment, followed by Low-Level Light Therapy in the same visit. The price includes the medicine, the doctor's consultation and the light session."
+summary_th: "ผมร่วงเป็นหย่อมเกิดจากภูมิคุ้มกันไปรบกวนรากผม คุณหมอฉีดยาลดการอักเสบเฉพาะจุดขนาดต่ำตรงหย่อมที่ร่วง ซึ่งเป็นการรักษาหลักตามแนวทางการแพทย์ ต่อด้วย Low-Level Light Therapy ในนัดเดียว ราคารวมยา ค่าตรวจแพทย์ และการฉายแสงแล้ว"
+summary_en: "Alopecia areata happens when the immune system disturbs the hair roots. Dr. PP injects a low dose of local anti-inflammatory medicine directly into each patch, the standard first-line medical treatment, followed by Low-Level Light Therapy in the same visit. The price includes the medicine, the doctor's consultation and the light session."
 price_from: "2900"
 prices:
   - item_th: "Program Alopecia Areata Care · 1 ครั้ง"
@@ -22,9 +22,9 @@ faq:
     q_en: "What causes alopecia areata?"
     a_en: "Alopecia areata happens when the body's immune system disturbs the hair roots, so hair falls out in patches. It affects around 2% of people worldwide, and for some it starts after a stressful period. The hair roots are still there, so hair can grow back once the inflammation settles."
   - q_th: "ทำไมต้องฉีดยาเฉพาะจุด"
-    a_th: "แนวทางการรักษาทางการแพทย์แนะนำการฉีดยาลดการอักเสบกลุ่มสเตียรอยด์เข้าหย่อมโดยตรงเป็นการรักษาแรกในผู้ใหญ่ที่ผมร่วงไม่เกินครึ่งศีรษะ ยาลงไปตรงจุดที่อักเสบในปริมาณน้อย จึงได้ผลดีกว่ายาทา และแทบไม่ส่งผลต่อร่างกายส่วนอื่น"
+    a_th: "แนวทางการรักษาทางการแพทย์แนะนำการฉีดยาลดการอักเสบเฉพาะจุดเข้าหย่อมโดยตรงเป็นการรักษาแรกในผู้ใหญ่ที่ผมร่วงไม่เกินครึ่งศีรษะ ยาลงไปตรงจุดที่อักเสบในปริมาณน้อย จึงได้ผลดีกว่ายาทา และแทบไม่ส่งผลต่อร่างกายส่วนอื่น"
     q_en: "Why inject the patch directly?"
-    a_en: "Medical guidelines recommend injecting an anti-inflammatory corticosteroid into the patch as first-line treatment for adults with less than half of the scalp affected. A small amount goes straight to where the inflammation is, so it works better than creams and has very little effect on the rest of the body."
+    a_en: "Medical guidelines recommend injecting a local anti-inflammatory medicine into the patch as first-line treatment for adults with less than half of the scalp affected. A small amount goes straight to where the inflammation is, so it works better than creams and has very little effect on the rest of the body."
   - q_th: "ทำไมใช้ยาขนาดต่ำ"
     a_th: "งานวิจัยพบว่ายาความเข้มข้นต่ำได้ผลใกล้เคียงกับความเข้มข้นสูง เช่น งานเปรียบเทียบในผู้ป่วย 85 คน (2020) พบว่าผมขึ้นเต็มหย่อม 43.5% ในกลุ่มขนาดต่ำ และ 53.8% ในกลุ่มขนาดสูง ซึ่งไม่ต่างกันอย่างมีนัยสำคัญ แต่ยิ่งขนาดสูงยิ่งเสี่ยงหนังศีรษะบุ๋มมากกว่า คุณหมอจึงใช้ขนาดต่ำเป็นหลัก"
     q_en: "Why a low dose?"
@@ -53,7 +53,7 @@ body_en: |
 
   **How Dr. PP treats it**
 
-  Dr. PP first examines the patches under a dermatoscope to confirm the diagnosis and rule out other causes. For adults with limited patches, medical guidelines recommend injecting an anti-inflammatory corticosteroid straight into the patch as first-line treatment.
+  Dr. PP first examines the patches under a dermatoscope to confirm the diagnosis and rule out other causes. For adults with limited patches, medical guidelines recommend injecting a local anti-inflammatory medicine straight into the patch as first-line treatment.
 
   - **Low-dose injections:** tiny injections about 1 cm apart across each patch. Studies show low concentrations work about as well as higher ones, with less risk of skin dents.
   - **Low-Level Light Therapy:** 30 minutes of low-energy red light after the injections to support the hair-root cells. Evidence for light in alopecia areata is still early, so we use it alongside the injections, not instead of them.
@@ -77,7 +77,7 @@ body_en: |
 
 **คุณหมอรักษาอย่างไร**
 
-คุณหมอปิงปองส่องดูหย่อมด้วยกล้องก่อน เพื่อยืนยันว่าเป็นผมร่วงเป็นหย่อมจริง และแยกจากสาเหตุอื่น สำหรับผู้ใหญ่ที่เป็นไม่มาก แนวทางการรักษาทางการแพทย์แนะนำการฉีดยาลดการอักเสบกลุ่มสเตียรอยด์เข้าหย่อมโดยตรงเป็นการรักษาแรก
+คุณหมอปิงปองส่องดูหย่อมด้วยกล้องก่อน เพื่อยืนยันว่าเป็นผมร่วงเป็นหย่อมจริง และแยกจากสาเหตุอื่น สำหรับผู้ใหญ่ที่เป็นไม่มาก แนวทางการรักษาทางการแพทย์แนะนำการฉีดยาลดการอักเสบเฉพาะจุดเข้าหย่อมโดยตรงเป็นการรักษาแรก
 
 - **ฉีดยาขนาดต่ำ:** ฉีดเป็นจุดเล็กๆ ห่างกันประมาณ 1 เซนติเมตรทั่วหย่อม งานวิจัยพบว่ายาความเข้มข้นต่ำได้ผลใกล้เคียงกับความเข้มข้นสูง และเสี่ยงหนังศีรษะบุ๋มน้อยกว่า
 - **Low-Level Light Therapy:** ฉายแสงสีแดงพลังงานต่ำ 30 นาทีหลังฉีด เพื่อช่วยการทำงานของเซลล์รากผม งานวิจัยเรื่องแสงกับผมร่วงเป็นหย่อมยังมีไม่มาก เราจึงใช้แสงเสริมการฉีด ไม่ได้ใช้แทน
