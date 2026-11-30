@@ -260,8 +260,8 @@
     {
       "id": "hair",
       "name": "Hair & Scalp Longevity",
-      "desc_th": "ดูแลผมร่วงและผมบาง เริ่มจากตรวจหนังศีรษะและหาสาเหตุ แล้ววางแผนการดูแลให้เหมาะกับคุณ",
-      "desc_en": "Care for hair loss and thinning hair that starts with a scalp check and the cause, then a plan made for you.",
+      "desc_th": "ดูแลผมร่วงและผมบาง เริ่มจากตรวจหนังศีรษะและหาสาเหตุ แล้ววางแผนให้เหมาะกับคุณ ทั้งการฉีดบำรุงรากผม แสงกระตุ้นรากผม และยาที่คุณหมอสั่ง",
+      "desc_en": "Care for hair loss and thinning that starts with a scalp check and the cause, then a plan made for you: scalp injections, light therapy and medication prescribed by the doctor.",
       "subgroups": []
     },
     {
