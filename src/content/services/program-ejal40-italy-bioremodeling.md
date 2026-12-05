@@ -92,7 +92,7 @@ body_en: |
   - **Suitable for under the eyes.** The skin there is thin and full of small vessels, which suits a blunt cannula better.
   - **Safer for the cheek grooves and temples.** Both areas are rich in vessels. A study of 370 dermatologists found 77.1% lower odds of vascular occlusion with a cannula than with a needle.
   - **The right layers, several from one entry.** The rounded tip lets the doctor move through different layers, so several layers are treated in one pass.
-  - **Along the facial retaining ligaments.** Placing product along the ligaments helps support a natural lift.
+  - **Along the facial retaining ligaments.** Placing Ejal40 with PN along the ligaments helps support a natural lift.
   - **Acne scars released in the same visit.** If you have acne scars, Dr. PP uses the cannula to release the fibrous bands tethering them (subcision). Reviews find cannula subcision works about as well as needle subcision, with fewer side effects.
   - **Smoothed evenly, no lumps.** The doctor spreads the product evenly at every point for smooth, natural-looking skin.
 
@@ -101,7 +101,7 @@ body_en: |
   - **Upper dermis:** Hydrobooster softens fine lines and leaves skin dewy.
   - **Deep dermis:** Ejal40 and PN support collagen, elastin and the ECM for firmer skin.
   - **Fat layer:** Ejal40 at the temples and cheek grooves, PN under the eyes, for fuller contours and shallower hollows.
-  - **Retaining ligaments:** Ejal40 placed as points to help support a lifted look.
+  - **Retaining ligaments:** Ejal40 placed as points to help support a lifted look, together with PN, which orthopaedic research has used to help injured tendons and ligaments repair.
 
   **What to expect**
 
@@ -147,7 +147,7 @@ Ejal40 ทำงานหลักในชั้น **Deep Dermis** (หนั�
 - **ฉีดใต้ตาได้** ผิวใต้ตาบางและมีเส้นเลือดมาก เข็มทู่จึงเหมาะกว่า
 - **ร่องแก้มและขมับ ปลอดภัยขึ้น** สองจุดนี้มีเส้นเลือดเยอะ งานวิจัยในแพทย์ผิวหนัง 370 คนพบว่าการฉีดด้วยเข็มทู่มีโอกาสอุดตันเส้นเลือดต่ำกว่าเข็มปกติ 77.1%
 - **วางถูกชั้นและหลายชั้นจากจุดเดียว** ปลายมนช่วยให้คุณหมอเคลื่อนเข็มผ่านชั้นต่างๆ ได้ จึงดูแลได้หลายชั้นในการเข้าครั้งเดียว
-- **วางตามแนวเส้นเอ็นยึดใบหน้า** ช่วยพยุงให้หน้าดูยกขึ้นอย่างเป็นธรรมชาติ
+- **วางตามแนวเส้นเอ็นยึดใบหน้า** ใช้ Ejal40 ร่วมกับ PN ช่วยพยุงให้หน้าดูยกขึ้นอย่างเป็นธรรมชาติ
 - **เซาะหลุมสิวไปพร้อมกัน** ถ้ามีหลุมสิว คุณหมอใช้เข็มทู่เซาะพังผืดใต้หลุมที่ดึงผิวไว้ (subcision) ในนัดเดียวกัน งานทบทวนพบว่าการเซาะด้วยเข็มทู่ได้ผลใกล้เคียงเข็มปกติ แต่ผลข้างเคียงน้อยกว่า
 - **เกลี่ยเรียบ ไม่เป็นก้อน** คุณหมอเกลี่ยเนื้อสารให้กระจายสม่ำเสมอทุกจุด ผิวจึงดูเรียบเนียนเป็นธรรมชาติ
 
@@ -156,7 +156,7 @@ Ejal40 ทำงานหลักในชั้น **Deep Dermis** (หนั�
 - **หนังแท้ชั้นบน:** Hydrobooster ช่วยให้ริ้วรอยเล็กๆ ดูจางลงและผิวฉ่ำ
 - **หนังแท้ชั้นลึก:** Ejal40 และ PN ช่วยให้คอลลาเจน อีลาสติน และ ECM แข็งแรง ผิวแน่นขึ้น
 - **ชั้นไขมันใต้ผิว:** Ejal40 ที่ขมับและร่องแก้ม และ PN ใต้ตา ช่วยให้หน้าอิ่มขึ้น ร่องตื้นขึ้น ไม่ดูตอบ
-- **แนวเส้นเอ็นยึดใบหน้า:** Ejal40 วางเป็นจุด ช่วยพยุงให้หน้าดูยก
+- **แนวเส้นเอ็นยึดใบหน้า:** Ejal40 วางเป็นจุดช่วยพยุงให้หน้าดูยก ร่วมกับ PN ซึ่งงานวิจัยด้านกระดูกและข้อใช้ช่วยซ่อมแซมเส้นเอ็นที่บาดเจ็บ
 
 **สิ่งที่คาดหวังได้**
 
