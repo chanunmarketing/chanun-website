@@ -11,8 +11,8 @@ prices:
   - item_th: "Pure BIM Sterile Mask · 1 แผ่น"
     item_en: "Pure BIM Sterile Mask · 1 sheet"
     price: "590"
-    note_th: "รวมอยู่ใน Program Fine Scan Laser แล้วทุกครั้ง"
-    note_en: "Already included with every Program Fine Scan Laser session"
+    note_th: "รวมอยู่ใน Program Fine Scan Laser และ Program EPN: Skin Reset แล้วทุกครั้ง"
+    note_en: "Already included with every Program Fine Scan Laser and Program EPN: Skin Reset session"
 suits_th: "ผิวหลังเลเซอร์ EPN Plasma Prime หรือการฉีดผิว ผิวแดง ร้อน หรือระคายง่ายหลังทำหัตถการ และผิวที่ตากแดดจัดจนแห้งตึง"
 suits_en: "Skin after laser, EPN, Plasma Prime or skin injections; skin that turns red, hot or irritated after treatment; and skin left dry and tight by strong sun."
 seo_title_th: "มาสก์หลังเลเซอร์ Pure BIM ไฮโดรเจลปลอดเชื้อ สุขุมวิท 61"
@@ -27,9 +27,9 @@ faq:
     q_en: "What does it do?"
     a_en: "The hydrogel draws heat out of the skin, so it cools and the redness settles faster. Sodium alginate from brown seaweed restores moisture, and the soft, non-sticky sheet suits sensitive skin."
   - q_th: "ใช้กับหัตถการไหนได้บ้าง"
-    a_th: "รวมอยู่ใน Program Fine Scan Laser ทุกครั้ง และเพิ่มได้หลัง EPN Plasma Prime การฉีดผิว หรือเลเซอร์อื่น แจ้งคลินิกตอนนัดได้"
+    a_th: "รวมอยู่ใน Program Fine Scan Laser และ Program EPN: Skin Reset ทุกครั้ง และเพิ่มได้หลัง Plasma Prime การฉีดผิว หรือเลเซอร์อื่น แจ้งคลินิกตอนนัดได้"
     q_en: "Which treatments can it be used with?"
-    a_en: "It is included with every Program Fine Scan Laser session, and can be added after EPN, Plasma Prime, skin injections or other lasers. Just let us know when booking."
+    a_en: "It is included with every Program Fine Scan Laser and Program EPN: Skin Reset session, and can be added after Plasma Prime, skin injections or other lasers. Just let us know when booking."
 avoid_th: แพ้ส่วนผสมของมาสก์ไฮโดรเจลหรือสาหร่าย และผิวที่ติดเชื้อหรือมีแผลที่คุณหมอยังไม่ได้ตรวจ
 avoid_en: Allergy to hydrogel mask ingredients or seaweed, and infected skin or wounds the doctor has not yet checked.
 featured: false
@@ -54,8 +54,8 @@ body_en: |
 
   **Using it**
 
-  - Included with every Program Fine Scan Laser session
-  - Can be added after EPN, Plasma Prime, skin injections or other lasers
+  - Included with every Program Fine Scan Laser and Program EPN: Skin Reset session
+  - Can be added after Plasma Prime, skin injections or other lasers
 ---
 Program Pure BIM Sterile Mask คือมาสก์ไฮโดรเจลที่เราใช้หลังเลเซอร์และหัตถการ ผลิตในเกาหลี ฆ่าเชื้อทุกแผ่นด้วยลำอิเล็กตรอน (E-beam) และไม่ใส่สารกันเสีย จึงแปะบนผิวที่เพิ่งทำได้ทันที
 
@@ -75,5 +75,5 @@ Program Pure BIM Sterile Mask คือมาสก์ไฮโดรเจล�
 
 **การใช้**
 
-- รวมอยู่ใน Program Fine Scan Laser ทุกครั้ง
-- เพิ่มได้หลัง EPN Plasma Prime การฉีดผิว หรือเลเซอร์อื่น
+- รวมอยู่ใน Program Fine Scan Laser และ Program EPN: Skin Reset ทุกครั้ง
+- เพิ่มได้หลัง Plasma Prime การฉีดผิว หรือเลเซอร์อื่น
