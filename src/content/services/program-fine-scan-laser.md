@@ -5,8 +5,8 @@ category: skin
 subgroup: pore
 also_in: ["scar"]
 image: ""
-summary_th: "เลเซอร์แฟรกชันแบบไม่เปิดแผล ยิงความร้อนเป็นจุดเล็กๆ ลงหนังแท้ให้ผิวสร้างคอลลาเจนใหม่ ช่วยเรื่องหลุมสิว รูขุมขน และผิวไม่เรียบ คุณหมอปรับพลังงานตามปัญหาและสีผิวของแต่ละคน"
-summary_en: "A non-ablative fractional laser that places tiny columns of heat into the dermis so the skin builds new collagen. It helps with acne scars, pores and uneven texture, with energy set to each person's concern and skin tone."
+summary_th: "เลเซอร์แฟรกชันแบบไม่เปิดแผล ยิงความร้อนเป็นจุดเล็กๆ ลงหนังแท้ให้ผิวสร้างคอลลาเจนใหม่ ช่วยเรื่องหลุมสิว รูขุมขน ผิวไม่เรียบ และรอยแตกลาย คุณหมอปรับพลังงานตามปัญหาและสีผิวของแต่ละคน"
+summary_en: "A non-ablative fractional laser that places tiny columns of heat into the dermis so the skin builds new collagen. It helps with acne scars, pores, uneven texture and stretch marks, with energy set to each person's concern and skin tone."
 price_from: "3900"
 prices:
   - item_th: "Program Fine Scan Laser · ทั่วหน้าและคอ"
@@ -19,6 +19,11 @@ prices:
     price: "11700"
     note_th: "เฉลี่ย 2,925 บาท/ครั้ง รวมมาสก์ทุกครั้ง"
     note_en: "About 2,925 THB per session, mask included every time"
+  - item_th: "Program Fine Scan Laser · รอยแตกลาย"
+    item_en: "Program Fine Scan Laser · stretch marks"
+    price: "2900"
+    note_th: "ราคาเริ่มต้น ขึ้นกับขนาดพื้นที่ ปิดท้ายด้วย Fresh Aromatic Mask · พื้นที่อื่นสอบถามคลินิก"
+    note_en: "Starting price, depending on the size of the area, finished with a Fresh Aromatic Mask · ask the clinic for other areas"
 suits_th: "หลุมสิว โดยเฉพาะแบบหลุมกว้างขอบชัด (boxcar) และหลุมลาด (rolling) รูขุมขนกว้าง ผิวไม่เรียบ ริ้วรอยเล็กๆ และผิวที่ดูหมอง อยากให้ผิวดีขึ้นโดยไม่มีแผลเปิด"
 suits_en: "Acne scars, especially boxcar and rolling scars, enlarged pores, uneven texture, fine lines and dull-looking skin, for anyone who wants better skin without an open wound."
 seo_title_th: "เลเซอร์หลุมสิว รูขุมขนกว้าง Fine Scan 1550 nm สุขุมวิท 61 | Program Fine Scan Laser"
@@ -45,9 +50,9 @@ faq:
     q_en: "What can it be combined with?"
     a_en: "For deep scars or scars tethered by fibrous bands, the doctor may release them (subcision) or add PN and Ejal40 to rebuild support from within. For large pores caused by oil, it pairs with botulinum toxin for the skin. The doctor sets the order in one plan."
   - q_th: "ทำรอยแตกลายได้ไหม"
-    a_th: "ได้ งานวิจัยในคุณแม่หลังคลอด 16 คน ทำเลเซอร์ 1550 nm 5 ครั้ง ห่างกัน 4 สัปดาห์ พบว่ารอยแตกลายแคบลงจากเฉลี่ย 6.94 mm เหลือ 3.25 mm ที่ 1 เดือน และ 3.13 mm ที่ 1 ปี ทั้งรอยสีแดงและรอยสีขาว ราคาขึ้นกับขนาดพื้นที่ สอบถามคลินิกได้"
+    a_th: "ได้ งานวิจัยในคุณแม่หลังคลอด 16 คน ทำเลเซอร์ 1550 nm 5 ครั้ง ห่างกัน 4 สัปดาห์ พบว่ารอยแตกลายแคบลงจากเฉลี่ย 6.94 mm เหลือ 3.25 mm ที่ 1 เดือน และ 3.13 mm ที่ 1 ปี ทั้งรอยสีแดงและรอยสีขาว ราคาเริ่มต้น 2,900 บาท ขึ้นกับขนาดพื้นที่ และปิดท้ายด้วย Fresh Aromatic Mask"
     q_en: "Can it treat stretch marks?"
-    a_en: "Yes. In a study of 16 women with stretch marks after pregnancy, five 1550 nm sessions 4 weeks apart narrowed the marks from an average of 6.94 mm to 3.25 mm at 1 month and 3.13 mm at 1 year, in both red and white marks. The price depends on the size of the area; please ask the clinic."
+    a_en: "Yes. In a study of 16 women with stretch marks after pregnancy, five 1550 nm sessions 4 weeks apart narrowed the marks from an average of 6.94 mm to 3.25 mm at 1 month and 3.13 mm at 1 year, in both red and white marks. Prices start at 2,900 THB depending on the size of the area, and the session finishes with a Fresh Aromatic Mask."
 avoid_th: ตั้งครรภ์ ผิวไหม้แดดหรือเพิ่งตากแดดจัด มีการติดเชื้อ สิวอักเสบมาก หรือเริมบริเวณที่จะทำ มีแนวโน้มเกิดแผลเป็นนูนหรือคีลอยด์ โรคด่างขาวหรือโรคผิวหนังที่กำเริบอยู่ และควรแจ้งคุณหมอก่อนถ้าเป็นเริมบ่อย เป็นฝ้า ทานยารักษาสิวชนิดรับประทานกลุ่มวิตามินเอ ยาที่ทำให้ผิวไวต่อแสง หรือเพิ่งทำเลเซอร์ พีล หรือแว็กซ์ขนบริเวณนั้น
 avoid_en: Pregnancy; sunburn or recent strong sun exposure; infection, heavily inflamed acne or cold sores at the area; a tendency to raised or keloid scars; vitiligo or another active skin condition. Please tell the doctor first if you get cold sores often, have melasma, take oral vitamin-A acne medicine or drugs that make skin sensitive to light, or have recently had laser, a peel or waxing in the area.
 featured: false
@@ -63,6 +68,7 @@ body_en: |
   - **Acne scars**, especially boxcar and rolling scars
   - **Enlarged pores and uneven texture**
   - **Fine lines and dull skin**, as collagen in the dermis rebuilds
+  - **Stretch marks**, both red and white, from 2,900 THB depending on the area
 
   **What the research shows**
 
@@ -88,6 +94,7 @@ Program Fine Scan Laser ใช้เลเซอร์ Erbium Fiber แบบแ
 - **หลุมสิว** โดยเฉพาะแบบหลุมกว้างขอบชัด (boxcar) และหลุมลาด (rolling)
 - **รูขุมขนกว้างและผิวไม่เรียบ**
 - **ริ้วรอยเล็กๆ และผิวหมอง** เมื่อคอลลาเจนในหนังแท้ค่อยๆ สร้างใหม่
+- **รอยแตกลาย** ทั้งรอยสีแดงและรอยสีขาว ราคาเริ่มต้น 2,900 บาทตามขนาดพื้นที่
 
 **งานวิจัยว่าอย่างไร**
 
