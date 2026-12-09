@@ -81,7 +81,12 @@ const jsonld = {
 
   <section class="statement">
     <div class="wrap split">
-      <h2 class="h-statement">{pick(home, 'philosophy_title', lang)}</h2>
+      <div class="statement-head">
+        <h2 class="h-statement">{pick(home, 'philosophy_title', lang)}</h2>
+        {(home as any).philosophy_image && (
+          <Img src={(home as any).philosophy_image} alt={pick(home as any, 'philosophy_image_alt', lang)} class="statement-img" ratio="4 / 5" />
+        )}
+      </div>
       <div class="statement-body">
         <span class="rule" aria-hidden="true"></span>
         <div class="prose" set:html={md(pick(home, 'philosophy_text', lang))} />
