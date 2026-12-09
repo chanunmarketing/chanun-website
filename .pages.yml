@@ -471,6 +471,9 @@ content:
       - { name: about_hero_image, label: "หน้าเกี่ยวกับเรา · รูปเต็มจอใต้หัวข้อ (2880 × 1150 px)", type: image }
       - { name: about_hero_image_alt_th, label: "หน้าเกี่ยวกับเรา · คำอธิบายรูป (TH)", type: string }
       - { name: about_hero_image_alt_en, label: "หน้าเกี่ยวกับเรา · คำอธิบายรูป (EN)", type: string }
+      - { name: about_philosophy_image, label: "หน้าเกี่ยวกับเรา · รูปข้างข้อความแนวคิด (แนวตั้ง 1200 × 1500 px) ไม่ใส่ก็ได้", type: image }
+      - { name: about_philosophy_image_alt_th, label: "หน้าเกี่ยวกับเรา · คำอธิบายรูปแนวคิด (TH)", type: string }
+      - { name: about_philosophy_image_alt_en, label: "หน้าเกี่ยวกับเรา · คำอธิบายรูปแนวคิด (EN)", type: string }
       - name: about_gallery
         label: "หน้าเกี่ยวกับเรา · ภาพบรรยากาศ 3 ภาพ (1200 × 1500 px)"
         type: object

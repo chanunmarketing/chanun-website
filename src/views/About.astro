@@ -24,10 +24,24 @@ const doctors = await getDoctors();
     </figure>
   )}
   <section class="section">
-    <div class="wrap split">
-      <h2 class="h-display">{pick(home, 'philosophy_title', lang)}</h2>
-      <div class="prose" set:html={md(pick(home, 'philosophy_text', lang))} />
-    </div>
+    {(home as any).about_philosophy_image ? (
+      <div class="wrap">
+        <h2 class="h-display statement-title">{pick(home, 'philosophy_title', lang)}</h2>
+        <div class="split statement-pair">
+          <Img src={(home as any).about_philosophy_image} alt={pick(home as any, 'about_philosophy_image_alt', lang)} class="statement-img" ratio="4 / 5" eager />
+          <div class="statement-body">
+            <span class="rule" aria-hidden="true"></span>
+            <div class="prose" set:html={md(pick(home, 'philosophy_text', lang))} />
+            {pick(home as any, 'philosophy_signature', lang) && <p class="statement-sign">{pick(home as any, 'philosophy_signature', lang)}</p>}
+          </div>
+        </div>
+      </div>
+    ) : (
+      <div class="wrap split">
+        <h2 class="h-display">{pick(home, 'philosophy_title', lang)}</h2>
+        <div class="prose" set:html={md(pick(home, 'philosophy_text', lang))} />
+      </div>
+    )}
   </section>
   <section class="section">
     <div class="wrap">

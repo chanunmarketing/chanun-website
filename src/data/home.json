@@ -49,6 +49,9 @@
   "philosophy_image_alt_en": "Hands arranging a flowering branch in a ceramic vase, adjusting one stem at a time",
   "philosophy_signature_th": "— หมอปิงปอง",
   "philosophy_signature_en": "— Dr. PP",
+  "about_philosophy_image": "/uploads/about-philosophy-scissors.jpg",
+  "about_philosophy_image_alt_th": "กรรไกรและหมอนเข็มบนผ้าไหม งานฝีมือแบบห้องเสื้อ",
+  "about_philosophy_image_alt_en": "Tailor's scissors and pincushion on silk, the craft of an atelier",
   "interior_image": "/uploads/interior-sketch.jpg",
   "interior_image_alt_th": "ภาพร่างสัดส่วนใบหน้าบนกระดาษ วางคู่กับปากกา",
   "interior_image_alt_en": "A sketch of facial proportions on paper, with a pen",
@@ -61,9 +64,6 @@
   "cta_text_th": "การดูแลที่ดีเริ่มจากการพูดคุย ทัก LINE OA เพื่อนัดปรึกษาคุณหมอ แล้วเราจะออกแบบแผนที่พอดีกับคุณไปด้วยกัน",
   "cta_text_en": "Good care begins with a conversation. Message our LINE OA to book a consultation with the doctor, and we'll design a plan that fits you, together.",
   "hero_image_mobile": "/uploads/hero-silk-mobile.jpg",
-  "about_hero_image": "/uploads/about-hero-weave.jpg",
-  "about_hero_image_alt_th": "ผ้าทอเนื้อละเอียด ถักทอทีละเส้นแบบงานห้องเสื้อ",
-  "about_hero_image_alt_en": "Finely woven fabric, built thread by thread like atelier work",
   "about_gallery": [
     {
       "image": "/uploads/about-01.jpg",
