@@ -3,7 +3,7 @@
   "hero_kicker_en": "Atelier of Longevity",
   "hero_title_th": "เสน่ห์\nที่ออกแบบเฉพาะคุณ",
   "hero_title_en": "Allure,\ntailored to you",
-  "hero_image": "/uploads/hero.jpg",
+  "hero_image": "/uploads/hero-silk.jpg",
   "hero_image_alt_th": "Atelier of Longevity ของ CHANUN Clinic",
   "hero_image_alt_en": "CHANUN Clinic's Atelier of Longevity",
   "welcome_title_th": "ยินดีต้อนรับสู่ CHANUN",
@@ -12,7 +12,7 @@
   "welcome_subtitle_en": "Atelier of Longevity. Couture care, from the inside out.",
   "hero_text_th": "ทุกแผนการดูแลที่ CHANUN เริ่มจากการพูดคุยและตรวจประเมินโดยแพทย์ เราอยากเข้าใจทั้งผิวและสุขภาพของคุณก่อน แล้วจึงออกแบบการดูแลที่พอดีกับคุณ ให้ผลลัพธ์ดูเป็นธรรมชาติและอยู่กับคุณได้นาน",
   "hero_text_en": "Every plan at CHANUN begins with a conversation and a doctor's assessment. We want to understand your skin and your health first, then design care that fits you, for results that look natural and last.",
-  "banner_image": "/uploads/banner.jpg",
+  "banner_image": "/uploads/banner-silk.jpg",
   "banner_small_th": "แม่นยำในทุกชั้น",
   "banner_small_en": "Precision in every layer",
   "banner_title_th": "ดูแลให้ถูกชั้น ผลลัพธ์จึงเป็นธรรมชาติ",
@@ -23,30 +23,30 @@
       "title_en": "Hand-finished by your doctor",
       "text_th": "คุณหมอตรวจ วางแผน และทำเองทุกขั้นตอน แนะนำเฉพาะสิ่งที่คุณต้องการจริง แล้วนัดติดตามผลต่อเนื่อง",
       "text_en": "Your doctor assesses, plans and performs every treatment, recommends only what you need, and follows up with you over time.",
-      "image": "/uploads/pillar-1.jpg"
+      "image": "/uploads/pillar-doctor.jpg"
     },
     {
       "title_th": "ลึกถึงโครงสร้างใต้ผิว",
       "title_en": "Built from within",
       "text_th": "เราดูแลคอลลาเจน อีลาสติน และ ECM ที่ค้ำผิวอยู่ด้านใน ควบคู่กับการดูแลจากภายใน ให้ผิวแข็งแรงไปอีกนาน",
       "text_en": "We focus on derma longevity, caring for collagen, elastin and the skin's matrix alongside care from within, so skin keeps working well for longer.",
-      "image": "/uploads/pillar-2.jpg"
+      "image": "/uploads/pillar-weave.jpg"
     },
     {
       "title_th": "ผสานเทคนิคให้ตรงทุกชั้น",
       "title_en": "Layered with precision",
       "text_th": "ใบหน้าแต่ละชั้นต้องการการดูแลต่างกัน คุณหมอจึงผสานหลายเทคนิคไว้ในแผนเดียว ให้แต่ละอย่างทำงานเสริมกัน",
       "text_en": "Each layer of the face needs a different approach, so your doctor combines techniques that work together in one plan.",
-      "image": "/uploads/pillar-3.jpg"
+      "image": "/uploads/pillar-atelier.jpg"
     }
   ],
   "philosophy_title_th": "Longevity ในแบบของหมอปิงปอง",
   "philosophy_title_en": "Longevity, as Dr. PP practises it",
   "philosophy_text_th": "หมอเชื่อว่าความงามที่ดีต้องเริ่มจากความเข้าใจร่างกาย ใต้ผิวของเรามีโครงสร้างที่เรียกว่า ECM ทั้งคอลลาเจน อีลาสติน และไฮยาลูรอนิก ซึ่งค่อยๆ บางลงตามอายุและแสงแดด ก่อนเลือกการรักษา หมอจึงตรวจให้ละเอียดว่าปัญหาอยู่ที่ชั้นไหน แล้วเลือกวิธีให้ตรงจุด ไม่ทำเกินจำเป็น\n\nหมอติดตามงานวิจัยและแนวทางการรักษาใหม่ๆ อยู่เสมอ และนำมาใช้เมื่อมีหลักฐานรองรับเพียงพอ ส่วนราคา หมอตั้งใจให้สมเหตุสมผลกับสิ่งที่คนไข้ได้รับ และบอกให้ชัดตั้งแต่ก่อนเริ่ม\n\nเป้าหมายของหมอคือให้คุณดูดีและรู้สึกดี ไปได้อีกนาน",
   "philosophy_text_en": "I believe good aesthetic medicine starts with understanding the body. Beneath the skin sits the extracellular matrix (ECM): the collagen, elastin and hyaluronic acid that thin with age and sun. Before choosing any treatment, I examine carefully to find which layer the concern sits in, then treat that layer, and no more than you need.\n\nI keep up with new research and treatment guidelines, and bring them into the clinic once the evidence is strong enough. Prices are set to be fair for what you receive, and I explain them clearly before we begin.\n\nMy aim is for you to look well and feel well, for years to come.",
-  "interior_image": "/uploads/interior.jpg",
-  "interior_image_alt_th": "ห้องตรวจของ CHANUN Clinic บรรยากาศสงบและเป็นส่วนตัว",
-  "interior_image_alt_en": "A calm, private treatment room at CHANUN Clinic",
+  "interior_image": "/uploads/interior-atelier.jpg",
+  "interior_image_alt_th": "บรรยากาศภายใน CHANUN Clinic สงบและเป็นส่วนตัว",
+  "interior_image_alt_en": "Inside CHANUN Clinic, calm and private",
   "featured_video_title_th": "Just Talk with Dr.PP",
   "featured_video_title_en": "Just Talk with Dr.PP",
   "featured_video_text_th": "รายการที่หมอชวนคุยเรื่อง longevity แบบเข้าใจง่ายและมีงานวิจัยรองรับ บนช่อง Just Talk With Dr.PP",
@@ -54,5 +54,26 @@
   "cta_title_th": "เริ่ม Longevity Journey ของคุณ",
   "cta_title_en": "Begin your longevity journey",
   "cta_text_th": "การดูแลที่ดีเริ่มจากการพูดคุย ทัก LINE OA เพื่อนัดปรึกษาคุณหมอ แล้วเราจะออกแบบแผนที่พอดีกับคุณไปด้วยกัน",
-  "cta_text_en": "Good care begins with a conversation. Message our LINE OA to book a consultation with the doctor, and we'll design a plan that fits you, together."
+  "cta_text_en": "Good care begins with a conversation. Message our LINE OA to book a consultation with the doctor, and we'll design a plan that fits you, together.",
+  "hero_image_mobile": "/uploads/hero-silk-mobile.jpg",
+  "about_hero_image": "/uploads/about-hero.jpg",
+  "about_hero_image_alt_th": "บรรยากาศภายใน CHANUN Clinic",
+  "about_hero_image_alt_en": "Inside CHANUN Clinic",
+  "about_gallery": [
+    {
+      "image": "/uploads/about-01.jpg",
+      "alt_th": "สัญลักษณ์ CHANUN เหนือชั้นผลิตภัณฑ์ของคลินิก",
+      "alt_en": "The CHANUN emblem above our product shelf"
+    },
+    {
+      "image": "/uploads/about-02.jpg",
+      "alt_th": "เตียงทำหัตถการ ปูผ้าใหม่ทุกครั้ง",
+      "alt_en": "A treatment bed, freshly made for each visit"
+    },
+    {
+      "image": "/uploads/about-03.jpg",
+      "alt_th": "มุมนั่งพักก่อนและหลังทำหัตถการ",
+      "alt_en": "A quiet corner to rest before and after treatment"
+    }
+  ]
 }
