@@ -158,7 +158,11 @@ html[lang="th"] .pillar-text h3 { font-family: var(--f-thai-display); }
 .statement { padding: var(--space) 0; background: var(--white); }
 .split { display: grid; grid-template-columns: 5fr 6fr; gap: clamp(32px, 6vw, 96px); align-items: start; }
 .split-video { align-items: center; }
-.statement-img.img { width: 100%; max-width: 360px; margin-top: clamp(28px, 3.5vw, 48px); object-fit: cover; }
+.statement-title { margin-bottom: clamp(28px, 4vw, 56px); }
+.statement-pair { align-items: center; grid-template-columns: minmax(0, 420px) minmax(0, 36em); justify-content: start; }
+.statement-img.img { width: 100%; max-width: 420px; object-fit: cover; }
+.statement-sign { margin-top: 1.6rem; font-family: var(--f-display); font-size: 1.15rem; color: var(--muted, #6b6b6b); }
+html[lang="th"] .statement-sign { font-family: var(--f-thai-display); }
 .statement-body .rule { display: block; width: 56px; height: 1px; background: var(--line); margin: 0.4rem 0 1.5rem; }
 .full-photo { margin: 0; }
 .full-photo .img { width: 100%; height: clamp(280px, 40vw, 620px); object-fit: cover; }

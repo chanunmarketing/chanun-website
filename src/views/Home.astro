@@ -80,18 +80,27 @@ const jsonld = {
   )}
 
   <section class="statement">
-    <div class="wrap split">
-      <div class="statement-head">
-        <h2 class="h-statement">{pick(home, 'philosophy_title', lang)}</h2>
-        {(home as any).philosophy_image && (
+    {(home as any).philosophy_image ? (
+      <div class="wrap">
+        <h2 class="h-statement statement-title">{pick(home, 'philosophy_title', lang)}</h2>
+        <div class="split statement-pair">
           <Img src={(home as any).philosophy_image} alt={pick(home as any, 'philosophy_image_alt', lang)} class="statement-img" ratio="4 / 5" />
-        )}
+          <div class="statement-body">
+            <span class="rule" aria-hidden="true"></span>
+            <div class="prose" set:html={md(pick(home, 'philosophy_text', lang))} />
+            {pick(home as any, 'philosophy_signature', lang) && <p class="statement-sign">{pick(home as any, 'philosophy_signature', lang)}</p>}
+          </div>
+        </div>
       </div>
-      <div class="statement-body">
-        <span class="rule" aria-hidden="true"></span>
-        <div class="prose" set:html={md(pick(home, 'philosophy_text', lang))} />
+    ) : (
+      <div class="wrap split">
+        <h2 class="h-statement">{pick(home, 'philosophy_title', lang)}</h2>
+        <div class="statement-body">
+          <span class="rule" aria-hidden="true"></span>
+          <div class="prose" set:html={md(pick(home, 'philosophy_text', lang))} />
+        </div>
       </div>
-    </div>
+    )}
   </section>
 
   {home.interior_image && (
