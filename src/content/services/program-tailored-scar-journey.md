@@ -15,7 +15,7 @@ suits_en: Shallow or deep acne scars, long-standing post-acne marks.
 avoid_th: ยังมีสิวอักเสบมาก ใช้ยากลุ่มไอโซเทรติโนอินอยู่ (ต้องหยุดก่อนตามที่คุณหมอแนะนำ)
 avoid_en: Lots of active acne, currently taking isotretinoin (stop first, as advised by the doctor).
 youtube: ""
-featured: true
+featured: false
 order: 7
 published: true
 body_en: |

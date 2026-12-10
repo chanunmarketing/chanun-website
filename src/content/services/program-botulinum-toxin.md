@@ -92,7 +92,7 @@ faq:
     a_en: "Stay upright for about 4 hours, don't massage or press the area, and avoid saunas, hard exercise and alcohol for about 24 hours. Otherwise, carry on as normal."
 avoid_th: ตั้งครรภ์หรือให้นมบุตร โรคของระบบประสาทและกล้ามเนื้อ เช่น กล้ามเนื้ออ่อนแรง (Myasthenia gravis) แพ้ Botulinum Toxin หรือส่วนประกอบของยา มีการติดเชื้อบริเวณที่จะฉีด และควรแจ้งคุณหมอก่อนถ้ากำลังทานยาปฏิชีวนะกลุ่มอะมิโนไกลโคไซด์ ยาละลายลิ่มเลือด หรือเคยฉีด Botulinum Toxin มาภายใน 3 เดือน
 avoid_en: "Pregnancy or breastfeeding; neuromuscular disorders such as myasthenia gravis; allergy to botulinum toxin or any ingredient; infection at the injection site. Please tell the doctor first if you take aminoglycoside antibiotics or blood thinners, or have had botulinum toxin within the last 3 months."
-featured: false
+featured: true
 order: 0
 published: true
 body_en: |

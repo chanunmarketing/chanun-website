@@ -52,7 +52,7 @@ faq:
     a_en: "Very little. The skin looks pink for a short while. Every session ends with a Pure BIM sterile mask to calm the skin. Skip make-up for 12 hours and avoid strong sun and saunas for 2–3 days."
 avoid_th: ตั้งครรภ์หรือให้นมบุตร ใส่เครื่องกระตุ้นหัวใจหรืออุปกรณ์อิเล็กทรอนิกส์ฝังในร่างกาย มีโลหะฝังในบริเวณที่จะทำ สิวอักเสบ เริม หรือการติดเชื้อบริเวณที่จะทำ มีแนวโน้มเกิดแผลเป็นนูนหรือคีลอยด์ และควรแจ้งคุณหมอก่อนถ้าทานยาละลายลิ่มเลือด ทานยารักษาสิว isotretinoin ภายใน 6 เดือน หรือเพิ่งทำเลเซอร์หรือพีลลึก
 avoid_en: "Pregnancy or breastfeeding; a pacemaker or other implanted electronic device; metal implants in the area; inflamed acne, cold sores or infection in the area; a tendency to raised or keloid scars. Please tell the doctor first if you take blood thinners, have taken isotretinoin within 6 months, or have recently had laser or a deep peel."
-featured: true
+featured: false
 order: 2
 published: true
 body_en: |

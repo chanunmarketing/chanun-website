@@ -45,7 +45,7 @@ faq:
     a_en: "Numbing cream goes on for about 30 minutes first. You may feel a little discomfort during the injections. Small bumps settle within a few hours, and you might see pinpoint bruises for 2–3 days. Skip make-up for 12 hours; otherwise life goes on as normal."
 avoid_th: ตั้งครรภ์หรือให้นมบุตร แพ้ไฮยาลูรอนิก ยาชา หรือแพ้ปลาและอาหารทะเล (PN สกัดจากปลาแซลมอน) มีการติดเชื้อ สิวอักเสบ หรือเริมบริเวณที่จะฉีด มีแนวโน้มเกิดแผลเป็นนูน และควรแจ้งคุณหมอก่อนถ้าทานยาละลายลิ่มเลือดหรือยาต้านเกล็ดเลือด มีโรคภูมิคุ้มกัน หรือเพิ่งทำเลเซอร์หรือพีลลึก
 avoid_en: Pregnancy or breastfeeding; allergy to hyaluronic acid, local anaesthetic, or fish and seafood (PN is derived from salmon); infection, inflamed acne or cold sores at the area; a tendency to raised scars. Please tell the doctor first if you take blood thinners or antiplatelet drugs, have an autoimmune condition, or have recently had laser or a deep peel.
-featured: true
+featured: false
 order: 1
 published: true
 body_en: |

@@ -67,7 +67,7 @@ faq:
     a_en: "Yes, across several areas and with mixed textures, such as No.6 for the temples and No.2 under the eyes. The price follows the total c.c. The doctor recommends an amount after seeing your face."
 avoid_th: ตั้งครรภ์หรือให้นมบุตร แพ้ไฮยาลูรอนิก ยาชากลุ่มลิโดเคน หรือเคยแพ้รุนแรงจนช็อก มีการติดเชื้อ สิวอักเสบ หรือเริมบริเวณที่จะฉีด มีแนวโน้มเกิดแผลเป็นนูน โรคลมชักที่ยังควบคุมไม่ได้ โรคพอร์ฟิเรีย เคยฉีดสารชนิดที่ร่างกายสลายไม่ได้ (เช่น ซิลิโคน) ในบริเวณนั้น และควรแจ้งคุณหมอก่อนถ้าทานยาละลายลิ่มเลือด ยาต้านเกล็ดเลือด ยาแก้ปวดกลุ่ม NSAIDs หรืออาหารเสริมอย่างกระเทียมหรือแปะก๊วย มีโรคภูมิคุ้มกันหรือทานยากดภูมิ แพ้หลายอย่าง หรือเพิ่งทำเลเซอร์หรือพีลลึก
 avoid_en: Pregnancy or breastfeeding; allergy to hyaluronic acid or lidocaine-type anaesthetics, or a history of anaphylaxis; infection, inflamed acne or cold sores at the area; a tendency to raised scars; uncontrolled epilepsy; porphyria; non-dissolvable fillers (such as silicone) previously injected in the area. Please tell the doctor first if you take blood thinners, antiplatelet drugs, NSAID painkillers or supplements such as garlic or ginkgo; have an autoimmune condition or take immunosuppressants; have multiple allergies; or have recently had laser or a deep peel.
-featured: false
+featured: true
 order: 4
 published: true
 body_en: |
