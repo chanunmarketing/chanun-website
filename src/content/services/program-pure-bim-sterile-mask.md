@@ -3,7 +3,7 @@ name_en: Program Pure BIM Sterile Mask
 name_th: มาสก์ไฮโดรเจลปลอดเชื้อ หลังเลเซอร์และหัตถการ
 category: skin
 subgroup: hydration
-image: ""
+image: /uploads/svc-pure-bim-mask.jpg
 summary_th: "มาสก์ไฮโดรเจลจากเกาหลีที่ฆ่าเชื้อทุกแผ่นด้วยลำอิเล็กตรอน ไม่มีสารกันเสีย ใช้ได้ทันทีหลังเลเซอร์หรือหัตถการ ช่วยให้ผิวเย็นลง ลดความแดง และคืนความชุ่มชื้น"
 summary_en: "A Korean hydrogel mask, each sheet sterilised by electron beam and made without preservatives, so it can go on straight after laser or other treatments. It cools the skin, calms redness and restores moisture."
 price_from: "590"

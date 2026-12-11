@@ -3,7 +3,7 @@ name_en: Program Vera Skin Glow
 name_th: สูตรเฉพาะของคุณหมอ ผิวฉ่ำวาว ชุ่มชื้น
 category: skin
 subgroup: hydration
-image: /uploads/service-vera-glow.jpg
+image: /uploads/svc-vera-skin-gold.jpg
 summary_th: "สูตรเฉพาะของคุณหมอปิงปอง จาก Vera Skin 3 สูตร ใช้ผลิตภัณฑ์ของ Fillstim จากประเทศอิตาลี ผ่าน อย. แบบฉีดอย่างถูกต้อง สำหรับผิวแห้ง หมอง ช่วยให้ผิวชุ่มชื้นและดูฉ่ำวาวขึ้น"
 summary_en: "One of Dr. PP's three Vera Skin formulas, made with Fillstim products from Italy, registered with the Thai FDA for injection. For dry, dull skin, it helps the skin feel hydrated and look dewy."
 price_from: "5900"

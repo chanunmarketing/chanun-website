@@ -3,7 +3,7 @@ name_en: Program Vera Skin Plump
 name_th: สูตรเฉพาะของคุณหมอ ผิวอิ่มฟู ดูนุ่มและเด้งขึ้น
 category: skin
 subgroup: hydration
-image: /uploads/service-vera-plump.jpg
+image: /uploads/svc-vera-skin-blue.jpg
 summary_th: "สูตรเฉพาะของคุณหมอปิงปอง จาก Vera Skin 3 สูตร ใช้ผลิตภัณฑ์ของ Fillstim จากประเทศอิตาลี ผ่าน อย. แบบฉีดอย่างถูกต้อง สำหรับผิวที่ดูแฟบ ไม่อิ่ม ช่วยให้ผิวดูอิ่มฟู นุ่ม และเด้งขึ้น"
 summary_en: "One of Dr. PP's three Vera Skin formulas, made with Fillstim products from Italy, registered with the Thai FDA for injection. For skin that looks flat, it helps the skin look fuller, softer and bouncier."
 price_from: "5900"

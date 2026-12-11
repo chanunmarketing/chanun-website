@@ -3,7 +3,7 @@ name_en: Program Definisse Italy Hydrobooster (HMW-HA)
 name_th: HA โมเลกุลใหญ่ผสมกลีเซอรอล ฟื้นความชุ่มชื้นให้ผิวชั้นบน
 category: skin
 subgroup: hydration
-image: /uploads/service-hydrobooster.jpg
+image: /uploads/svc-hydrobooster.jpg
 summary_th: "สกินบูสเตอร์จากอิตาลี ไฮยาลูรอนิกโมเลกุลใหญ่ผสมกลีเซอรอล ช่วยให้ผิวอุ้มน้ำได้ดีขึ้น ดูฉ่ำและอิ่มน้ำ ริ้วรอยเล็กๆ รอบตาและปากดูจางลง คุณหมอเลือกเทคนิคและจุดฉีดตามผิวของคุณ"
 summary_en: "An Italian skin booster of long-chain, high-molecular-weight hyaluronic acid with glycerol. It helps the skin hold more water, so it looks dewy and well hydrated, and fine lines around the eyes and lips look softer. Dr. PP chooses the technique and injection points for your skin."
 price_from: "8900"

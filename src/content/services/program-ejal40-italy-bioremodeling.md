@@ -3,7 +3,7 @@ name_en: Program Ejal40 Italy Bioremodeling
 name_th: HA เข้มข้นจากอิตาลี ฟื้นฟูโครงสร้างผิวจากชั้นลึก
 category: skin
 subgroup: hydration
-image: /uploads/service-ejal40.jpg
+image: /uploads/svc-ejal40.jpg
 summary_th: "ไฮยาลูรอนิกเข้มข้นจากอิตาลี ช่วยให้ผิวอุ้มน้ำ และกระตุ้นการสร้างคอลลาเจนกับอีลาสตินใหม่ คุณหมอฉีดเฉพาะจุดตามโครงหน้า ผิวจึงค่อยๆ แน่นและอิ่มขึ้นอย่างเป็นธรรมชาติ"
 summary_en: "Concentrated, non-cross-linked hyaluronic acid from Italy (40 mg per 2 ml) that helps the skin hold water and encourages it to build new collagen and elastin. Dr. PP injects only at selected points along the structure of your face, so the skin looks firmer, plumper and naturally tighter."
 price_from: "9900"

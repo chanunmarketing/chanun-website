@@ -3,7 +3,7 @@ name_en: Program Vera Skin Bright
 name_th: สูตรเฉพาะของคุณหมอ ลดเลือนฝ้า กระ จุดด่างดำ
 category: skin
 subgroup: pigment
-image: /uploads/service-vera-bright.jpg
+image: /uploads/svc-vera-skin-gold.jpg
 summary_th: "สูตรเฉพาะของคุณหมอปิงปอง จาก Vera Skin 3 สูตร ใช้ผลิตภัณฑ์ของ Fillstim จากประเทศอิตาลี ผ่าน อย. แบบฉีดอย่างถูกต้อง ช่วยลดเลือนฝ้า กระ และจุดด่างดำ ให้สีผิวดูกระจ่างและสม่ำเสมอขึ้น มักทำคู่กับ Program Melasma Precision"
 summary_en: "One of Dr. PP's three Vera Skin formulas, made with Fillstim products from Italy, registered with the Thai FDA for injection. It helps soften melasma, freckles and dark spots for a brighter, more even tone, and is often paired with Program Melasma Precision."
 price_from: "5900"
