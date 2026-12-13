@@ -15,6 +15,8 @@ const services = defineCollection({
     summary_th: str,
     summary_en: str,
     image: str,
+    image_alt: str,
+    image_alt_in: z.array(z.string()).nullish().transform((v) => v ?? []),
     price_from: str,
     price_grid: z
       .object({

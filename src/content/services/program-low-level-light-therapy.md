@@ -2,7 +2,7 @@
 name_en: "Program Low-Level Light Therapy"
 name_th: "แสงพลังงานต่ำกระตุ้นรากผม"
 category: "hair"
-image: "/uploads/service-lllt.jpg"
+image: /uploads/svc-lllt.jpg
 summary_th: "แสงสีแดงพลังงานต่ำส่องหนังศีรษะ 30 นาที ช่วยกระตุ้นการทำงานของเซลล์รากผม ไม่มีเข็ม ไม่ร้อน และไม่ต้องพักฟื้น ระหว่างทำเราดูแลผิวหน้าด้วยมาสก์ไปพร้อมกัน"
 summary_en: "Thirty minutes of low-energy red light on the scalp to help energise hair-root cells. No needles, no heat and no downtime, and we look after your face with a mask while you relax."
 price_from: "1900"

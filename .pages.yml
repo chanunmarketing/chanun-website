@@ -55,6 +55,19 @@ content:
             - { name: pigment, label: "Pigment & Tone (ฝ้า กระ จุดด่างดำ)" }
             - { name: devices, label: "Device-Based Longevity" }
             - { name: acne, label: "Acne Care" }
+      - { name: image_alt, label: "รูปสำรองเมื่อแสดงในหมวดอื่น (ไม่ใส่ก็ได้)", type: image }
+      - name: image_alt_in
+        label: ใช้รูปสำรองในหมวด
+        type: select
+        options:
+          multiple: true
+          values:
+            - { name: lifting, label: "Facial Contour" }
+            - { name: skin, label: "Derma Longevity" }
+            - { name: scar, label: "Scar Revision & Dermatosurgery" }
+            - { name: hair, label: "Hair & Scalp Longevity" }
+            - { name: body, label: "Figure Contour" }
+            - { name: wellness, label: "Longevity Wellness" }
       - name: also_in
         label: แสดงในหมวดหรือหมวดย่อยอื่นด้วย
         description: "ไม่ใส่ก็ได้ ใช้เมื่อโปรแกรมเดียวดูแลหลายปัญหา"

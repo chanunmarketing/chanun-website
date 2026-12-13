@@ -64,7 +64,7 @@ const ask = lang === 'th'
                 </div>
               )}
               {g.items.length > 0 ? (
-                <div class="programs programs-3">{g.items.map((s) => <ServiceCard s={s} lang={lang} />)}</div>
+                <div class="programs programs-3">{g.items.map((s) => <ServiceCard s={s} lang={lang} ctx={c.id} />)}</div>
               ) : (
                 <div class="menu-ask menu-ask-sm">
                   <p>{ask.text}</p>
@@ -101,7 +101,7 @@ const ask = lang === 'th'
             </div>
           ))
         ) : c.items.length > 0 ? (
-          <div class="programs programs-3">{c.items.map((s) => <ServiceCard s={s} lang={lang} />)}</div>
+          <div class="programs programs-3">{c.items.map((s) => <ServiceCard s={s} lang={lang} ctx={c.id} />)}</div>
         ) : (
           <div class="menu-ask">
             <p>{ask.text}</p>

@@ -3,7 +3,7 @@ name_en: "Program Luna Healer PN2%"
 name_th: "PN สายยาว อยู่ในผิวได้นานกว่า"
 category: skin
 subgroup: regeneration
-image: /uploads/service-luna-healer.jpg
+image: /uploads/svc-luna-pn.jpg
 summary_th: "PN 2% สายยาว อยู่ในผิวได้นาน ช่วยให้ผิวแข็งแรง ชุ่มชื้น และซ่อมแซมตัวเองได้ดีขึ้น เหมาะกับผิวบาง ผิวแพ้ง่าย รอยสิว ใต้ตา และผิวหลังเลเซอร์"
 summary_en: "PN 2% with longer chains and more base pairs, so it stays in the skin longer. It helps the skin grow stronger, more hydrated and better at repairing itself, for thin or sensitive skin, acne marks, the under-eye area and skin after laser."
 price_from: "6900"

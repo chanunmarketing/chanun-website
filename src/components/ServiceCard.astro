@@ -1,15 +1,16 @@
 ---
 import Img from './Img.astro';
 import { type Lang, href, pick, priceLabel, ui } from '../lib/i18n';
-interface Props { s: any; lang: Lang }
-const { s, lang } = Astro.props;
+interface Props { s: any; lang: Lang; ctx?: string }
+const { s, lang, ctx } = Astro.props;
 const d = s.data;
+const img = ctx && d.image_alt && (d.image_alt_in ?? []).includes(ctx) ? d.image_alt : d.image;
 const t = ui[lang];
 const first = d.price_from || d.prices.find((p: any) => p.price)?.price || '';
 ---
 <article class="program">
   <a href={href(lang, `/services/${s.id}/`)} class="program-link">
-    <div class="program-media"><Img src={d.image} alt={d.name_en} ratio="4 / 5" /></div>
+    <div class="program-media"><Img src={img} alt={d.name_en} ratio="4 / 5" /></div>
     <h3 class="program-title">{d.name_en}</h3>
     {lang === 'th' && d.name_th && <p class="program-th">{d.name_th}</p>}
     <p class="program-summary">{pick(d, 'summary', lang)}</p>

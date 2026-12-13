@@ -4,7 +4,7 @@ name_th: Cold Plasma ดูแลสิว รูขุมขน และผิ
 category: skin
 subgroup: pore
 also_in: [acne]
-image: /uploads/service-plasma-prime.jpg
+image: /uploads/svc-plasma-prime.jpg
 summary_th: "Cold Plasma ช่วยลดเชื้อแบคทีเรียที่ก่อสิว ลดการอักเสบ ลดความมัน และทำให้รูขุมขนดูกระชับ ผิวไม่ร้อน ไม่ต้องพักฟื้น ทำได้ทั้งใบหน้า ใต้วงแขน และแผ่นหลัง"
 summary_en: "Cold plasma from the Plasmalis device helps reduce acne-causing bacteria, calm inflammation, tighten pores and reduce oil, for brighter-looking skin. No heat on the skin and no downtime, for the face, underarms and back."
 price_from: "1000"

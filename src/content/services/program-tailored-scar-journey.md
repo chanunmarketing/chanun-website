@@ -4,7 +4,7 @@ name_th: ดูแลหลุมสิวแบบผสมผสาน
 category: scar
 summary_th: "หลุมสิวแต่ละแบบต้องใช้วิธีต่างกัน คุณหมอดูชนิดของหลุมก่อน แล้วผสมเทคนิคให้พอดีกับผิวของคุณ"
 summary_en: "Different acne scars need different methods. The doctor identifies your scar types and combines techniques to fit your skin."
-image: /uploads/service-scar.jpg
+image: /uploads/svc-scar-journey.jpg
 price_from: ""
 prices:
   - item_th: ประเมินและวางแผน

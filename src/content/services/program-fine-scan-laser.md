@@ -4,7 +4,7 @@ name_th: เลเซอร์แฟรกชัน 1550 nm · หลุมส�
 category: skin
 subgroup: pore
 also_in: ["scar"]
-image: ""
+image: /uploads/svc-fine-scan.jpg
 summary_th: "เลเซอร์แฟรกชันแบบไม่เปิดแผล ยิงความร้อนเป็นจุดเล็กๆ ลงหนังแท้ให้ผิวสร้างคอลลาเจนใหม่ ช่วยเรื่องหลุมสิว รูขุมขน ผิวไม่เรียบ และรอยแตกลาย คุณหมอปรับพลังงานตามปัญหาและสีผิวของแต่ละคน"
 summary_en: "A non-ablative fractional laser that places tiny columns of heat into the dermis so the skin builds new collagen. It helps with acne scars, pores, uneven texture and stretch marks, with energy set to each person's concern and skin tone."
 price_from: "3900"
