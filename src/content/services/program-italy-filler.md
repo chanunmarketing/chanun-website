@@ -5,7 +5,7 @@ category: lifting
 image: /uploads/svc-italy-filler-boxes.jpg
 summary_th: "ฟิลเลอร์จากอิตาลี เนื้อเนียนกลืนไปกับผิว คุณหมอวางทีละจุดตามชั้นโครงสร้างใบหน้า จึงใช้ปริมาณไม่มาก แต่ได้รูปหน้าที่ชัดและยังเป็นธรรมชาติ"
 summary_en: "An Italian filler that blends softly into the skin. Dr. PP places it point by point along the layers of the face, so a small amount gives a clear shape that still looks natural."
-price_from: "14900/cc"
+price_from: "14900"
 prices:
   - item_th: Definisse Italy Filler CORE
     item_en: Definisse Italy Filler CORE

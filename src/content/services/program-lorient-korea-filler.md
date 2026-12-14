@@ -5,7 +5,7 @@ category: lifting
 image: /uploads/svc-lorient-filler.jpg
 summary_th: "ฟิลเลอร์เกาหลีระดับพรีเมียมจาก Joonghun Pharmaceutical มี 3 เนื้อสำหรับ 3 ชั้นของใบหน้า ราคาเข้าถึงง่ายขึ้น แต่คุณหมอปิงปองยังวางทีละจุดตามชั้นโครงสร้างใบหน้าเหมือนทุกเคส"
 summary_en: "A premium Korean filler from Joonghun Pharmaceutical in three textures for three layers of the face. A gentler price, with the same point-by-point, layer-by-layer placement Dr. PP uses for every case."
-price_from: "8900/cc"
+price_from: "8900"
 prices:
   - item_th: "Program Lorient Korea Filler · 1 c.c. (No.2 / No.4 / No.6)"
     item_en: "Program Lorient Korea Filler · 1 c.c. (No.2 / No.4 / No.6)"
