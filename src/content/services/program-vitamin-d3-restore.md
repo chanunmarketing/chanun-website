@@ -2,7 +2,7 @@
 name_en: Program Vitamin D3 Restore
 name_th: ฉีดวิตามินดี 3 ขนาด 300,000 IU ตามระดับวิตามินดีในเลือด
 category: wellness
-image: /uploads/service-vitamin-d.jpg
+image: /uploads/svc-vitamin-d3.jpg
 summary_th: "ฉีดวิตามินดี 3 ขนาด 300,000 IU เข้ากล้ามเนื้อ สำหรับคนที่ผลเลือดพบว่าวิตามินดีต่ำ คุณหมอฉีดตามระดับในเลือด ไม่ฉีดเกินจำเป็น และนัดตรวจซ้ำที่ 3 เดือนเพื่อดูว่าระดับขึ้นตามเป้าหรือยัง"
 summary_en: "An intramuscular injection of vitamin D3, 300,000 IU, for people whose blood test shows low vitamin D. The doctor doses by your blood level, never more than needed, and rechecks at 3 months to see that you've reached target."
 price_from: "2900"

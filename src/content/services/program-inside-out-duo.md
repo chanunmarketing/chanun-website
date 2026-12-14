@@ -5,7 +5,7 @@ category: wellness
 also_in: []
 summary_th: "จับคู่ IV Drip จาก The Formulary กับ Plasma Prime ไว้ในนัดเดียว ข้างในได้วิตามินที่ร่างกายต้องการ ข้างนอกได้ผิวที่ดูแลตรงจุด เลือกได้ 3 คู่ตามเป้าหมายของคุณ"
 summary_en: "An IV vitamin drip from The Formulary paired with Plasma Prime in one visit: the vitamins your body needs on the inside, targeted skin care on the outside. Three pairs by goal: brighter skin, acne-prone skin, and active lifestyles."
-image: /uploads/service-inside-out.jpg
+image: /uploads/svc-inside-out-duo.jpg
 price_from: "1890"
 price_grid:
   columns:
