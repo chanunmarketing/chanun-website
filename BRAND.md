@@ -76,18 +76,18 @@
 - CHANUN Clinic โครงการ Park Lane เอกมัย เลขที่ 18 ชั้น 1-2 ซอยสุขุมวิท 61 แขวงคลองตันเหนือ เขตวัฒนา กรุงเทพมหานคร 10110
 - เปิด จันทร์, พุธ–อาทิตย์ 11:00–20:00 / แพทย์ออกตรวจ 13:00–20:00 / ปิดทุกวันอังคาร และวันพุธของสัปดาห์ที่ 3 ของเดือน
 - LINE OA @Chanun.aesthetic · IG @chanunclinic · 098 428 9669
-- เว็บไซต์: chanunclinic.pages.dev (แก้ข้อมูลที่ app.pagescms.org)
+- เว็บไซต์: chanunclinic.com (แก้ข้อมูลที่ app.pagescms.org)
 
 ## 7. โปรแกรมสมาชิก: The Atelier Circle
 
 - ชื่อบนเว็บและสื่อ: **The Atelier Circle** คู่กับข้อความเล็ก **CHANUN Loyalty Program** (ระบบบัตรใน LINE ยังใช้ชื่อ CHANUN Membership)
 - สะสม 1 ดาวทุก 5,000 บาท ดาวอายุ 8 เดือน / 4 ระดับ: CLASSIC (สมัคร), SIGNATURE (80,000 บาท/12 เดือน = 16 ดาว), PRESTIGE (150,000 = 30 ดาว), PRIVATE (250,000 = 50 ดาว); รักษาระดับที่ 80% ของเกณฑ์ (13 / 24 / 40 ดาว); ค่าจริงอยู่ในแท็บ Tiers ของชีต CHANUN Membership
 - บนเว็บและโฆษณาสาธารณะ: เขียนเป็น "สิทธิพิเศษ / ราคาสมาชิก" ไม่ระบุ % ส่วนลด หรือชื่อหัตถการที่ได้ฟรี รายละเอียดเต็มอยู่ในบัตรสมาชิกบน LINE (liff.line.me/2012246583-gTIDAHa2)
-- หน้าเว็บ: chanunclinic.pages.dev/membership/
+- หน้าเว็บ: chanunclinic.com/membership/
 
 ## 8. Atelier of Muses (เคสรีวิวที่คุณหมอเล่า)
 
-- หน้าเว็บ: chanunclinic.pages.dev/atelier-of-muses/ (เมนูจะขึ้นเมื่อเปิดเผยแพร่เคสแรก)
+- หน้าเว็บ: chanunclinic.com/atelier-of-muses/ (เมนูจะขึ้นเมื่อเปิดเผยแพร่เคสแรก)
 - โครงหน้า (แบบแกลเลอรีนำ): **Before & After** แกลเลอรีภาพเรียงเป็นตาราง กรองตามหมวด (Lifting & Contour / Skin Quality / Injectables / Acne Scar / Inside-Out Wellness) กดภาพเพื่อดูขยาย พร้อมลิงก์ไปบันทึกของคุณหมอถ้ามี → ต่อด้วย **Muses** → **Case Notes**
 - เพิ่มภาพหลังบ้าน: Pages CMS → "Before & After (แกลเลอรี)" → อัปภาพ (ไม่เกิน 6 ภาพ) ใส่ชื่อโปรแกรม เลือกหมวด → Save
 - 2 หมวดเรื่องเล่า: **Muses** (เคสของ muse พร้อมภาพ portrait ระบุชัดว่าเป็น muse ของคลินิก) และ **Case Notes** (เคสคนไข้ที่ยินยอม เล่าโดยคุณหมอ ไม่เปิดเผยใบหน้า)
