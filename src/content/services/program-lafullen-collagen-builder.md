@@ -11,15 +11,15 @@ prices:
   - item_th: "Program Lafullen Collagen Builder · 1 c.c."
     item_en: "Program Lafullen Collagen Builder · 1 c.c."
     price: "18900"
-    note_th: "1 กล่องมี 1 c.c. ใช้แบบเข้มข้นหรือเจือจางตามที่คุณหมอประเมิน"
-    note_en: "One box holds 1 c.c., used at full strength or diluted as the doctor advises"
+    note_th: "1 กล่องมี 1 c.c. แบบเข้มข้นหรือเจือจางราคาเท่ากัน ไม่มีค่าใช้จ่ายเพิ่มสำหรับเทคนิคเจือจาง"
+    note_en: "One box holds 1 c.c. Same price at full strength or diluted, with no extra charge for the dilution technique"
   - item_th: "Course Privilege · 2 c.c."
     item_en: "Course Privilege · 2 c.c."
     price: "30900"
     note_th: "เฉลี่ย 15,450 บาท/c.c. ใช้ได้หลายจุดตามที่คุณหมอประเมิน"
     note_en: "About 15,450 THB per c.c. Can be shared across several areas as the doctor advises"
-suits_th: "ร่องแก้มลึก ร่องข้างปาก ขมับตอบ แก้มหรือคางที่ขาดโครง และคนที่ผิวเริ่มบางลง ต้องการเติม volume ในผิวชั้นกลางพร้อมแก้เนื้อผิว ริ้วรอยตื้น และรูขุมขนในชั้นบน โดยอยากให้ผลอยู่นานกว่าสกินบูสเตอร์ทั่วไป"
-suits_en: "Deep nasolabial folds, marionette lines, hollow temples, or cheeks and chin that lack support. Also skin that has started to thin, for people who want volume in the mid layers of the skin while improving texture, fine lines and pores at the surface, with a longer-lasting result than a typical skin booster."
+suits_th: "ร่องแก้มลึก ร่องข้างปาก ขมับตอบ แก้มหรือคางที่ขาดโครง ใต้ตาที่ผิวบางหรือดูตอบ และคนที่ผิวเริ่มบางลง ต้องการเติม volume ในผิวชั้นกลางพร้อมแก้เนื้อผิว ริ้วรอยตื้น และรูขุมขนในชั้นบน โดยอยากให้ผลอยู่นานกว่าสกินบูสเตอร์ทั่วไป"
+suits_en: "Deep nasolabial folds, marionette lines, hollow temples, or cheeks and chin that lack support. Thin or hollow-looking under-eye skin. Also skin that has started to thin, for people who want volume in the mid layers of the skin while improving texture, fine lines and pores at the surface, with a longer-lasting result than a typical skin booster."
 seo_title_th: "ฟิลเลอร์ PCL Lafullen กระตุ้นคอลลาเจน เติมโครงหน้าและงานผิว สุขุมวิท 61 | Program Lafullen Collagen Builder"
 seo_title_en: "Lafullen PCL Collagen-Stimulating Filler in Bangkok | Program Lafullen Collagen Builder"
 faq:
@@ -48,13 +48,19 @@ faq:
 
       The diluted approach suits skin that has started to thin, with mild hollowing plus texture, fine lines or pores. The doctor sets the mixing ratio, amount and placement for your skin.
   - q_th: "ต่างจาก Program Italy Filler และ Program Lorient Korea Filler อย่างไร"
-    a_th: "Italy Filler และ Lorient เป็นไฮยาลูรอนิก ปรับรายละเอียดได้ละเอียด ใช้ได้กับใต้ตาและริมฝีปาก และสลายได้ด้วยเอนไซม์ถ้าต้องแก้ Lafullen เหมาะกับงานสร้างโครงในจุดที่ผิวหนาพอ เช่น ร่องแก้ม ขมับ แก้ม และคาง ให้ผลนานกว่า แต่สลายด้วยเอนไซม์ไม่ได้ คุณหมอจึงเลือกใช้เฉพาะจุดที่เหมาะ และหลายเคสใช้คู่กัน"
+    a_th: "Italy Filler และ Lorient เป็นไฮยาลูรอนิก ปรับรายละเอียดได้ละเอียด ใช้ได้กับริมฝีปาก และสลายได้ด้วยเอนไซม์ถ้าต้องแก้ Lafullen แบบเข้มข้นเหมาะกับงานสร้างโครงในจุดที่ผิวหนาพอ เช่น ร่องแก้ม ขมับ แก้ม และคาง ส่วนแบบเจือจางใช้กับงานผิว รวมถึงใต้ตา ให้ผลนานกว่า แต่สลายด้วยเอนไซม์ไม่ได้ คุณหมอจึงเลือกใช้เฉพาะจุดที่เหมาะ และหลายเคสใช้คู่กัน"
     q_en: "How is it different from Program Italy Filler and Program Lorient Korea Filler?"
-    a_en: "Italy Filler and Lorient are hyaluronic acid. They allow fine adjustments, can be used under the eyes and in the lips, and can be dissolved with an enzyme if needed. Lafullen suits structural work where the skin is thick enough, such as the nasolabial folds, temples, cheeks and chin. It lasts longer but cannot be dissolved with an enzyme, so the doctor uses it only where it fits, and many plans combine both."
+    a_en: "Italy Filler and Lorient are hyaluronic acid. They allow fine adjustments, can be used in the lips, and can be dissolved with an enzyme if needed. Lafullen at full strength suits structural work where the skin is thick enough, such as the nasolabial folds, temples, cheeks and chin; diluted, it is used for skin work, including under the eyes. It lasts longer but cannot be dissolved with an enzyme, so the doctor uses it only where it fits, and many plans combine both."
   - q_th: "ฉีดใต้ตาหรือริมฝีปากได้ไหม"
-    a_th: "คุณหมอไม่ใช้ Lafullen กับใต้ตาและริมฝีปาก ทั้งแบบเข้มข้นและแบบเจือจาง ผิวบริเวณนี้บางและขยับบ่อย ฟิลเลอร์ที่กระตุ้นคอลลาเจนอาจคลำเป็นก้อนได้ จุดเหล่านี้ใช้ฟิลเลอร์ HA ที่นุ่มกว่าและแก้ไขได้"
+    a_th: |
+      ใต้ตาใช้ได้เฉพาะแบบเจือจาง ผิวใต้ตาบาง คุณหมอจึงไม่ใช้แบบเข้มข้น แต่ผสมให้เนื้อบางลงแล้วฉีดบางๆ ทีละน้อย เพื่อให้ผิวใต้ตาหนาและแน่นขึ้น ช่วยให้ใต้ตาดูไม่บางและไม่ตอบ คุณหมอประเมินก่อนทุกครั้งว่าผิวใต้ตาของคุณเหมาะไหม ถ้าใต้ตาลึกมากหรือต้องการเติมรูปทรงชัดๆ คุณหมออาจเลือกฟิลเลอร์ HA ร่วมด้วย
+
+      ริมฝีปากคุณหมอไม่ใช้ Lafullen ทั้งสองแบบ เพราะขยับตลอดเวลาและอาจคลำเป็นก้อนได้ ริมฝีปากจึงใช้ฟิลเลอร์ HA ที่นุ่มกว่าและแก้ไขได้
     q_en: "Can it be used under the eyes or in the lips?"
-    a_en: "Dr. PP does not use Lafullen under the eyes or in the lips, at full strength or diluted. The skin there is thin and moves a lot, and a collagen-stimulating filler may be felt as a lump. Those areas are better with a softer HA filler that can be corrected."
+    a_en: |
+      Under the eyes, only diluted. The skin there is thin, so Dr. PP never uses full strength. He dilutes it to a thinner consistency and places small amounts in a fine, even layer, so the under-eye skin becomes thicker and firmer and looks less thin and hollow. He checks first whether your under-eye skin suits it, and for deep hollows that need clear volume he may add an HA filler.
+
+      Dr. PP does not use Lafullen in the lips, at either strength. The lips move constantly and it could be felt as a lump, so they are better with a softer HA filler that can be corrected.
   - q_th: "หลังฉีดต้องนวดไหม เห็นผลเมื่อไร"
     a_th: "เห็นรูปทรงทันทีหลังฉีดจากตัวเจล ช่วงแรกอาจบวมเล็กน้อย 2–3 วัน เจล CMC จะค่อยๆ ถูกดูดซึมในช่วงหลายสัปดาห์ ขณะที่คอลลาเจนค่อยๆ สร้างขึ้นมาแทน คุณหมอจะบอกเองว่าต้องนวดหรือไม่และนวดอย่างไร ถ้าไม่ได้บอก ไม่ต้องนวดหรือกดบริเวณที่ฉีด"
     q_en: "Do I need to massage it, and when will I see results?"
@@ -79,11 +85,11 @@ body_en: |
 
   **Full strength: rebuilding structure**
 
-  Lafullen goes deep, in the layer that suits each area, only where structure is needed: the nasolabial folds, marionette lines, temples, mid-cheeks, chin or jawline. Fine details such as under the eyes and the lips go to a soft HA filler instead.
+  Lafullen goes deep, in the layer that suits each area, only where structure is needed: the nasolabial folds, marionette lines, temples, mid-cheeks, chin or jawline. At full strength it is not used under the eyes, and the lips go to a soft HA filler.
 
   **Diluted: volume in the mid layers, smoother skin on top**
 
-  For skin that has started to thin, Dr. PP can dilute Lafullen with saline and anaesthetic and spread it evenly through the dermis. The PCL spheres are distributed more evenly, so the skin rebuilds collagen across the whole area rather than at a few points. This suits patients who want to restore volume in the mid layers of the skin while improving the surface: texture, fine lines, pores and laxity. He assesses each case and sets the mixing ratio, amount and placement for your skin.
+  For skin that has started to thin, Dr. PP can dilute Lafullen with saline and anaesthetic and spread it evenly through the dermis. The PCL spheres are distributed more evenly, so the skin rebuilds collagen across the whole area rather than at a few points. This suits patients who want to restore volume in the mid layers of the skin while improving the surface: texture, fine lines, pores and laxity. Diluted Lafullen can also be used under the eyes, in a thin, even layer, to thicken under-eye skin that looks thin or hollow. He assesses each case and sets the mixing ratio, amount and placement for your skin. The price is the same as full strength; there is no extra charge for the technique.
 
   **What the research shows**
 
@@ -113,11 +119,11 @@ Lafullen ผลิตโดย Samyang Holdings ประเทศเกาห�
 
 **แบบเข้มข้น เติมโครงหน้า**
 
-ฉีด Lafullen ในชั้นลึกที่เหมาะกับแต่ละจุด เฉพาะตรงที่ต้องการโครงจริง เช่น ร่องแก้ม ร่องข้างปาก ขมับ กลางแก้ม คาง หรือกรอบหน้า ส่วนงานละเอียดอย่างใต้ตาและริมฝีปาก คุณหมอใช้ฟิลเลอร์ HA เนื้อนุ่มแทน
+ฉีด Lafullen ในชั้นลึกที่เหมาะกับแต่ละจุด เฉพาะตรงที่ต้องการโครงจริง เช่น ร่องแก้ม ร่องข้างปาก ขมับ กลางแก้ม คาง หรือกรอบหน้า แบบเข้มข้นไม่ใช้ใต้ตา และริมฝีปากคุณหมอใช้ฟิลเลอร์ HA เนื้อนุ่มแทน
 
 **แบบเจือจาง เติม volume ผิวชั้นกลาง พร้อมดูแลผิวชั้นบน**
 
-สำหรับผิวที่เริ่มบางลง คุณหมอผสม Lafullen กับน้ำเกลือและยาชาให้เนื้อบางลง แล้วกระจายฉีดทั่วบริเวณในชั้นหนังแท้ เม็ด PCL จึงกระจายตัวสม่ำเสมอ ผิวสร้างคอลลาเจนได้ทั่วทั้งบริเวณ ไม่ได้อยู่แค่บางจุด วิธีนี้เหมาะกับคนที่อยากเติม volume ในผิวชั้นกลาง และแก้เรื่องผิวชั้นบนไปพร้อมกัน เช่น เนื้อผิว ริ้วรอยตื้น รูขุมขน และผิวที่เริ่มหย่อน คุณหมอประเมินเป็นรายเคส และกำหนดสัดส่วนการผสม ปริมาณ และตำแหน่งให้เหมาะกับผิวแต่ละคน
+สำหรับผิวที่เริ่มบางลง คุณหมอผสม Lafullen กับน้ำเกลือและยาชาให้เนื้อบางลง แล้วกระจายฉีดทั่วบริเวณในชั้นหนังแท้ เม็ด PCL จึงกระจายตัวสม่ำเสมอ ผิวสร้างคอลลาเจนได้ทั่วทั้งบริเวณ ไม่ได้อยู่แค่บางจุด วิธีนี้เหมาะกับคนที่อยากเติม volume ในผิวชั้นกลาง และแก้เรื่องผิวชั้นบนไปพร้อมกัน เช่น เนื้อผิว ริ้วรอยตื้น รูขุมขน และผิวที่เริ่มหย่อน แบบเจือจางใช้กับใต้ตาได้ด้วย โดยฉีดบางๆ ให้กระจายเรียบ ช่วยให้ผิวใต้ตาที่ดูบางหรือตอบหนาและแน่นขึ้น คุณหมอประเมินเป็นรายเคส และกำหนดสัดส่วนการผสม ปริมาณ และตำแหน่งให้เหมาะกับผิวแต่ละคน ราคาเท่ากับแบบเข้มข้น ไม่มีค่าใช้จ่ายเพิ่มสำหรับเทคนิคนี้
 
 **งานวิจัยว่าอย่างไร**
 
