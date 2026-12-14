@@ -18,7 +18,7 @@ const cats = [...new Set([...categoryOrder, ...services.map((s) => s.data.catego
     const groups = defs.length
       ? [
           ...defs.map((g: any) => ({ id: g.id, name: g.name, desc: lang === 'en' ? g.desc_en || g.desc_th : g.desc_th, items: items.filter((s) => s.data.subgroup === g.id || (s.data.also_in ?? []).includes(g.id)), adjTitle: lang === 'en' ? g.adjuvant_title_en || g.adjuvant_title_th : g.adjuvant_title_th, adjuvant: ((g.adjuvant ?? []) as any[]).map((a) => ({ s: services.find((x) => x.id === String(a.service ?? '').split('/').pop()?.replace(/\.md$/, '')), why: lang === 'en' ? a.why_en || a.why_th : a.why_th })).filter((a) => a.s), faq: ((g.faq ?? []) as any[]).map((f) => ({ q: pick(f, 'q', lang), a: pick(f, 'a', lang) })).filter((f) => f.q && f.a) })),
-          { id: 'other', name: '', desc: '', adjTitle: '', adjuvant: [] as any[], faq: [] as { q: string; a: string }[], items: items.filter((s) => !defs.some((g) => g.id === s.data.subgroup)) },
+          { id: 'other', name: '', desc: '', adjTitle: '', adjuvant: [] as any[], faq: [] as { q: string; a: string }[], items: items.filter((s) => !defs.some((g) => g.id === s.data.subgroup || (s.data.also_in ?? []).includes(g.id))) },
         ].filter((g) => g.items.length || g.id !== 'other')
       : [];
     const faq = (((categoryData.categories as any[]).find((x) => x.id === c)?.faq ?? []) as any[])
