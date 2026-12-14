@@ -4,23 +4,23 @@ name_th: ฟิลเลอร์ PCL กระตุ้นคอลลาเจ
 category: lifting
 also_in: ["skin", "regeneration"]
 image: /uploads/svc-lafullen.jpg
-summary_th: "ฟิลเลอร์ PCL จาก Samyang ประเทศเกาหลีใต้ เติมโครงหน้าได้ทันทีจากเจล แล้วค่อยๆ ให้ผิวสร้างคอลลาเจนของตัวเองขึ้นมาแทน คุณหมอปิงปองเลือกจุดและชั้นที่ฉีดตามโครงหน้าของแต่ละคน"
-summary_en: "A PCL filler from Samyang in South Korea. The gel restores shape straight away, then your skin slowly builds its own collagen in its place. Dr. PP chooses the areas and depth to suit your facial structure."
+summary_th: "ฟิลเลอร์ PCL จาก Samyang ประเทศเกาหลีใต้ ใช้เข้มข้นเพื่อเติมโครงหน้า หรือเจือจางเพื่อเติม volume ในผิวชั้นกลางพร้อมดูแลผิวชั้นบน คุณหมอปิงปองเลือกวิธี จุด และชั้นที่ฉีดตามผิวและโครงหน้าของแต่ละคน"
+summary_en: "A PCL filler from Samyang in South Korea. Used at full strength it rebuilds facial structure; diluted, it adds volume in the mid layers of the skin while improving the surface. Dr. PP chooses the approach, areas and depth for your skin and face."
 price_from: "18900/cc"
 prices:
   - item_th: "Program Lafullen Collagen Builder · 1 c.c."
     item_en: "Program Lafullen Collagen Builder · 1 c.c."
     price: "18900"
-    note_th: "1 กล่องมี 1 c.c."
-    note_en: "One box holds 1 c.c."
+    note_th: "1 กล่องมี 1 c.c. ใช้แบบเข้มข้นหรือเจือจางตามที่คุณหมอประเมิน"
+    note_en: "One box holds 1 c.c., used at full strength or diluted as the doctor advises"
   - item_th: "Course Privilege · 2 c.c."
     item_en: "Course Privilege · 2 c.c."
     price: "30900"
     note_th: "เฉลี่ย 15,450 บาท/c.c. ใช้ได้หลายจุดตามที่คุณหมอประเมิน"
     note_en: "About 15,450 THB per c.c. Can be shared across several areas as the doctor advises"
-suits_th: "ร่องแก้มลึก ร่องข้างปาก ขมับตอบ แก้มหรือคางที่ขาดโครง และอยากให้ผลอยู่นานกว่าฟิลเลอร์ HA ทั่วไป โดยให้ผิวสร้างคอลลาเจนของตัวเองช่วยพยุง"
-suits_en: "Deep nasolabial folds, marionette lines, hollow temples, or cheeks and chin that lack support, for people who want a longer-lasting result than a typical HA filler, with their own collagen helping to hold it."
-seo_title_th: "ฟิลเลอร์ PCL Lafullen กระตุ้นคอลลาเจน สุขุมวิท 61 | Program Lafullen Collagen Builder"
+suits_th: "ร่องแก้มลึก ร่องข้างปาก ขมับตอบ แก้มหรือคางที่ขาดโครง และคนที่ผิวเริ่มบางลง ต้องการเติม volume ในผิวชั้นกลางพร้อมแก้เนื้อผิว ริ้วรอยตื้น และรูขุมขนในชั้นบน โดยอยากให้ผลอยู่นานกว่าสกินบูสเตอร์ทั่วไป"
+suits_en: "Deep nasolabial folds, marionette lines, hollow temples, or cheeks and chin that lack support. Also skin that has started to thin, for people who want volume in the mid layers of the skin while improving texture, fine lines and pores at the surface, with a longer-lasting result than a typical skin booster."
+seo_title_th: "ฟิลเลอร์ PCL Lafullen กระตุ้นคอลลาเจน เติมโครงหน้าและงานผิว สุขุมวิท 61 | Program Lafullen Collagen Builder"
 seo_title_en: "Lafullen PCL Collagen-Stimulating Filler in Bangkok | Program Lafullen Collagen Builder"
 faq:
   - q_th: "Lafullen คืออะไร ต่างจากฟิลเลอร์ HA อย่างไร"
@@ -31,14 +31,30 @@ faq:
     a_th: "งานวิจัยในคนติดตามผลไว้ 12 เดือน และผลยังคงอยู่ตลอดช่วงนั้น ในงานทดลองในสัตว์ เม็ด PCL สลายไปเกือบหมดราว 24 เดือน และหมดทั้งหมดใน 30 เดือน ระยะเวลาจริงขึ้นกับจุดที่ฉีด ปริมาณ และร่างกายแต่ละคน"
     q_en: "How long does it last?"
     a_en: "The human study followed patients for 12 months, and the result held through that period. In animal testing, most of the PCL spheres had broken down by about 24 months and all were gone by 30 months. How long it lasts for you depends on the area, the amount and your body."
+  - q_th: "Lafullen เจือจางทำงานผิวได้ไหม ต่างจากแบบเข้มข้นอย่างไร"
+    a_th: |
+      ได้ คุณหมอจะประเมินเป็นรายเคสว่าเหมาะไหม
+
+      - แบบเข้มข้น ฉีดชั้นลึก เติมโครงในจุดที่ขาด เช่น ร่องแก้ม ขมับ คาง
+      - แบบเจือจาง ผสม Lafullen กับน้ำเกลือและยาชาให้เนื้อบางลง แล้วกระจายทั่วบริเวณในชั้นหนังแท้ เม็ด PCL จึงกระจายตัวสม่ำเสมอ ช่วยเติม volume ในผิวชั้นกลาง และให้ผิวชั้นบนดูเรียบ แน่น และกระชับขึ้น
+
+      แบบเจือจางเหมาะกับคนที่ผิวเริ่มบาง แก้มเริ่มตอบเล็กน้อย และมีเรื่องเนื้อผิว ริ้วรอยตื้น หรือรูขุมขนร่วมด้วย คุณหมอเป็นคนกำหนดสัดส่วนการผสม ปริมาณ และตำแหน่งให้เหมาะกับผิวแต่ละคน
+    q_en: "Can Lafullen be diluted for skin work? How is that different from full strength?"
+    a_en: |
+      Yes. The doctor decides case by case whether it suits you.
+
+      - At full strength, it goes deep to rebuild structure where it is missing, such as the nasolabial folds, temples and chin
+      - Diluted, Lafullen is mixed with saline and anaesthetic to a thinner consistency and spread evenly through the dermis. The PCL spheres are distributed more evenly, adding volume in the mid layers of the skin while the surface looks smoother, firmer and tighter
+
+      The diluted approach suits skin that has started to thin, with mild hollowing plus texture, fine lines or pores. The doctor sets the mixing ratio, amount and placement for your skin.
   - q_th: "ต่างจาก Program Italy Filler และ Program Lorient Korea Filler อย่างไร"
     a_th: "Italy Filler และ Lorient เป็นไฮยาลูรอนิก ปรับรายละเอียดได้ละเอียด ใช้ได้กับใต้ตาและริมฝีปาก และสลายได้ด้วยเอนไซม์ถ้าต้องแก้ Lafullen เหมาะกับงานสร้างโครงในจุดที่ผิวหนาพอ เช่น ร่องแก้ม ขมับ แก้ม และคาง ให้ผลนานกว่า แต่สลายด้วยเอนไซม์ไม่ได้ คุณหมอจึงเลือกใช้เฉพาะจุดที่เหมาะ และหลายเคสใช้คู่กัน"
     q_en: "How is it different from Program Italy Filler and Program Lorient Korea Filler?"
     a_en: "Italy Filler and Lorient are hyaluronic acid. They allow fine adjustments, can be used under the eyes and in the lips, and can be dissolved with an enzyme if needed. Lafullen suits structural work where the skin is thick enough, such as the nasolabial folds, temples, cheeks and chin. It lasts longer but cannot be dissolved with an enzyme, so the doctor uses it only where it fits, and many plans combine both."
   - q_th: "ฉีดใต้ตาหรือริมฝีปากได้ไหม"
-    a_th: "คุณหมอไม่ใช้ Lafullen กับใต้ตาและริมฝีปาก ผิวบริเวณนี้บางและขยับบ่อย ฟิลเลอร์ที่กระตุ้นคอลลาเจนอาจคลำเป็นก้อนได้ จุดเหล่านี้ใช้ฟิลเลอร์ HA ที่นุ่มกว่าและแก้ไขได้"
+    a_th: "คุณหมอไม่ใช้ Lafullen กับใต้ตาและริมฝีปาก ทั้งแบบเข้มข้นและแบบเจือจาง ผิวบริเวณนี้บางและขยับบ่อย ฟิลเลอร์ที่กระตุ้นคอลลาเจนอาจคลำเป็นก้อนได้ จุดเหล่านี้ใช้ฟิลเลอร์ HA ที่นุ่มกว่าและแก้ไขได้"
     q_en: "Can it be used under the eyes or in the lips?"
-    a_en: "Dr. PP does not use Lafullen under the eyes or in the lips. The skin there is thin and moves a lot, and a collagen-stimulating filler may be felt as a lump. Those areas are better with a softer HA filler that can be corrected."
+    a_en: "Dr. PP does not use Lafullen under the eyes or in the lips, at full strength or diluted. The skin there is thin and moves a lot, and a collagen-stimulating filler may be felt as a lump. Those areas are better with a softer HA filler that can be corrected."
   - q_th: "หลังฉีดต้องนวดไหม เห็นผลเมื่อไร"
     a_th: "เห็นรูปทรงทันทีหลังฉีดจากตัวเจล ช่วงแรกอาจบวมเล็กน้อย 2–3 วัน เจล CMC จะค่อยๆ ถูกดูดซึมในช่วงหลายสัปดาห์ ขณะที่คอลลาเจนค่อยๆ สร้างขึ้นมาแทน คุณหมอจะบอกเองว่าต้องนวดหรือไม่และนวดอย่างไร ถ้าไม่ได้บอก ไม่ต้องนวดหรือกดบริเวณที่ฉีด"
     q_en: "Do I need to massage it, and when will I see results?"
@@ -59,26 +75,29 @@ body_en: |
 
   **How Dr. PP plans it**
 
-  Dr. PP first looks at which areas have lost support: the nasolabial folds, temples, mid-cheeks, chin or jawline. He places Lafullen deep, in the layer that suits each area, only where structure is needed. Fine details such as under the eyes and the lips go to a soft HA filler instead. One plan can use both.
+  Dr. PP first looks at two things: which areas have lost support, and what the skin itself needs. He then chooses how to use Lafullen, and one plan can combine both approaches.
 
-  **What it helps**
+  **Full strength: rebuilding structure**
 
-  - Deep nasolabial folds and marionette lines
-  - Hollow temples
-  - Flat mid-cheeks, chin and jawline that lack support
-  - Skin that looks thinner with age, where some lasting firmness helps
+  Lafullen goes deep, in the layer that suits each area, only where structure is needed: the nasolabial folds, marionette lines, temples, mid-cheeks, chin or jawline. Fine details such as under the eyes and the lips go to a soft HA filler instead.
+
+  **Diluted: volume in the mid layers, smoother skin on top**
+
+  For skin that has started to thin, Dr. PP can dilute Lafullen with saline and anaesthetic and spread it evenly through the dermis. The PCL spheres are distributed more evenly, so the skin rebuilds collagen across the whole area rather than at a few points. This suits patients who want to restore volume in the mid layers of the skin while improving the surface: texture, fine lines, pores and laxity. He assesses each case and sets the mixing ratio, amount and placement for your skin.
 
   **What the research shows**
 
   - A 2022 randomised study, blinded for both patients and assessors, followed 59 Korean patients for 12 months. Each had Lafullen in one nasolabial fold and an established PCL filler in the other. Results were as good as the established filler at 12 months. Side effects were swelling, pain and redness at the injection site, all gone within 30 minutes.
   - In a 2025 laboratory and animal study, collagen types I and III formed around the spheres. Most spheres had broken down by about 24 months, and all were gone by 30 months.
 
-  The longest human data so far cover 12 months. A larger study against an HA filler is under way in Korea.
+  - Diluted PCL for skin work: in a 2019 study of 13 Asian women, a PCL filler diluted 1:5 was injected into the deep dermis of the face, leaving one temple untreated for comparison. Biopsies at 1 year showed the dermis about 27% thicker than the untreated side, with new collagen and elastic fibres around the spheres. Side effects were swelling for 1–2 days and bruising in about half the patients. This study used another PCL brand; no study has yet tested diluted Lafullen specifically.
+
+  The longest human data for Lafullen so far cover 12 months. A larger study against an HA filler is under way in Korea.
 
   **During and after**
 
   - Numbing cream before treatment
-  - You see the shape straight away; mild swelling or small bruises are possible for 2–3 days
+  - At full strength you see the shape straight away; diluted, the skin firms up gradually over several weeks. Mild swelling or small bruises are possible for 2–3 days
   - No make-up for 12 hours; don't massage or press the area unless the doctor tells you to
   - Avoid strong sun, saunas and very cold temperatures for about 2 weeks
   - The gel is absorbed over several weeks while new collagen forms, so the result settles gradually
@@ -90,26 +109,29 @@ Lafullen ผลิตโดย Samyang Holdings ประเทศเกาห�
 
 **คุณหมอปิงปองวางแผนอย่างไร**
 
-คุณหมอดูก่อนว่าจุดไหนขาดโครง เช่น ร่องแก้ม ขมับ กลางแก้ม คาง หรือกรอบหน้า แล้วฉีด Lafullen ในชั้นลึกที่เหมาะกับแต่ละจุด เฉพาะตรงที่ต้องการโครงจริง ส่วนงานละเอียดอย่างใต้ตาและริมฝีปาก คุณหมอใช้ฟิลเลอร์ HA เนื้อนุ่มแทน ในแผนเดียวจึงใช้คู่กันได้
+คุณหมอดู 2 เรื่องก่อนเสมอ คือจุดไหนขาดโครง และผิวเองต้องการอะไร แล้วจึงเลือกวิธีใช้ Lafullen ในแผนเดียวใช้ทั้งสองแบบร่วมกันได้
 
-**ช่วยเรื่องอะไร**
+**แบบเข้มข้น เติมโครงหน้า**
 
-- ร่องแก้มลึกและร่องข้างปาก
-- ขมับตอบ
-- กลางแก้มแบน คาง และกรอบหน้าที่ขาดโครง
-- ผิวที่ดูบางลงตามวัย ที่ต้องการความกระชับแบบอยู่นาน
+ฉีด Lafullen ในชั้นลึกที่เหมาะกับแต่ละจุด เฉพาะตรงที่ต้องการโครงจริง เช่น ร่องแก้ม ร่องข้างปาก ขมับ กลางแก้ม คาง หรือกรอบหน้า ส่วนงานละเอียดอย่างใต้ตาและริมฝีปาก คุณหมอใช้ฟิลเลอร์ HA เนื้อนุ่มแทน
+
+**แบบเจือจาง เติม volume ผิวชั้นกลาง พร้อมดูแลผิวชั้นบน**
+
+สำหรับผิวที่เริ่มบางลง คุณหมอผสม Lafullen กับน้ำเกลือและยาชาให้เนื้อบางลง แล้วกระจายฉีดทั่วบริเวณในชั้นหนังแท้ เม็ด PCL จึงกระจายตัวสม่ำเสมอ ผิวสร้างคอลลาเจนได้ทั่วทั้งบริเวณ ไม่ได้อยู่แค่บางจุด วิธีนี้เหมาะกับคนที่อยากเติม volume ในผิวชั้นกลาง และแก้เรื่องผิวชั้นบนไปพร้อมกัน เช่น เนื้อผิว ริ้วรอยตื้น รูขุมขน และผิวที่เริ่มหย่อน คุณหมอประเมินเป็นรายเคส และกำหนดสัดส่วนการผสม ปริมาณ และตำแหน่งให้เหมาะกับผิวแต่ละคน
 
 **งานวิจัยว่าอย่างไร**
 
 - งานวิจัยแบบสุ่มปี 2022 ปิดข้อมูลทั้งคนไข้และผู้ประเมิน ติดตามคนไข้เกาหลี 59 คนเป็นเวลา 12 เดือน แต่ละคนฉีด Lafullen ที่ร่องแก้มข้างหนึ่ง และฟิลเลอร์ PCL ที่ใช้กันมานานอีกข้าง ผลที่ 12 เดือนดีไม่แพ้ตัวเดิม ผลข้างเคียงมีบวม เจ็บ และแดงตรงจุดฉีด หายเองภายใน 30 นาที
 - งานวิจัยในห้องแล็บและในสัตว์ปี 2025 พบคอลลาเจนชนิดที่ 1 และ 3 สร้างขึ้นรอบเม็ด PCL เม็ดส่วนใหญ่สลายไปราว 24 เดือน และหมดทั้งหมดใน 30 เดือน
 
-ข้อมูลในคนตอนนี้ติดตามไว้นานสุด 12 เดือน และที่เกาหลีกำลังมีงานวิจัยที่ใหญ่ขึ้นเทียบกับฟิลเลอร์ HA
+- งาน PCL แบบเจือจาง: งานวิจัยปี 2019 ในผู้หญิงเอเชีย 13 คน ผสมฟิลเลอร์ PCL 1:5 ฉีดในหนังแท้ชั้นลึกทั่วหน้า โดยเว้นขมับขวาไว้เทียบ ตัดชิ้นเนื้อที่ 1 ปี พบหนังแท้หนาขึ้นราว 27% เมื่อเทียบกับข้างที่ไม่ได้ฉีด และมีคอลลาเจนกับเส้นใยอีลาสตินใหม่รอบเม็ด PCL ผลข้างเคียงมีบวม 1–2 วัน และช้ำประมาณครึ่งหนึ่งของคนไข้ งานนี้ใช้ฟิลเลอร์ PCL อีกยี่ห้อ ยังไม่มีงานวิจัยที่ทดสอบ Lafullen แบบเจือจางโดยตรง
+
+ข้อมูลในคนของ Lafullen ตอนนี้ติดตามไว้นานสุด 12 เดือน และที่เกาหลีกำลังมีงานวิจัยที่ใหญ่ขึ้นเทียบกับฟิลเลอร์ HA
 
 **ระหว่างทำและหลังทำ**
 
 - ทายาชาก่อนฉีด
-- เห็นรูปทรงทันที อาจบวมเล็กน้อยหรือมีจ้ำเขียวจุดเล็กๆ ได้ 2–3 วัน
+- แบบเข้มข้นเห็นรูปทรงทันที แบบเจือจางผิวจะค่อยๆ แน่นขึ้นในหลายสัปดาห์ อาจบวมเล็กน้อยหรือมีจ้ำเขียวจุดเล็กๆ ได้ 2–3 วัน
 - งดแต่งหน้า 12 ชั่วโมง ไม่นวดหรือกดบริเวณที่ฉีด เว้นแต่คุณหมอแนะนำ
 - เลี่ยงแดดจัด ซาวน่า และอากาศเย็นจัดประมาณ 2 สัปดาห์
 - เจลจะค่อยๆ ถูกดูดซึมในหลายสัปดาห์ขณะที่คอลลาเจนสร้างขึ้นมาแทน ผลลัพธ์จึงค่อยๆ เข้าที่
