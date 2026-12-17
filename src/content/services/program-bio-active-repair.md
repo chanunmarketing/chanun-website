@@ -4,7 +4,7 @@ name_th: "Autologous Bioactive · พลาสมาเข้มข้นจา�
 category: "hair"
 also_in: ["skin", "regeneration"]
 image: /uploads/svc-prps-hair-v2.jpg
-image_alt: /uploads/svc-prps-skin.jpg
+image_alt: /uploads/svc-prps-skin-v2.jpg
 image_alt_in: ["skin"]
 summary_th: "PRPS สารชีวภาพจากร่างกายของคุณเอง (Autologous Bioactive) คือพลาสมาเกล็ดเลือดเข้มข้นที่เตรียมด้วยระบบ Selphyl จากอเมริกา ช่วยดูแลรากผมและฟื้นฟูผิวหน้า ฉีดได้ทั้งผมและหน้า โดยใช้หลอดแยกกัน"
 summary_en: "PRPS is an autologous bioactive made from your own body: platelet-rich plasma prepared with the Selphyl system from the USA. It helps care for hair roots and refresh facial skin, with separate tubes for the scalp and the face."
