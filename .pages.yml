@@ -292,59 +292,43 @@ content:
         options:
           format: markdown
 
-  - name: gallery
-    label: Before & After (แกลเลอรี)
+  - name: muses
+    label: Atelier of Muses · Muses (รายคน)
     type: collection
-    path: src/content/gallery
-    filename: "{year}-{month}-{day}-{hour}{minute}{second}.md"
+    path: src/content/muses
+    filename: "{fields.slug}.md"
     view:
-      fields: [program, person, category, published]
-      primary: program
+      fields: [name, published]
+      primary: name
       sort: [order]
       default:
         sort: order
         order: asc
     fields:
-      - name: images
-        label: ภาพ Before & After
-        description: "อัปภาพตามที่ สบส. อนุมัติ ใส่ได้สูงสุด 6 ภาพ ห้ามตกแต่งภาพ"
-        type: image
+      - name: slug
+        label: ชื่อลิงก์
+        description: ภาษาอังกฤษตัวเล็ก ใช้ - แทนช่องว่าง เช่น khopkhet
+        type: string
         required: true
-        options: { multiple: { max: 6 } }
-      - { name: program, label: ชื่อโปรแกรม, description: "เช่น Program Precision Point Restructure", type: string, required: true }
-      - name: category
-        label: หมวด
-        type: select
-        required: true
-        options:
-          values:
-            - { name: lifting, label: "Facial Contour" }
-            - { name: skin, label: "Derma Longevity" }
-            - { name: scar, label: "Scar Revision & Dermatosurgery" }
-            - { name: hair, label: "Hair & Scalp Longevity" }
-            - { name: body, label: "Figure Contour" }
-            - { name: wellness, label: "Longevity Wellness" }
-      - { name: person, label: ชื่อคนไข้หรือ muse, description: "ไม่ใส่ก็ได้", type: string }
-      - { name: is_muse, label: เป็น muse ของคลินิก, type: boolean, default: false }
-      - { name: treatment_date, label: วันที่รับบริการ, description: "เช่น 07/04/2025", type: string }
-      - name: case
-        label: เชื่อมกับบันทึกของคุณหมอ
-        description: "ไม่ใส่ก็ได้ ถ้าเลือก ภาพจะมีลิงก์ไปที่เคสนั้น"
-        type: reference
-        options:
-          collection: cases
-          value: "{path}"
-          label: "{title_th}"
+        pattern:
+          regex: "^[a-z0-9-]+$"
+          message: ใช้ได้เฉพาะ a-z 0-9 และ -
+      - { name: name, label: ชื่อ muse, description: "ชื่อที่แสดงบนเว็บ เช่น Khopkhet", type: string, required: true }
+      - { name: portrait, label: ภาพ portrait, description: "แนวตั้ง 4:5 อย่างน้อย 1200 × 1500 px ห้ามใช้ภาพระหว่างทำหัตถการ", type: image }
+      - { name: quote_th, label: คำพูดสั้นๆ ของ muse (TH), description: "1 ประโยค เช่น อยากให้หน้าดูสดขึ้น แต่ยังเป็นตัวเอง", type: string }
+      - { name: quote_en, label: คำพูดสั้นๆ ของ muse (EN), type: string }
+      - { name: intro_th, label: แนะนำ muse (TH), description: "2–3 ประโยค", type: text }
+      - { name: intro_en, label: แนะนำ muse (EN), type: text }
       - { name: order, label: ลำดับ, description: "เลขน้อยขึ้นก่อน", type: number, default: 10 }
-      - { name: published, label: แสดงบนเว็บ, type: boolean, default: true }
+      - { name: published, label: แสดงบนเว็บ, description: "เปิดเมื่อได้รับความยินยอมเป็นลายลักษณ์อักษรแล้ว", type: boolean, default: false }
 
   - name: cases
-    label: Atelier of Muses (บันทึกเคส)
+    label: Atelier of Muses · Case Review (บันทึกเคส)
     type: collection
     path: src/content/cases
     filename: "{fields.slug}.md"
     view:
-      fields: [title_th, kind, published, date]
+      fields: [title_th, treatment, published, date]
       primary: title_th
       sort: [order, date]
       default:
@@ -359,28 +343,30 @@ content:
         pattern:
           regex: "^[a-z0-9-]+$"
           message: ใช้ได้เฉพาะ a-z 0-9 และ -
-      - name: kind
-        label: หมวด
+      - name: treatment
+        label: หัตถการ (ใช้กรองใน Case Review)
         type: select
+        required: true
         options:
           values:
-            - { name: muse, label: "Muses (มีภาพ portrait)" }
-            - { name: note, label: "Case Notes (ไม่เปิดเผยใบหน้า)" }
-      - name: category
-        label: หมวดโปรแกรม (ใช้กรองในแกลเลอรี)
-        type: select
+            - { name: filler, label: "Filler" }
+            - { name: botulinum, label: "Botulinum" }
+            - { name: booster, label: "PN & Skin Booster" }
+            - { name: pcl, label: "PCL" }
+            - { name: lifting, label: "Lifting (HIFU / RF)" }
+            - { name: laser, label: "Laser" }
+            - { name: hair, label: "Hair" }
+            - { name: body, label: "Body" }
+      - name: muse
+        label: เคสนี้เป็นของ muse คนไหน
+        description: "เว้นว่างถ้าเป็นคนไข้ทั่วไป ถ้าเลือก เคสจะขึ้นในเส้นทางการดูแลของ muse คนนั้นด้วย"
+        type: reference
         options:
-          values:
-            - { name: lifting, label: "Facial Contour" }
-            - { name: skin, label: "Derma Longevity" }
-            - { name: scar, label: "Scar Revision & Dermatosurgery" }
-            - { name: hair, label: "Hair & Scalp Longevity" }
-            - { name: body, label: "Figure Contour" }
-            - { name: wellness, label: "Longevity Wellness" }
+          collection: muses
+          value: "{path}"
+          label: "{name}"
       - { name: title_th, label: หัวข้อเคส (TH), type: string, required: true }
       - { name: title_en, label: หัวข้อเคส (EN), type: string }
-      - { name: muse_name, label: ชื่อ muse, description: "เฉพาะหมวด Muses", type: string }
-      - { name: portrait, label: ภาพ portrait ของ muse, description: "แนวตั้ง 4:5 ห้ามใช้ภาพระหว่างทำหัตถการ", type: image }
       - { name: concern_th, label: สิ่งที่คนไข้กังวล (TH), description: "เขียนเป็นคำพูดของคนไข้", type: text }
       - { name: concern_en, label: สิ่งที่คนไข้กังวล (EN), type: text }
       - { name: assessment_th, label: คุณหมอเห็นอะไร (TH), description: "ประเมินทีละชั้น", type: text }
@@ -389,6 +375,7 @@ content:
       - { name: plan_en, label: แผนที่ออกแบบ (EN), type: text }
       - name: programs
         label: โปรแกรมที่ใช้
+        description: "เคสจะไปขึ้นในหัวข้อ เคสจริงของโปรแกรมนี้ ในหน้าโปรแกรมที่เลือกด้วย"
         type: reference
         options:
           collection: services

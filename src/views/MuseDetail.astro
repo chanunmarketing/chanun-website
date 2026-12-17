@@ -1,0 +1,82 @@
+---
+import Base from '../layouts/Base.astro';
+import Img from '../components/Img.astro';
+import Lightbox from '../components/Lightbox.astro';
+import site from '../data/site.json';
+import { type Lang, href, pick } from '../lib/i18n';
+import { md } from '../lib/md';
+import { getCases, getServices, refToId, treatmentName } from '../lib/data';
+interface Props { lang: Lang; m: any }
+const { lang, m } = Astro.props;
+const d = m.data;
+const services = await getServices();
+// The journey reads from the first visit to the latest
+const entries = (await getCases())
+  .filter((c) => refToId(c.data.muse) === m.id)
+  .sort((a, b) => a.data.date.getTime() - b.data.date.getTime());
+const progs = (c: any) => c.data.programs.map((r: string) => services.find((s) => s.id === refToId(r))).filter(Boolean);
+const images = (c: any) => [...c.data.ba_images, ...(c.data.before_image && c.data.after_image ? [c.data.before_image, c.data.after_image] : [])];
+const intro = pick(d, 'intro', lang);
+const t = lang === 'th'
+  ? {
+      journey: 'เส้นทางการดูแล', read: 'อ่านบันทึกเต็มของคุณหมอ', back: 'กลับไปที่ Atelier of Muses', book: 'นัดหมายทาง LINE',
+      soon: 'บันทึกการดูแลของ muse คนนี้กำลังจะมาเร็วๆ นี้', treated: 'วันที่รับบริการ',
+      note: 'muse ของ CHANUN ยินยอมให้เผยแพร่เรื่องราวนี้ ภาพไม่ได้ผ่านการตกแต่ง',
+    }
+  : {
+      journey: 'The journey', read: "Read the doctor's full notes", back: 'Back to Atelier of Muses', book: 'Book on LINE',
+      soon: "This muse's care notes are coming soon.", treated: 'Treatment date',
+      note: 'This CHANUN muse agreed to share their story. Images are unretouched.',
+    };
+---
+<Base lang={lang} title={`${d.name} · Atelier of Muses`} description={pick(d, 'quote', lang) || intro} image={d.portrait} type="article">
+  <article class={`wrap case ${d.portrait ? 'has-portrait' : ''}`}>
+    {d.portrait && <div class="case-portrait"><Img src={d.portrait} alt={d.name} ratio="4 / 5" eager /></div>}
+    <div class="case-body">
+      <a class="text-link back" href={href(lang, '/atelier-of-muses/')}>{t.back}</a>
+      <p class="detail-cat">Muse</p>
+      <h1 class="h-article is-latin">{d.name}</h1>
+      {pick(d, 'quote', lang) && <blockquote class="case-quote">“{pick(d, 'quote', lang)}”</blockquote>}
+      {intro && <div class="prose case-block" set:html={md(intro)} />}
+
+      <section class="case-block">
+        <h2 class="h-small">{t.journey}</h2>
+        {entries.length === 0 ? <p class="muted">{t.soon}</p> : (
+          <ol class="journey">
+            {entries.map((c) => (
+              <li class="journey-item">
+                <p class="journey-meta">
+                  {[c.data.treatment_date, treatmentName(c.data.treatment)].filter(Boolean).join(' · ')}
+                </p>
+                <h3 class="case-title">{pick(c.data, 'title', lang)}</h3>
+                {progs(c).length > 0 && (
+                  <p class="case-programs">{progs(c).map((s: any, i: number) => (
+                    <>{i > 0 && ', '}<a class="text-link" href={href(lang, `/services/${s.id}/`)}>{s.data.name_en}</a></>
+                  ))}</p>
+                )}
+                {pick(c.data, 'plan', lang) && <div class="prose" set:html={md(pick(c.data, 'plan', lang))} />}
+                {images(c).length > 0 && (
+                  <div class="ba-sets">
+                    {images(c).map((src: string, i: number) => (
+                      <button type="button" class="ba-tile" data-lightbox={src} data-caption={pick(c.data, 'title', lang)} aria-label={`${pick(c.data, 'title', lang)} ${i + 1}`}>
+                        <img src={src} alt="" loading="lazy" />
+                      </button>
+                    ))}
+                  </div>
+                )}
+                <a class="text-link" href={href(lang, `/atelier-of-muses/${c.id}/`)}>{t.read}</a>
+              </li>
+            ))}
+          </ol>
+        )}
+      </section>
+
+      <p class="case-sign">{lang === 'th' ? 'ดูแลโดย คุณหมอปิงปอง' : 'Cared for by Dr. PP'}</p>
+      <div class="actions">
+        <a class="btn btn-solid" href={site.line_url} target="_blank" rel="noopener">{t.book}</a>
+      </div>
+      <p class="fineprint">{t.note} {pick(site, 'disclaimer', lang)}</p>
+    </div>
+  </article>
+  <Lightbox />
+</Base>

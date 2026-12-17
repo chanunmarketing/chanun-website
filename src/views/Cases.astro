@@ -1,44 +1,35 @@
 ---
 import Base from '../layouts/Base.astro';
 import Img from '../components/Img.astro';
-import Lightbox from '../components/Lightbox.astro';
 import site from '../data/site.json';
 import { type Lang, href, pick } from '../lib/i18n';
-import { catName, categoryOrder, getCases, getGallery, refToId } from '../lib/data';
+import { getCases, getMuses, refToId, treatments, treatmentName } from '../lib/data';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const cases = await getCases();
-const gallery = await getGallery();
-const muses = cases.filter((c) => c.data.kind === 'muse');
-const notes = cases.filter((c) => c.data.kind !== 'muse');
-const caseIds = new Set(cases.map((c) => c.id));
-
-const tiles = gallery.flatMap((g) => g.data.images.map((src: string) => ({ src, g })));
-const cats = categoryOrder.filter((k) => tiles.some((t) => t.g.data.category === k));
+const muses = await getMuses();
+const museById = new Map(muses.map((m) => [m.id, m]));
+const visits = (id: string) => cases.filter((c) => refToId(c.data.muse) === id).length;
+const shown = treatments.filter((x) => cases.some((c) => c.data.treatment === x.id));
+const cover = (c: any) => c.data.ba_images[0] || c.data.after_image || '';
 
 const t = lang === 'th'
   ? {
-      intro: 'เคสจริงของ muse และคนไข้ ที่คุณหมอปิงปองวางแผนให้พอดีกับแต่ละคน',
-      all: 'ทั้งหมด', muse: 'Muse', approval: 'เลขที่อนุมัติ', read: 'อ่านบันทึกของคุณหมอ',
-      galleryNote: 'ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล ภาพไม่ได้ผ่านการตกแต่ง และได้รับอนุญาตจากผู้รับบริการแล้ว',
-      soon: 'แกลเลอรี Before & After กำลังจะมาเร็วๆ นี้',
-      muses: 'Muses', musesSub: 'Muse ของ CHANUN Clinic กับแผนการดูแลที่ออกแบบเฉพาะแต่ละคน',
-      notes: 'Case Notes', notesSub: 'เคสคนไข้ที่ยินยอมให้เล่า โดยไม่เปิดเผยใบหน้า',
+      intro: 'เรื่องจริงของ muse และคนไข้ ที่คุณหมอปิงปองวางแผนให้พอดีกับแต่ละคน',
+      musesSub: 'Muse ของ CHANUN กับการดูแลที่ออกแบบเฉพาะแต่ละคน ตั้งแต่ครั้งแรกจนถึงวันนี้',
+      reviewSub: 'เคสจริงแยกตามหัตถการ พร้อมบันทึกของคุณหมอว่าเห็นอะไรและวางแผนอย่างไร',
+      all: 'ทั้งหมด', read: 'อ่านบันทึกของคุณหมอ', journey: 'ดูเส้นทางการดูแล', visits: (n: number) => `${n} บันทึก`,
+      soon: 'เรื่องราวชุดแรกกำลังจะมาเร็วๆ นี้',
+      note: 'ภาพไม่ได้ผ่านการตกแต่ง และเผยแพร่โดยได้รับความยินยอมแล้ว',
     }
   : {
-      intro: 'Real cases from our muses and patients, each planned by Dr. PP to fit the person.',
-      all: 'All', muse: 'Muse', approval: 'Approval no.', read: "Read the doctor's notes",
-      galleryNote: 'Results vary from person to person. Images are unretouched and shared with consent.',
-      soon: 'The Before & After gallery is coming soon.',
-      muses: 'Muses', musesSub: "CHANUN Clinic's muses and the care plans made for each of them",
-      notes: 'Case Notes', notesSub: 'Cases shared with patient consent, without showing faces',
+      intro: 'Real stories from our muses and patients, each planned by Dr. PP to fit the person.',
+      musesSub: "CHANUN's muses and the care designed for each of them, from the first visit to today",
+      reviewSub: 'Real cases by treatment, with the doctor’s notes on what he saw and how he planned it',
+      all: 'All', read: "Read the doctor's notes", journey: 'See the journey', visits: (n: number) => `${n} ${n === 1 ? 'entry' : 'entries'}`,
+      soon: 'The first stories are coming soon.',
+      note: 'Images are unretouched and shared with consent.',
     };
-const caption = (g: any) =>
-  [g.data.program, g.data.person, g.data.treatment_date, g.data.approval_no ? `${t.approval} ${g.data.approval_no}` : ''].filter(Boolean).join(' · ');
-const caseLink = (g: any) => {
-  const id = refToId(g.data.case);
-  return id && caseIds.has(id) ? href(lang, `/atelier-of-muses/${id}/`) : '';
-};
 ---
 <Base lang={lang} title="Atelier of Muses" description={t.intro}>
   <section class="page-head sand">
@@ -46,61 +37,34 @@ const caseLink = (g: any) => {
       <p class="hero-kicker dark">Real Results</p>
       <h1 class="h-page is-latin">Atelier of Muses</h1>
       <p class="lede">{t.intro}</p>
-    </div>
-  </section>
-
-  <section class="section section-tight" id="before-after">
-    <div class="wrap">
-      {tiles.length === 0 ? (
-        <p class="empty">{t.soon}</p>
-      ) : (
-        <>
-          {cats.length > 1 && (
-            <div class="cat-filter" role="group" aria-label="Before & After">
-              <button type="button" class="cat-btn" data-gfilter="all" aria-pressed="true"><span class="cat-en">{t.all}</span></button>
-              {cats.map((k) => (
-                <button type="button" class="cat-btn" data-gfilter={k} aria-pressed="false">
-                  <span class="cat-en">{catName(k)}</span>
-                </button>
-              ))}
-            </div>
-          )}
-          <div class="ba-gallery">
-            {tiles.map(({ src, g }) => (
-              <figure class="ba-item" data-gcat={g.data.category}>
-                <button type="button" class="ba-tile" data-lightbox={src} data-caption={caption(g)}
-                  data-link={caseLink(g)} data-link-label={t.read} aria-label={caption(g)}>
-                  <img src={src} alt="" loading="lazy" />
-                </button>
-                <figcaption>
-                  <span class="ba-program">{g.data.program}</span>
-                  {g.data.person && <span class="ba-person">{g.data.is_muse ? `${t.muse} · ` : ''}{g.data.person}</span>}
-                </figcaption>
-              </figure>
-            ))}
-          </div>
-          <p class="fineprint">{t.galleryNote}</p>
-        </>
+      {muses.length > 0 && cases.length > 0 && (
+        <nav class="muse-jump" aria-label="Atelier of Muses">
+          <a href="#muses">Muses</a>
+          <a href="#case-review">Case Review</a>
+        </nav>
       )}
     </div>
   </section>
 
+  {muses.length === 0 && cases.length === 0 && (
+    <section class="section"><div class="wrap"><p class="empty">{t.soon}</p></div></section>
+  )}
+
   {muses.length > 0 && (
-    <section class="section sand" id="muses">
+    <section class="section" id="muses">
       <div class="wrap">
         <div class="section-head-plain">
-          <h2 class="h-section is-latin">{t.muses}</h2>
+          <h2 class="h-section is-latin">Muses</h2>
           <p class="muted">{t.musesSub}</p>
         </div>
-        <div class="programs">
-          {muses.map((c) => (
+        <div class="programs programs-3">
+          {muses.map((m) => (
             <article class="program">
-              <a class="program-link" href={href(lang, `/atelier-of-muses/${c.id}/`)}>
-                <div class="program-media"><Img src={c.data.portrait} alt={c.data.muse_name || pick(c.data, 'title', lang)} ratio="4 / 5" /></div>
-                {c.data.muse_name && <p class="muse-name">{c.data.muse_name}</p>}
-                <h3 class="program-title case-title">{pick(c.data, 'title', lang)}</h3>
-                {pick(c.data, 'concern', lang) && <p class="program-summary">“{pick(c.data, 'concern', lang)}”</p>}
-                <p class="program-price">{t.read}</p>
+              <a class="program-link" href={href(lang, `/atelier-of-muses/muse/${m.id}/`)}>
+                <div class="program-media"><Img src={m.data.portrait} alt={m.data.name} ratio="4 / 5" /></div>
+                <h3 class="program-title muse-card-name">{m.data.name}</h3>
+                {pick(m.data, 'quote', lang) && <p class="program-summary">“{pick(m.data, 'quote', lang)}”</p>}
+                <p class="program-price">{visits(m.id) > 0 ? `${t.journey} · ${t.visits(visits(m.id))}` : t.journey}</p>
               </a>
             </article>
           ))}
@@ -109,40 +73,59 @@ const caseLink = (g: any) => {
     </section>
   )}
 
-  {notes.length > 0 && (
-    <section class="section" id="case-notes">
+  {cases.length > 0 && (
+    <section class={`section ${muses.length ? 'sand' : ''}`} id="case-review">
       <div class="wrap">
         <div class="section-head-plain">
-          <h2 class="h-section is-latin">{t.notes}</h2>
-          <p class="muted">{t.notesSub}</p>
+          <h2 class="h-section is-latin">Case Review</h2>
+          <p class="muted">{t.reviewSub}</p>
         </div>
-        <ol class="note-list">
-          {notes.map((c) => (
-            <li>
-              <a href={href(lang, `/atelier-of-muses/${c.id}/`)}>
-                <h3 class="case-title">{pick(c.data, 'title', lang)}</h3>
-                {pick(c.data, 'concern', lang) && <p class="note-quote">“{pick(c.data, 'concern', lang)}”</p>}
-                <span class="text-link">{t.read}</span>
-              </a>
-            </li>
-          ))}
-        </ol>
+        {shown.length > 1 && (
+          <div class="cat-filter" role="group" aria-label="Case Review">
+            <button type="button" class="cat-btn" data-tfilter="all" aria-pressed="true"><span class="cat-en">{t.all}</span></button>
+            {shown.map((x) => (
+              <button type="button" class="cat-btn" data-tfilter={x.id} aria-pressed="false">
+                <span class="cat-en">{x.en}</span>
+                {lang === 'th' && <span class="cat-th">{x.th}</span>}
+              </button>
+            ))}
+          </div>
+        )}
+        <div class="programs programs-3 case-grid">
+          {cases.map((c) => {
+            const m = museById.get(refToId(c.data.muse));
+            const tag = [treatmentName(c.data.treatment), m ? `Muse · ${m.data.name}` : ''].filter(Boolean).join(' · ');
+            return (
+              <article class="program case-card" data-tcat={c.data.treatment}>
+                <a class="program-link" href={href(lang, `/atelier-of-muses/${c.id}/`)}>
+                  {cover(c)
+                    ? <div class="case-cover"><img src={cover(c)} alt="" loading="lazy" /></div>
+                    : <div class="case-cover is-empty"><span>{treatmentName(c.data.treatment) || 'Case Review'}</span></div>}
+                  {tag && <p class="muse-name">{tag}</p>}
+                  <h3 class="program-title case-title">{pick(c.data, 'title', lang)}</h3>
+                  {pick(c.data, 'concern', lang) && <p class="program-summary">“{pick(c.data, 'concern', lang)}”</p>}
+                  <p class="program-price">{t.read}</p>
+                </a>
+              </article>
+            );
+          })}
+        </div>
+        <p class="fineprint">{t.note}</p>
       </div>
     </section>
   )}
 
   <div class="wrap"><p class="fineprint">{pick(site, 'disclaimer', lang)}</p></div>
-  <Lightbox />
   <script>
-    const btns = document.querySelectorAll<HTMLButtonElement>('[data-gfilter]');
-    const items = document.querySelectorAll<HTMLElement>('.ba-item');
+    const btns = document.querySelectorAll<HTMLButtonElement>('[data-tfilter]');
+    const items = document.querySelectorAll<HTMLElement>('[data-tcat]');
     const apply = (f: string) => {
-      btns.forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.gfilter === f)));
-      items.forEach((it) => { it.hidden = !(f === 'all' || it.dataset.gcat === f); });
+      btns.forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.tfilter === f)));
+      items.forEach((it) => { it.hidden = !(f === 'all' || it.dataset.tcat === f); });
     };
-    btns.forEach((b) => b.addEventListener('click', () => apply(b.dataset.gfilter || 'all')));
-    // Allow links like /atelier-of-muses/?category=lifting (e.g. from a programme page)
-    const q = new URLSearchParams(location.search).get('category');
-    if (q && [...btns].some((b) => b.dataset.gfilter === q)) apply(q);
+    btns.forEach((b) => b.addEventListener('click', () => apply(b.dataset.tfilter || 'all')));
+    // Links like /atelier-of-muses/?treatment=filler#case-review open with that filter on
+    const q = new URLSearchParams(location.search).get('treatment');
+    if (q && [...btns].some((b) => b.dataset.tfilter === q)) apply(q);
   </script>
 </Base>

@@ -5,20 +5,18 @@ import Lightbox from '../components/Lightbox.astro';
 import site from '../data/site.json';
 import { type Lang, href, pick } from '../lib/i18n';
 import { md } from '../lib/md';
-import { getGallery, getServices, refToId } from '../lib/data';
+import { getMuses, getServices, refToId, treatmentName } from '../lib/data';
 interface Props { lang: Lang; c: any }
 const { lang, c } = Astro.props;
 const d = c.data;
-const isMuse = d.kind === 'muse';
+const muse = (await getMuses()).find((m) => m.id === refToId(d.muse));
+const isMuse = !!muse;
+const portrait = muse?.data.portrait || '';
 const title = pick(d, 'title', lang);
 const services = await getServices();
 const programs = d.programs.map((r: string) => services.find((s) => s.id === refToId(r))).filter(Boolean);
 const showPair = !!(d.before_image && d.after_image);
-const linked = (await getGallery()).filter((g) => refToId(g.data.case) === c.id);
-const sets = [
-  ...d.ba_images.map((src: string) => ({ src, no: d.approval_no })),
-  ...linked.flatMap((g) => g.data.images.map((src: string) => ({ src, no: g.data.approval_no }))),
-];
+const sets = d.ba_images.map((src: string) => ({ src, no: d.approval_no }));
 const showSets = sets.length > 0;
 const showBeforeAfter = showPair || showSets;
 const extra = lang === 'en' && d.body_en ? d.body_en : c.body;
@@ -38,14 +36,17 @@ const t = lang === 'th'
       sign: 'Notes by Dr. PP', back: 'Back to Atelier of Muses', book: 'Book on LINE',
     };
 ---
-<Base lang={lang} title={title} description={pick(d, 'concern', lang)} image={d.portrait || d.after_image} type="article">
-  <article class={`wrap case ${isMuse && d.portrait ? 'has-portrait' : ''}`}>
-    {isMuse && d.portrait && (
-      <div class="case-portrait"><Img src={d.portrait} alt={d.muse_name || title} ratio="4 / 5" eager /></div>
+<Base lang={lang} title={title} description={pick(d, 'concern', lang)} image={d.ba_images[0] || d.after_image || portrait} type="article">
+  <article class={`wrap case ${portrait ? 'has-portrait' : ''}`}>
+    {portrait && (
+      <div class="case-portrait"><Img src={portrait} alt={muse!.data.name} ratio="4 / 5" eager /></div>
     )}
     <div class="case-body">
       <a class="text-link back" href={href(lang, '/atelier-of-muses/')}>{t.back}</a>
-      <p class="detail-cat">{isMuse ? `Muse${d.muse_name ? ' · ' + d.muse_name : ''}` : 'Case Notes'}</p>
+      <p class="detail-cat">
+        {treatmentName(d.treatment) || 'Case Review'}
+        {isMuse && <> · <a class="text-link" href={href(lang, `/atelier-of-muses/muse/${muse!.id}/`)}>Muse · {muse!.data.name}</a></>}
+      </p>
       <h1 class="h-article">{title}</h1>
 
       {pick(d, 'concern', lang) && (

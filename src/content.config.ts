@@ -87,15 +87,27 @@ const doctors = defineCollection({
   }),
 });
 
+const muses = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/muses' }),
+  schema: z.object({
+    name: z.string(),
+    portrait: str,
+    quote_th: str,
+    quote_en: str,
+    intro_th: str,
+    intro_en: str,
+    order: z.number().nullish().transform((v) => v ?? 99),
+    published: bool(false),
+  }),
+});
+
 const cases = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/cases' }),
   schema: z.object({
-    kind: z.string().default('note'),
-    category: str,
     title_th: z.string(),
     title_en: str,
-    muse_name: str,
-    portrait: str,
+    muse: str,
+    treatment: str,
     concern_th: str,
     concern_en: str,
     assessment_th: str,
@@ -118,20 +130,4 @@ const cases = defineCollection({
   }),
 });
 
-const gallery = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/gallery' }),
-  schema: z.object({
-    images: z.array(z.string().nullish().transform((v) => v ?? '')).nullish().transform((v) => (v ?? []).filter(Boolean)),
-    program: str,
-    category: str,
-    person: str,
-    is_muse: bool(false),
-    treatment_date: str,
-    approval_no: str,
-    case: str,
-    order: z.number().nullish().transform((v) => v ?? 10),
-    published: bool(true),
-  }),
-});
-
-export const collections = { services, articles, doctors, cases, gallery };
+export const collections = { services, articles, doctors, cases, muses };

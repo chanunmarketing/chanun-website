@@ -1,5 +1,5 @@
 import type { APIRoute } from 'astro';
-import { getArticles, getCases, getServices } from '../lib/data';
+import { getArticles, getCases, getMuses, getServices } from '../lib/data';
 
 export const GET: APIRoute = async ({ site }) => {
   const origin = site!.toString().replace(/\/$/, '');
@@ -7,7 +7,10 @@ export const GET: APIRoute = async ({ site }) => {
   const services = (await getServices()).map((s) => `/services/${s.id}/`);
   const articles = (await getArticles()).map((a) => `/articles/${a.id}/`);
   const cases = await getCases();
-  const caseUrls = cases.length ? ['/atelier-of-muses/', ...cases.map((c) => `/atelier-of-muses/${c.id}/`)] : [];
+  const muses = await getMuses();
+  const caseUrls = cases.length || muses.length
+    ? ['/atelier-of-muses/', ...muses.map((m) => `/atelier-of-muses/muse/${m.id}/`), ...cases.map((c) => `/atelier-of-muses/${c.id}/`)]
+    : [];
   const paths = [...base, ...services, ...articles, ...caseUrls];
   const url = (p: string) => {
     const th = origin + p;

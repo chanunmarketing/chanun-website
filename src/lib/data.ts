@@ -41,11 +41,25 @@ export function refToId(ref: string): string {
   return (ref || '').split('/').pop()!.replace(/\.md$/, '');
 }
 
-/** Before & After gallery: published items with at least one image (the whole website carries one สบส. approval, shown in the footer). */
-export async function getGallery() {
-  return (await getCollection('gallery', (g) => g.data.published && g.data.images.length > 0)).sort(
-    (a, b) => a.data.order - b.data.order || a.id.localeCompare(b.id),
+export async function getMuses() {
+  return (await getCollection('muses', (m) => m.data.published)).sort(
+    (a, b) => a.data.order - b.data.order || a.data.name.localeCompare(b.data.name),
   );
+}
+
+/** Case Review filter: the kind of treatment in each case. */
+export const treatments = [
+  { id: 'filler', en: 'Filler', th: 'ฟิลเลอร์' },
+  { id: 'botulinum', en: 'Botulinum', th: 'โบทูลินัม ท็อกซิน' },
+  { id: 'booster', en: 'PN & Skin Booster', th: 'PN และสกินบูสเตอร์' },
+  { id: 'pcl', en: 'PCL', th: 'PCL กระตุ้นคอลลาเจน' },
+  { id: 'lifting', en: 'Lifting', th: 'ยกกระชับ HIFU / RF' },
+  { id: 'laser', en: 'Laser', th: 'เลเซอร์' },
+  { id: 'hair', en: 'Hair', th: 'ผมและหนังศีรษะ' },
+  { id: 'body', en: 'Body', th: 'รูปร่าง' },
+];
+export function treatmentName(id: string): string {
+  return treatments.find((x) => x.id === id)?.en ?? '';
 }
 
 /** Price used to order programmes from lowest to highest within a category. */

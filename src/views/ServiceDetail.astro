@@ -5,7 +5,7 @@ import YouTube from '../components/YouTube.astro';
 import site from '../data/site.json';
 import { type Lang, href, pick, priceLabel, ui } from '../lib/i18n';
 import { md } from '../lib/md';
-import { catName } from '../lib/data';
+import { catName, getCases, refToId } from '../lib/data';
 interface Props { lang: Lang; s: any }
 const { lang, s } = Astro.props;
 const d = s.data;
@@ -14,6 +14,9 @@ const body = lang === 'en' && d.body_en ? d.body_en : s.body;
 const faq = (d.faq ?? []).map((f: any) => ({ q: pick(f, 'q', lang), a: pick(f, 'a', lang) })).filter((f: any) => f.q && f.a);
 const faqTitle = lang === 'th' ? 'คำถามที่พบบ่อย' : 'Frequently asked questions';
 const summary = pick(d, 'summary', lang);
+const related = (await getCases()).filter((c) => c.data.programs.some((r: string) => refToId(r) === s.id)).slice(0, 4);
+const relTitle = lang === 'th' ? 'เคสจริงของโปรแกรมนี้' : 'Real cases with this programme';
+const relRead = lang === 'th' ? 'อ่านบันทึกของคุณหมอ' : "Read the doctor's notes";
 ---
 <Base lang={lang} title={pick(d, 'seo_title', lang) || d.name_en} description={summary} image={d.image} jsonld={faq.length ? {
   '@context': 'https://schema.org', '@type': 'FAQPage',
@@ -112,6 +115,22 @@ const summary = pick(d, 'summary', lang);
         </section>
       )}
       {d.youtube && <YouTube url={d.youtube} title={d.name_en} class="mt" />}
+      {related.length > 0 && (
+        <section class="mt related-cases">
+          <h2 class="h-small">{relTitle}</h2>
+          <ul class="related-list">
+            {related.map((c) => (
+              <li>
+                <a href={href(lang, `/atelier-of-muses/${c.id}/`)}>
+                  {(c.data.ba_images[0] || c.data.after_image) && <img src={c.data.ba_images[0] || c.data.after_image} alt="" loading="lazy" />}
+                  <span class="case-title">{pick(c.data, 'title', lang)}</span>
+                  <span class="text-link">{relRead}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       <div class="actions mt">
         <a class="btn btn-solid" href={site.line_url} target="_blank" rel="noopener">{t.book}</a>
