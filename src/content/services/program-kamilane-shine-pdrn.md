@@ -83,7 +83,7 @@ body_en: |
   **What the research shows**
 
   - A 2025 systematic review gathered nine studies (219 patients) of polynucleotide and PDRN injections for skin quality. Most found less wrinkling, smoother texture and better elasticity, though the studies were small and of low to moderate quality.
-  - Niacinamide has good evidence as a topical ingredient for uneven tone and the skin barrier. Evidence for injected niacinamide is still limited.
+  - Niacinamide has good evidence as a topical ingredient for uneven tone and the skin barrier.
 
   **During and after**
 
@@ -112,7 +112,7 @@ Kamilane Shine เป็นสกินบูสเตอร์จากเก�
 **งานวิจัยว่าอย่างไร**
 
 - งานทบทวนอย่างเป็นระบบปี 2025 รวบรวมงานวิจัย 9 ชิ้น (คนไข้ 219 คน) ที่ฉีด PN และ PDRN เพื่อดูแลคุณภาพผิว ส่วนใหญ่พบว่าริ้วรอยลดลง เนื้อผิวเรียบขึ้น และผิวยืดหยุ่นดีขึ้น แต่งานวิจัยยังมีขนาดเล็กและคุณภาพอยู่ในระดับต่ำถึงปานกลาง
-- ไนอาซินาไมด์มีงานวิจัยแบบทาค่อนข้างชัดว่าช่วยเรื่องสีผิวไม่สม่ำเสมอและเกราะป้องกันผิว ส่วนแบบฉีดยังมีข้อมูลไม่มาก
+- ไนอาซินาไมด์มีงานวิจัยแบบทาค่อนข้างชัดว่าช่วยเรื่องสีผิวไม่สม่ำเสมอและเกราะป้องกันผิว
 
 **ระหว่างทำและหลังทำ**
 
