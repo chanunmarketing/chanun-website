@@ -2,7 +2,7 @@
 name_en: "Program Alopecia Areata Care"
 name_th: "ดูแลผมร่วงเป็นหย่อม"
 category: "hair"
-image: /uploads/svc-alopecia-care.jpg
+image: /uploads/svc-alopecia-care-v2.jpg
 summary_th: "ผมร่วงเป็นหย่อมเกิดจากภูมิคุ้มกันไปรบกวนรากผม คุณหมอฉีดยาลดการอักเสบเฉพาะจุดขนาดต่ำตรงหย่อมที่ร่วง ซึ่งเป็นการรักษาหลักตามแนวทางการแพทย์ ต่อด้วย Low-Level Light Therapy ในนัดเดียว ราคารวมยา ค่าตรวจแพทย์ และการฉายแสงแล้ว"
 summary_en: "Alopecia areata happens when the immune system disturbs the hair roots. Dr. PP injects a low dose of local anti-inflammatory medicine directly into each patch, the standard first-line medical treatment, followed by Low-Level Light Therapy in the same visit. The price includes the medicine, the doctor's consultation and the light session."
 price_from: "2900"
