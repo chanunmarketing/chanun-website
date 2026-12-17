@@ -14,6 +14,11 @@ prices:
     price: "9900"
     note_th: "มียาชาผสมในหลอด ใช้ทั่วหน้า 1 ครั้ง"
     note_en: "Anaesthetic already in the syringe. One full-face session"
+  - item_th: "Course Privilege · 3 กล่อง"
+    item_en: "Course Privilege · 3 boxes"
+    price: "21900"
+    note_th: "เฉลี่ย 7,300 บาท/กล่อง ครบคอร์ส 3 ครั้ง"
+    note_en: "About 7,300 THB per box, a full 3-session course"
 suits_th: ผิวหมอง ผิวขาดน้ำ ผิวที่สีไม่สม่ำเสมอ ริ้วรอยตื้น ผิวที่เริ่มดูโทรมหรือไม่สดใส และคนที่อยากได้ผิวฉ่ำแบบไม่เพิ่ม volume ที่หน้า ใช้ได้ทั้งหน้า คอ และหลังมือ
 suits_en: Dull or dehydrated skin, uneven tone, fine lines, skin that looks tired, and anyone who wants a fresh glow without adding facial volume. Suitable for the face, neck and backs of the hands.
 seo_title_th: "ฉีด PDRN Kamilane Shine สกินบูสเตอร์ผิวฉ่ำ PDRN + HA + B3 สุขุมวิท 61 | Program Kamilane Shine PDRN"
