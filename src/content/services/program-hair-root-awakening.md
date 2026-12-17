@@ -2,7 +2,7 @@
 name_en: "Program Hair Root Awakening"
 name_th: "ศิลปะแห่งการดูแลรากผม"
 category: "hair"
-image: /uploads/svc-hair-root.jpg
+image: /uploads/svc-hair-root-v2.jpg
 summary_th: "ฉีด PN 2% คู่กับ Bio-Active Repair (PRPS) พลาสมาเข้มข้นจากเลือดของคุณเอง เข้าสู่หนังศีรษะบริเวณที่ผมบาง ช่วยลดการอักเสบรอบรากผมและส่งสารช่วยการเจริญเติบโตให้รากผม คุณหมอตรวจหนังศีรษะและหาสาเหตุก่อน แล้วเลือกแบบ Standard หรือ Intensive ตามพื้นที่ผมบางของคุณ"
 summary_en: "PN 2% paired with Bio-Active Repair (PRPS), a concentrated plasma made from your own blood, injected into thinning areas of the scalp. It helps calm inflammation around the hair roots and delivers growth factors to them. Dr. PP checks your scalp and the cause first, then chooses Standard or Intensive for the size of the thinning area."
 price_from: "11900"

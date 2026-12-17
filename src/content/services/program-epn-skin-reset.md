@@ -4,7 +4,7 @@ name_th: Microneedling คู่ Electroporation พาสารบำรุง�
 category: skin
 subgroup: pore
 also_in: [scar, hair]
-image: /uploads/svc-epn.jpg
+image: /uploads/svc-epn-v2.jpg
 image_alt: /uploads/svc-epn-hair.jpg
 image_alt_in: ["hair"]
 summary_th: "รวม Microneedling กับ Electroporation ไว้ในครั้งเดียว เปิดทางให้ High Concentration HYA ลงสู่ผิวได้ลึกขึ้น ช่วยเรื่องหลุมสิว รูขุมขน และเนื้อผิว ทำได้ทั้งผิวหน้าและหนังศีรษะ"

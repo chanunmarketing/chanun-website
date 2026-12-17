@@ -3,7 +3,7 @@ name_en: Program Lafullen Collagen Builder
 name_th: ฟิลเลอร์ PCL กระตุ้นคอลลาเจน จากเกาหลี
 category: lifting
 also_in: ["skin", "regeneration"]
-image: /uploads/svc-lafullen-pcl.jpg
+image: /uploads/svc-lafullen-pcl-v2.jpg
 summary_th: "ฟิลเลอร์ PCL จาก Samyang ประเทศเกาหลีใต้ ใช้เข้มข้นเพื่อเติมโครงหน้า หรือเจือจางเพื่อเติม volume ในผิวชั้นกลางพร้อมดูแลผิวชั้นบน คุณหมอปิงปองเลือกวิธี จุด และชั้นที่ฉีดตามผิวและโครงหน้าของแต่ละคน"
 summary_en: "A PCL filler from Samyang in South Korea. Used at full strength it rebuilds facial structure; diluted, it adds volume in the mid layers of the skin while improving the surface. Dr. PP chooses the approach, areas and depth for your skin and face."
 price_from: "18900"
