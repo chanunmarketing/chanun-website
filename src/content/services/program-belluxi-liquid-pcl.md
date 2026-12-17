@@ -4,7 +4,7 @@ name_th: PCL แบบน้ำ กระตุ้นคอลลาเจน �
 category: skin
 subgroup: regeneration
 also_in: ["lifting"]
-image: ""
+image: /uploads/svc-belluxi-pcl.jpg
 summary_th: "PCL แบบน้ำจากเกาหลี กระจายตัวในผิวได้สม่ำเสมอ แล้วค่อยๆ ให้ผิวสร้างคอลลาเจนของตัวเองขึ้นมา ผิวจึงดูกระชับและเนียนขึ้นแบบไม่เพิ่ม volume คุณหมอปิงปองเลือกบริเวณ ชั้น และปริมาณตามผิวของแต่ละคน"
 summary_en: "A Korean liquid PCL that spreads evenly through the skin and gradually prompts it to build its own collagen, for firmer, smoother skin without added volume. Dr. PP chooses the areas, depth and amount for your skin."
 price_from: "13900"
@@ -12,8 +12,8 @@ prices:
   - item_th: "Program Belluxi Liquid PCL · 1 กล่อง"
     item_en: "Program Belluxi Liquid PCL · 1 box"
     price: "13900"
-    note_th: "คุณหมอแนะนำจำนวนกล่องตามบริเวณที่ทำหลังประเมิน"
-    note_en: "The doctor recommends how many boxes you need for each area after assessing you"
+    note_th: "กล่องละ 1 c.c. ส่วนใหญ่ใช้ 1–2 กล่องต่อครั้ง ตามที่คุณหมอประเมิน"
+    note_en: "1 c.c. per box. Most sessions use 1–2 boxes, as the doctor advises"
 suits_th: ผิวที่เริ่มหย่อนและบางลง รูขุมขนกว้าง เนื้อผิวไม่เรียบ ใต้ตาที่ผิวบาง คอที่มีริ้วรอย และผิวกายที่เริ่มหย่อน เช่น ต้นแขนหรือหน้าท้อง สำหรับคนที่อยากให้ผิวแน่นขึ้นจากคอลลาเจนของตัวเอง โดยไม่อยากเติมรูปทรง
 suits_en: Skin that has started to loosen and thin, enlarged pores, uneven texture, thin under-eye skin, lines on the neck, and loosening skin on the body such as the upper arms or abdomen, for people who want firmer skin from their own collagen without adding shape.
 seo_title_th: "Belluxi PCL แบบน้ำ กระตุ้นคอลลาเจน ผิวกระชับ รูขุมขน ใต้ตา คอ สุขุมวิท 61 | Program Belluxi Liquid PCL"
@@ -40,9 +40,13 @@ faq:
 
       One plan can use both. The doctor decides which areas need structure and which need better skin quality.
   - q_th: "เห็นผลเมื่อไร ต้องทำกี่ครั้ง"
-    a_th: "Belluxi ไม่ได้เห็นผลทันทีแบบฟิลเลอร์ ผิวจะค่อยๆ แน่นและเนียนขึ้นในหลายสัปดาห์ตามคอลลาเจนที่สร้างขึ้น จำนวนครั้งขึ้นกับสภาพผิวและบริเวณที่ทำ คุณหมอจะวางแผนให้หลังประเมิน"
+    a_th: "Belluxi ไม่ได้เห็นผลทันทีแบบฟิลเลอร์ ผิวจะค่อยๆ แน่นและเนียนขึ้นในหลายสัปดาห์ตามคอลลาเจนที่สร้างขึ้น ส่วนใหญ่ใช้ 1–2 กล่องต่อครั้ง แล้วเติมเป็นระยะได้ รวมแล้วไม่เกิน 6 กล่องต่อปี คุณหมอจะวางจำนวนกล่องและระยะห่างให้หลังดูผิวจริง"
     q_en: "When will I see results, and how many sessions do I need?"
-    a_en: "Belluxi does not show straight away like a filler. The skin firms and smooths gradually over several weeks as new collagen forms. The number of sessions depends on your skin and the area, and the doctor plans it after assessing you."
+    a_en: "Belluxi does not show straight away like a filler. The skin firms and smooths gradually over several weeks as new collagen forms. Most sessions use 1–2 boxes, with top-ups over time, up to 6 boxes a year in total. The doctor sets the amount and spacing after seeing your skin."
+  - q_th: "ในหลอดมียาชาไหม เจ็บไหม"
+    a_th: "ในหลอดไม่มียาชา คุณหมอจะทายาชาที่ผิวก่อน แล้วผสมยาชาเข้ากับ Belluxi ทุกครั้งก่อนฉีด ระหว่างฉีดจึงรู้สึกแค่ตึงหรือเจ็บนิดหน่อย"
+    q_en: "Does the syringe contain anaesthetic? Does it hurt?"
+    a_en: "The syringe has no anaesthetic. Numbing cream goes on first, and the doctor mixes anaesthetic into Belluxi before every treatment, so most people feel only a little tightness or discomfort."
   - q_th: "ฉีดใต้ตาได้ไหม มีอะไรต้องระวัง"
     a_th: "ใต้ตาทำได้ คุณหมอใช้ปริมาณน้อยและฉีดบางๆ ผิวใต้ตาบางและมีเส้นเลือดฝอยมาก มีรายงานว่าหลังฉีด PCL แบบน้ำบริเวณใต้ตาบางคนมีรอยช้ำที่อยู่นานกว่าปกติ แม้จะพบได้น้อย คุณหมอจึงประเมินก่อนทุกครั้ง และนัดดูอาการหลังทำ"
     q_en: "Can it be used under the eyes? Is there anything to watch for?"
@@ -61,11 +65,13 @@ body_en: |
 
   **About Belluxi**
 
-  Belluxi is made by KBH Care in South Korea, which launched it as its PCL booster in late 2024. PCL (polycaprolactone) is a medical material the body breaks down completely, and slowly. Belluxi is a liquid rather than microspheres in a gel, so it spreads evenly through the target layer of skin.
+  Belluxi is made by KBH Care in South Korea, which launched it as its PCL booster in late 2024. PCL (polycaprolactone) is a medical material the body breaks down completely, and slowly. Belluxi is a liquid rather than microspheres in a gel, so it spreads evenly through the target layer of skin. Each box holds one 1 c.c. syringe.
 
   **How Dr. PP plans it**
 
-  Dr. PP looks at where the skin has loosened, where the pores and texture need work, and how thin the skin is in each area. He then spreads Belluxi in a fine, even layer, using smaller amounts in thin areas such as under the eyes. Where an area also needs structure, he may add Lafullen or an HA filler in the same plan.
+  Dr. PP looks at where the skin has loosened, where the pores and texture need work, and how thin the skin is in each area. Before each treatment he mixes Belluxi with anaesthetic, and the mix is not the same every time: it is set to the problem being treated. He works with four strengths and six injection techniques, choosing a softer mix in a fine layer for thin skin such as under the eyes, and a different strength and technique where the skin needs more firming.
+
+  Most sessions use 1–2 boxes, up to 6 boxes a year. Where an area also needs structure, he may add Lafullen or an HA filler in the same plan.
 
   **What it helps**
 
@@ -82,7 +88,7 @@ body_en: |
 
   **During and after**
 
-  - Numbing cream before treatment
+  - Numbing cream first, and anaesthetic mixed into Belluxi before injection
   - Swelling, redness or small bruises are common for a few days; under the eyes, bruising can occasionally last longer
   - No make-up for 12 hours; don't massage or press the area unless the doctor tells you to
   - Avoid strong sun, saunas and alcohol for a few days
@@ -93,11 +99,15 @@ Program Belluxi Liquid PCL เหมาะกับผิวที่เริ�
 
 **รู้จัก Belluxi**
 
-Belluxi ผลิตโดย KBH Care ประเทศเกาหลีใต้ เปิดตัวในฐานะ PCL booster ของบริษัทช่วงปลายปี 2024 PCL (polycaprolactone) เป็นวัสดุทางการแพทย์ที่ร่างกายค่อยๆ ย่อยสลายได้ทั้งหมด Belluxi เป็นแบบน้ำ ไม่ใช่เม็ดในเจล จึงกระจายตัวในชั้นผิวที่ฉีดได้สม่ำเสมอ
+Belluxi ผลิตโดย KBH Care ประเทศเกาหลีใต้ เปิดตัวในฐานะ PCL booster ของบริษัทช่วงปลายปี 2024 PCL (polycaprolactone) เป็นวัสดุทางการแพทย์ที่ร่างกายค่อยๆ ย่อยสลายได้ทั้งหมด Belluxi เป็นแบบน้ำ ไม่ใช่เม็ดในเจล จึงกระจายตัวในชั้นผิวที่ฉีดได้สม่ำเสมอ กล่องละ 1 หลอด หลอดละ 1 c.c.
 
 **คุณหมอปิงปองวางแผนอย่างไร**
 
-คุณหมอดูก่อนว่าผิวหย่อนตรงไหน รูขุมขนและเนื้อผิวต้องดูแลแค่ไหน และผิวแต่ละจุดบางแค่ไหน แล้วกระจายฉีด Belluxi เป็นชั้นบางๆ ให้สม่ำเสมอ จุดที่ผิวบางอย่างใต้ตาจะใช้ปริมาณน้อยลง ถ้าบางจุดต้องการโครงด้วย คุณหมออาจใช้ Lafullen หรือฟิลเลอร์ HA ร่วมในแผนเดียวกัน
+คุณหมอดูก่อนว่าผิวหย่อนตรงไหน รูขุมขนและเนื้อผิวต้องดูแลแค่ไหน และผิวแต่ละจุดบางแค่ไหน
+
+ก่อนฉีดทุกครั้ง คุณหมอจะผสม Belluxi กับยาชาเอง และไม่ได้ผสมสูตรเดียวกันทุกครั้ง ความเข้มข้นปรับตามปัญหาที่ต้องแก้ คุณหมอปิงปองใช้ 4 ระดับความเข้มข้น และ 6 เทคนิคการฉีด ผิวบางอย่างใต้ตาจะใช้สูตรที่เบากว่าและฉีดเป็นชั้นบางๆ ส่วนจุดที่ต้องการความกระชับมากกว่าจะใช้ความเข้มข้นและเทคนิคต่างออกไป
+
+ส่วนใหญ่ใช้ 1–2 กล่องต่อครั้ง รวมแล้วไม่เกิน 6 กล่องต่อปี ถ้าบางจุดต้องการโครงด้วย คุณหมออาจใช้ Lafullen หรือฟิลเลอร์ HA ร่วมในแผนเดียวกัน
 
 **ช่วยเรื่องอะไร**
 
@@ -114,7 +124,7 @@ Belluxi ผลิตโดย KBH Care ประเทศเกาหลีใ�
 
 **ระหว่างทำและหลังทำ**
 
-- ทายาชาก่อนฉีด
+- ทายาชาที่ผิวก่อน และคุณหมอผสมยาชาเข้ากับ Belluxi ก่อนฉีด
 - บวม แดง หรือมีจ้ำเขียวเล็กๆ ได้ 2–3 วัน ใต้ตาบางครั้งรอยช้ำอาจอยู่นานกว่านั้น
 - งดแต่งหน้า 12 ชั่วโมง ไม่นวดหรือกดบริเวณที่ฉีด เว้นแต่คุณหมอแนะนำ
 - เลี่ยงแดดจัด ซาวน่า และแอลกอฮอล์ 2–3 วัน
