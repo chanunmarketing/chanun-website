@@ -3,7 +3,7 @@ name_en: "Program Bio-Active Repair (PRPS)"
 name_th: "Autologous Bioactive · พลาสมาเข้มข้นจากเลือดของคุณเอง"
 category: "hair"
 also_in: ["skin", "regeneration"]
-image: /uploads/svc-prps-hair.jpg
+image: /uploads/svc-prps-hair-v2.jpg
 image_alt: /uploads/svc-prps-skin.jpg
 image_alt_in: ["skin"]
 summary_th: "PRPS สารชีวภาพจากร่างกายของคุณเอง (Autologous Bioactive) คือพลาสมาเกล็ดเลือดเข้มข้นที่เตรียมด้วยระบบ Selphyl จากอเมริกา ช่วยดูแลรากผมและฟื้นฟูผิวหน้า ฉีดได้ทั้งผมและหน้า โดยใช้หลอดแยกกัน"
