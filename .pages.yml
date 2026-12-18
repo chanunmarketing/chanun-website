@@ -386,6 +386,7 @@ content:
           label: "{name_en}"
       - { name: aftercare_th, label: หลังทำและการดูแลต่อ (TH), type: text }
       - { name: aftercare_en, label: หลังทำและการดูแลต่อ (EN), type: text }
+      - { name: cover_image, label: ภาพปกการ์ด, description: "ภาพที่โชว์บนการ์ดในหน้ารวม ใช้โปสเตอร์ Ads ทั้งแผ่นได้ แนวตั้ง 4:5 ถ้าเว้นว่างจะใช้ภาพหลัง", type: image }
       - { name: before_image, label: ภาพก่อน, description: "จะแสดงเฉพาะเมื่อใส่เลขอนุมัติ สบส. แล้ว ห้ามตกแต่งภาพ", type: image }
       - { name: after_image, label: ภาพหลัง, type: image }
       - { name: ba_images, label: "ภาพก่อน–หลังแบบโพสต์ที่ได้รับอนุมัติ", description: "ใส่ภาพตามที่ สบส. อนุมัติทั้งภาพ (ไม่ต้องแยกก่อน/หลัง) จะแสดงเมื่อใส่เลขอนุมัติแล้ว", type: image, options: { multiple: { max: 6 } } }

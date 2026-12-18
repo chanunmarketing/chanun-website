@@ -13,6 +13,7 @@ programs:
   - "src/content/services/program-vitaran-pn2.md"
 aftercare_th: ""
 aftercare_en: ""
+cover_image: "/uploads/muses/patt-eye-luminous-poster.jpg"
 before_image: "/uploads/muses/patt-eye-luminous-before-v2.jpg"
 after_image: "/uploads/muses/patt-eye-luminous-after-v2.jpg"
 ba_images: []

@@ -11,7 +11,7 @@ const muses = await getMuses();
 const museById = new Map(muses.map((m) => [m.id, m]));
 const visits = (id: string) => cases.filter((c) => refToId(c.data.muse) === id).length;
 const shown = treatments.filter((x) => cases.some((c) => c.data.treatment === x.id));
-const cover = (c: any) => c.data.after_image || c.data.ba_images[0] || '';
+const cover = (c: any) => c.data.cover_image || c.data.after_image || c.data.ba_images[0] || '';
 
 const t = lang === 'th'
   ? {
@@ -102,7 +102,7 @@ const t = lang === 'th'
               <article class="program case-card" data-tcat={c.data.treatment}>
                 <a class="program-link" href={href(lang, `/atelier-of-muses/${c.id}/`)}>
                   {cover(c)
-                    ? <div class="case-cover"><img src={cover(c)} alt="" loading="lazy" /></div>
+                    ? <div class={`case-cover ${c.data.cover_image ? 'is-poster' : ''}`}><img src={cover(c)} alt="" loading="lazy" /></div>
                     : <div class="case-cover is-empty"><span>{treatmentName(c.data.treatment) || 'Case Review'}</span></div>}
                   {tag && <p class="muse-name">{tag}</p>}
                   <h3 class="program-title case-title">{pick(c.data, 'title', lang)}</h3>

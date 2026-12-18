@@ -15,6 +15,7 @@ programs:
   - "src/content/services/program-botulinum-toxin.md"
 aftercare_th: ""
 aftercare_en: ""
+cover_image: "/uploads/muses/khopkhet-elegance-poster.jpg"
 before_image: "/uploads/muses/khopkhet-elegance-front-before.jpg"
 after_image: "/uploads/muses/khopkhet-elegance-front-after.jpg"
 ba_images:

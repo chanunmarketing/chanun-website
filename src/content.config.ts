@@ -119,6 +119,7 @@ const cases = defineCollection({
     programs: z.array(z.string().nullish().transform((v) => v ?? '')).nullish().transform((v) => (v ?? []).filter(Boolean)),
     aftercare_th: str,
     aftercare_en: str,
+    cover_image: str,
     before_image: str,
     after_image: str,
     ba_images: z.array(z.string().nullish().transform((v) => v ?? '')).nullish().transform((v) => (v ?? []).filter(Boolean)),
