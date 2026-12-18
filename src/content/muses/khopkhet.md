@@ -2,7 +2,7 @@
 name: "คุณขอบเขต"
 name_en: "Khopkhet"
 instagram: "khopkhet"
-portrait: "/uploads/muses/khopkhet-portrait.jpg"
+portrait: "/uploads/muses/khopkhet-portrait-v2.jpg"
 quote_th: ""
 quote_en: ""
 intro_th: "คุณขอบเขตดูแลกรอบหน้ากับ CHANUN ด้วย Program Elegance Lift คุณหมอปิงปองวางแผนจากโครงหน้าของคุณขอบเขต และบันทึกภาพไว้ทุกครั้งที่มาดูแล"
