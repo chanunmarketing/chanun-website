@@ -32,6 +32,12 @@ body_en: |
 
   ![Dr. PP checking the planned area with the faculty during the masterclass](/uploads/journal-solid-stim-planning.jpg)
 
+  **Dr. PP tried it on himself**
+
+  Dr. PP has had Solid Stim himself, with 25 filaments in the lower face. This photo was taken afterwards, on 30 March 2025. The number of filaments is different for everyone and depends on the area and the skin.
+
+  ![Dr. PP after Program P(LA-CL) Solid Stim, 25 filaments in the lower face](/uploads/journal-solid-stim-dr-pp.jpg)
+
   **What the research shows**
 
   Data on P(LA-CL) filaments in people is still limited. The closest study so far is a series of 19 patients published in *Life* in 2026. Six months after treatment, skin satisfaction scores (FACE-Q) in the group that had filaments alone rose from 31 to 45, and no serious side effects were reported. It was a small study without a control group, funded by the manufacturer, so we report what it found and nothing more.
@@ -62,6 +68,12 @@ P(LA-CL) คือวัสดุที่ทำจาก poly-L-lactic acid ผ
 - คอลลาเจนใช้เวลาสร้างหลายเดือน ผิวจึงค่อยๆ เปลี่ยน ไม่ได้เห็นทันที
 
 ![คุณหมอปิงปองดูตำแหน่งที่วางแผนไว้ร่วมกับอาจารย์ระหว่างคลาส](/uploads/journal-solid-stim-planning.jpg)
+
+**คุณหมอลองกับตัวเองด้วย**
+
+คุณหมอปิงปองเคยทำ Solid Stim กับตัวเอง ใช้ 25 เส้นที่ใบหน้าส่วนล่าง ภาพนี้ถ่ายหลังทำเมื่อ 30/03/2025 จำนวนเส้นของแต่ละคนไม่เท่ากัน ขึ้นกับพื้นที่และสภาพผิว
+
+![คุณหมอปิงปองหลังทำ Program P(LA-CL) Solid Stim 25 เส้นที่ใบหน้าส่วนล่าง](/uploads/journal-solid-stim-dr-pp.jpg)
 
 **งานวิจัยบอกอะไร**
 
