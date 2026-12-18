@@ -36,7 +36,7 @@ const jsonld = {
     {d.youtube ? (
       <YouTube url={d.youtube} title={title} class="article-media" />
     ) : (
-      d.cover && <div class="article-media"><Img src={d.cover} alt={title} ratio="16 / 9" eager /></div>
+      d.cover && <div class="article-media"><Img src={d.cover} alt={title} ratio="3 / 2" eager /></div>
     )}
     <div class="prose article-body" set:html={md(body)} />
     {d.sources.filter(Boolean).length > 0 && (
