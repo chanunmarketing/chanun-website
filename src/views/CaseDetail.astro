@@ -77,8 +77,8 @@ const t = lang === 'th'
         <section class="case-block">
           {showPair && (
             <div class="before-after">
-              <figure><Img src={d.before_image} alt={`${t.before}: ${title}`} ratio="4 / 5" /><figcaption>{t.before}</figcaption></figure>
-              <figure><Img src={d.after_image} alt={`${t.afterImg}: ${title}`} ratio="4 / 5" /><figcaption>{t.afterImg}</figcaption></figure>
+              <figure><Img src={d.before_image} alt={`${t.before}: ${title}`} ratio="auto" /><figcaption>{t.before}</figcaption></figure>
+              <figure><Img src={d.after_image} alt={`${t.afterImg}: ${title}`} ratio="auto" /><figcaption>{t.afterImg}</figcaption></figure>
             </div>
           )}
           {showSets && (

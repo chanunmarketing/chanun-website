@@ -575,3 +575,5 @@ html[lang="th"] .hero-kicker.dark { letter-spacing: 0.03em; font-family: var(--f
 .muse-empty span { font-size: 1.4rem; letter-spacing: 0.04em; }
 .muse-ig { font-size: 0.85rem; color: var(--muted, #6b6b6b); margin-top: -0.25rem; }
 .case-cover img { object-position: center 25%; }
+.before-after { max-width: 720px; }
+.before-after .img { width: 100%; height: auto; }

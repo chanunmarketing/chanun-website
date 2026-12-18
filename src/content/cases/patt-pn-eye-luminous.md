@@ -13,8 +13,8 @@ programs:
   - "src/content/services/program-vitaran-pn2.md"
 aftercare_th: ""
 aftercare_en: ""
-before_image: "/uploads/muses/patt-eye-luminous-before.jpg"
-after_image: "/uploads/muses/patt-eye-luminous-after.jpg"
+before_image: "/uploads/muses/patt-eye-luminous-before-v2.jpg"
+after_image: "/uploads/muses/patt-eye-luminous-after-v2.jpg"
 ba_images: []
 treatment_date: "07/03/2025"
 photo_date: "10/03/2025"
