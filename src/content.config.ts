@@ -91,6 +91,8 @@ const muses = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/muses' }),
   schema: z.object({
     name: z.string(),
+    name_en: str,
+    instagram: str,
     portrait: str,
     quote_th: str,
     quote_en: str,

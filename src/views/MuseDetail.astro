@@ -5,7 +5,7 @@ import Lightbox from '../components/Lightbox.astro';
 import site from '../data/site.json';
 import { type Lang, href, pick } from '../lib/i18n';
 import { md } from '../lib/md';
-import { getCases, getServices, refToId, treatmentName } from '../lib/data';
+import { getCases, getServices, refToId, treatmentName, museName, igHandle } from '../lib/data';
 interface Props { lang: Lang; m: any }
 const { lang, m } = Astro.props;
 const d = m.data;
@@ -29,13 +29,14 @@ const t = lang === 'th'
       note: 'This CHANUN muse agreed to share their story. Images are unretouched.',
     };
 ---
-<Base lang={lang} title={`${d.name} · Atelier of Muses`} description={pick(d, 'quote', lang) || intro} image={d.portrait} type="article">
+<Base lang={lang} title={`${museName(d, lang)} · Atelier of Muses`} description={pick(d, 'quote', lang) || intro} image={d.portrait} type="article">
   <article class={`wrap case ${d.portrait ? 'has-portrait' : ''}`}>
-    {d.portrait && <div class="case-portrait"><Img src={d.portrait} alt={d.name} ratio="4 / 5" eager /></div>}
+    {d.portrait && <div class="case-portrait"><Img src={d.portrait} alt={museName(d, lang)} ratio="4 / 5" eager /></div>}
     <div class="case-body">
       <a class="text-link back" href={href(lang, '/atelier-of-muses/')}>{t.back}</a>
       <p class="detail-cat">Muse</p>
-      <h1 class="h-article is-latin">{d.name}</h1>
+      <h1 class="h-article is-latin">{museName(d, lang)}</h1>
+      {igHandle(d.instagram) && <p class="muse-ig"><a class="text-link" href={`https://www.instagram.com/${igHandle(d.instagram)}/`} target="_blank" rel="noopener">Instagram @{igHandle(d.instagram)}</a></p>}
       {pick(d, 'quote', lang) && <blockquote class="case-quote">“{pick(d, 'quote', lang)}”</blockquote>}
       {intro && <div class="prose case-block" set:html={md(intro)} />}
 

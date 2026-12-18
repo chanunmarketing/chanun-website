@@ -5,7 +5,7 @@ import Lightbox from '../components/Lightbox.astro';
 import site from '../data/site.json';
 import { type Lang, href, pick } from '../lib/i18n';
 import { md } from '../lib/md';
-import { getMuses, getServices, refToId, treatmentName } from '../lib/data';
+import { getMuses, getServices, refToId, treatmentName, museName } from '../lib/data';
 interface Props { lang: Lang; c: any }
 const { lang, c } = Astro.props;
 const d = c.data;
@@ -39,13 +39,13 @@ const t = lang === 'th'
 <Base lang={lang} title={title} description={pick(d, 'concern', lang)} image={d.ba_images[0] || d.after_image || portrait} type="article">
   <article class={`wrap case ${portrait ? 'has-portrait' : ''}`}>
     {portrait && (
-      <div class="case-portrait"><Img src={portrait} alt={muse!.data.name} ratio="4 / 5" eager /></div>
+      <div class="case-portrait"><Img src={portrait} alt={museName(muse!.data, lang)} ratio="4 / 5" eager /></div>
     )}
     <div class="case-body">
       <a class="text-link back" href={href(lang, '/atelier-of-muses/')}>{t.back}</a>
       <p class="detail-cat">
         {treatmentName(d.treatment) || 'Case Review'}
-        {isMuse && <> · <a class="text-link" href={href(lang, `/atelier-of-muses/muse/${muse!.id}/`)}>Muse · {muse!.data.name}</a></>}
+        {isMuse && <> · <a class="text-link" href={href(lang, `/atelier-of-muses/muse/${muse!.id}/`)}>Muse · {museName(muse!.data, lang)}</a></>}
       </p>
       <h1 class="h-article">{title}</h1>
 

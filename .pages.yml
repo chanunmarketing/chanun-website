@@ -313,7 +313,9 @@ content:
         pattern:
           regex: "^[a-z0-9-]+$"
           message: ใช้ได้เฉพาะ a-z 0-9 และ -
-      - { name: name, label: ชื่อ muse, description: "ชื่อที่แสดงบนเว็บ เช่น Khopkhet", type: string, required: true }
+      - { name: name, label: ชื่อ muse, description: "ชื่อที่แสดงบนเว็บ เช่น คุณภัทร", type: string, required: true }
+      - { name: name_en, label: ชื่อ muse (EN), description: "ชื่อบนหน้าภาษาอังกฤษ เช่น Khun Patt เว้นว่างได้", type: string }
+      - { name: instagram, label: Instagram, description: "ใส่ชื่อบัญชี เช่น @_pattpv", type: string }
       - { name: portrait, label: ภาพ portrait, description: "แนวตั้ง 4:5 อย่างน้อย 1200 × 1500 px ห้ามใช้ภาพระหว่างทำหัตถการ", type: image }
       - { name: quote_th, label: คำพูดสั้นๆ ของ muse (TH), description: "1 ประโยค เช่น อยากให้หน้าดูสดขึ้น แต่ยังเป็นตัวเอง", type: string }
       - { name: quote_en, label: คำพูดสั้นๆ ของ muse (EN), type: string }

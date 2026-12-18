@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Img from '../components/Img.astro';
 import site from '../data/site.json';
 import { type Lang, href, pick } from '../lib/i18n';
-import { getCases, getMuses, refToId, treatments, treatmentName } from '../lib/data';
+import { getCases, getMuses, refToId, treatments, treatmentName, museName, igHandle } from '../lib/data';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const cases = await getCases();
@@ -61,8 +61,11 @@ const t = lang === 'th'
           {muses.map((m) => (
             <article class="program">
               <a class="program-link" href={href(lang, `/atelier-of-muses/muse/${m.id}/`)}>
-                <div class="program-media"><Img src={m.data.portrait} alt={m.data.name} ratio="4 / 5" /></div>
-                <h3 class="program-title muse-card-name">{m.data.name}</h3>
+                {m.data.portrait
+                  ? <div class="program-media"><Img src={m.data.portrait} alt={museName(m.data, lang)} ratio="4 / 5" /></div>
+                  : <div class="case-cover is-empty muse-empty"><span>{museName(m.data, lang)}</span></div>}
+                <h3 class="program-title muse-card-name">{museName(m.data, lang)}</h3>
+                {igHandle(m.data.instagram) && <p class="muse-ig">@{igHandle(m.data.instagram)}</p>}
                 {pick(m.data, 'quote', lang) && <p class="program-summary">“{pick(m.data, 'quote', lang)}”</p>}
                 <p class="program-price">{visits(m.id) > 0 ? `${t.journey} · ${t.visits(visits(m.id))}` : t.journey}</p>
               </a>
@@ -94,7 +97,7 @@ const t = lang === 'th'
         <div class="programs programs-3 case-grid">
           {cases.map((c) => {
             const m = museById.get(refToId(c.data.muse));
-            const tag = [treatmentName(c.data.treatment), m ? `Muse · ${m.data.name}` : ''].filter(Boolean).join(' · ');
+            const tag = [treatmentName(c.data.treatment), m ? `Muse · ${museName(m.data, lang)}` : ''].filter(Boolean).join(' · ');
             return (
               <article class="program case-card" data-tcat={c.data.treatment}>
                 <a class="program-link" href={href(lang, `/atelier-of-muses/${c.id}/`)}>

@@ -571,3 +571,7 @@ html[lang="th"] .hero-kicker.dark { letter-spacing: 0.03em; font-family: var(--f
 @media (max-width: 600px) { .related-list { grid-template-columns: 1fr; } }
 .case-cover.is-empty { display: flex; align-items: center; justify-content: center; border: 1px solid var(--line); background: var(--paper, #fff); }
 .case-cover.is-empty span { font-family: "Marcellus", serif; letter-spacing: 0.12em; color: var(--accent-ink); font-size: 1rem; }
+.muse-empty { aspect-ratio: 4 / 5; }
+.muse-empty span { font-size: 1.4rem; letter-spacing: 0.04em; }
+.muse-ig { font-size: 0.85rem; color: var(--muted, #6b6b6b); margin-top: -0.25rem; }
+.case-cover img { object-position: center 25%; }

@@ -76,3 +76,6 @@ export function sortPrice(s: { data: { price_from?: string | null; prices?: { pr
   const n = num(from);
   return isNaN(n) ? Number.POSITIVE_INFINITY : n;
 }
+
+export const museName = (d: { name: string; name_en?: string }, lang: string) => (lang === 'en' && d.name_en) || d.name;
+export const igHandle = (v?: string) => (v || '').trim().replace(/^https?:\/\/(www\.)?instagram\.com\//, '').replace(/[/?].*$/, '').replace(/^@/, '');
