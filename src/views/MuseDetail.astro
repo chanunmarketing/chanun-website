@@ -15,7 +15,7 @@ const entries = (await getCases())
   .filter((c) => refToId(c.data.muse) === m.id)
   .sort((a, b) => a.data.date.getTime() - b.data.date.getTime());
 const progs = (c: any) => c.data.programs.map((r: string) => services.find((s) => s.id === refToId(r))).filter(Boolean);
-const images = (c: any) => [...c.data.ba_images, ...(c.data.before_image && c.data.after_image ? [c.data.before_image, c.data.after_image] : [])];
+const images = (c: any) => [...(c.data.before_image && c.data.after_image ? [{ src: c.data.before_image, wide: false }, { src: c.data.after_image, wide: false }] : []), ...c.data.ba_images.map((src: string) => ({ src, wide: true }))];
 const intro = pick(d, 'intro', lang);
 const t = lang === 'th'
   ? {
@@ -58,8 +58,8 @@ const t = lang === 'th'
                 {pick(c.data, 'plan', lang) && <div class="prose" set:html={md(pick(c.data, 'plan', lang))} />}
                 {images(c).length > 0 && (
                   <div class="ba-sets">
-                    {images(c).map((src: string, i: number) => (
-                      <button type="button" class="ba-tile" data-lightbox={src} data-caption={pick(c.data, 'title', lang)} aria-label={`${pick(c.data, 'title', lang)} ${i + 1}`}>
+                    {images(c).map(({ src, wide }: { src: string; wide: boolean }, i: number) => (
+                      <button type="button" class={`ba-tile ${wide ? 'is-wide' : ''}`} data-lightbox={src} data-caption={pick(c.data, 'title', lang)} aria-label={`${pick(c.data, 'title', lang)} ${i + 1}`}>
                         <img src={src} alt="" loading="lazy" />
                       </button>
                     ))}

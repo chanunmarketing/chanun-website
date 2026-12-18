@@ -581,3 +581,5 @@ html[lang="th"] .hero-kicker.dark { letter-spacing: 0.03em; font-family: var(--f
 .ba-tile img { aspect-ratio: auto; height: auto; object-fit: contain; }
 .case-cover.is-poster { aspect-ratio: 4 / 5; }
 .case-cover.is-poster img { object-position: center; }
+.journey .ba-sets { grid-template-columns: 1fr 1fr; max-width: 600px; gap: 8px; }
+.journey .ba-tile.is-wide { grid-column: 1 / -1; }
