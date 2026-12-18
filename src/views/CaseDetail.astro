@@ -36,7 +36,7 @@ const t = lang === 'th'
       sign: 'Notes by Dr. PP', back: 'Back to Atelier of Muses', book: 'Book on LINE',
     };
 ---
-<Base lang={lang} title={title} description={pick(d, 'concern', lang)} image={d.ba_images[0] || d.after_image || portrait} type="article">
+<Base lang={lang} title={title} description={pick(d, 'concern', lang)} image={d.after_image || d.ba_images[0] || portrait} type="article">
   <article class={`wrap case ${portrait ? 'has-portrait' : ''}`}>
     {portrait && (
       <div class="case-portrait"><Img src={portrait} alt={museName(muse!.data, lang)} ratio="4 / 5" eager /></div>

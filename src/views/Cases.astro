@@ -11,7 +11,7 @@ const muses = await getMuses();
 const museById = new Map(muses.map((m) => [m.id, m]));
 const visits = (id: string) => cases.filter((c) => refToId(c.data.muse) === id).length;
 const shown = treatments.filter((x) => cases.some((c) => c.data.treatment === x.id));
-const cover = (c: any) => c.data.ba_images[0] || c.data.after_image || '';
+const cover = (c: any) => c.data.after_image || c.data.ba_images[0] || '';
 
 const t = lang === 'th'
   ? {

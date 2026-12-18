@@ -577,3 +577,5 @@ html[lang="th"] .hero-kicker.dark { letter-spacing: 0.03em; font-family: var(--f
 .case-cover img { object-position: center 25%; }
 .before-after { max-width: 720px; }
 .before-after .img { width: 100%; height: auto; }
+.ba-sets.is-wide, .case-block .ba-sets { grid-template-columns: 1fr; max-width: 720px; }
+.ba-tile img { aspect-ratio: auto; height: auto; object-fit: contain; }
