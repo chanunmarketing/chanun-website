@@ -631,3 +631,16 @@ picture > source { display: none; }
 .menu-th { color: var(--on-ink-muted); font-size: 0.85em; }
 @media (max-width: 1180px) { .nav { gap: 1.4rem; } }
 .menu-group[hidden] { display: none; }
+
+/* Sub-tabs (groups inside a category), second row of the sticky bar */
+.subtabs { display: flex; gap: 1.4rem; overflow-x: auto; scrollbar-width: none; padding: 0 0 10px; margin-top: -2px; }
+.subtabs::-webkit-scrollbar { display: none; }
+.subtabs[hidden], .menu-sub[hidden] { display: none; }
+.subtab { flex: none; white-space: nowrap; font-size: 0.88rem; color: var(--muted); text-decoration: none; padding: 4px 0; border-bottom: 1px solid transparent; }
+.subtab:hover { color: var(--text); }
+.subtab[aria-current="true"] { color: var(--text); border-color: var(--text); }
+.tabs-on .menu-sub { padding-top: 0; }
+@media (max-width: 700px) { .subtabs { gap: 1.1rem; } .subtab { font-size: 0.82rem; } }
+.menu-group:has(.menu-sub[hidden]) .menu-sub { margin-top: 0; }
+.tabs-on .menu-group, .tabs-on .menu-sub { scroll-margin-top: 190px; }
+@media (max-width: 700px) { .tabs-on .menu-group, .tabs-on .menu-sub { scroll-margin-top: 170px; } }

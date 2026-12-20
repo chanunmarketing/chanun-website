@@ -49,6 +49,13 @@ const ask = lang === 'th'
       <nav class="chips cat-tabs" aria-label={t.services}>
         {cats.map((c) => <a class="chip is-latin" href={`#${c.id}`} data-tab={c.id}>{c.label}</a>)}
       </nav>
+      {cats.filter((c) => c.groups.filter((g: any) => g.name && g.items.length).length > 2).map((c) => (
+        <nav class="subtabs" data-for={c.id} hidden aria-label={c.label}>
+          {c.groups.filter((g: any) => g.name && g.items.length).map((g: any) => (
+            <a class="subtab is-latin" href={`#${c.id}-${g.id}`} data-sub={`${c.id}-${g.id}`}>{g.name}</a>
+          ))}
+        </nav>
+      ))}
     </div>
   </div>
   <div class="wrap services-page">
@@ -134,38 +141,62 @@ const ask = lang === 'th'
     <p class="fineprint">{pick(site, 'disclaimer', lang)}</p>
   </div>
   <script>
-    // One category at a time. Without JavaScript every category stays visible and the chips work as anchors.
+    // One category at a time; categories with many groups also show one group at a time.
+    // Without JavaScript everything stays visible and the chips work as anchors.
     const page = document.querySelector('.services-page');
     const groups = [...document.querySelectorAll<HTMLElement>('.menu-group')];
     const tabs = [...document.querySelectorAll<HTMLAnchorElement>('[data-tab]')];
+    const subnavs = [...document.querySelectorAll<HTMLElement>('.subtabs')];
     const bar = document.querySelector<HTMLElement>('.tabbar');
+    const headerH = () => document.querySelector('.site-header')?.clientHeight ?? 0;
+    const toTop = () => {
+      if (!bar || !page) return;
+      const top = page.getBoundingClientRect().top + window.scrollY - headerH() - bar.offsetHeight;
+      if (window.scrollY > top) window.scrollTo({ top, behavior: 'smooth' });
+    };
     if (page && groups.length > 1) {
       page.classList.add('tabs-on');
       const ids = groups.map((g) => g.id);
-      const fromHash = () => {
+      const parse = () => {
         const h = decodeURIComponent(location.hash.slice(1));
-        return ids.find((id) => h === id || h.startsWith(id + '-')) || '';
+        const cat = ids.find((id) => h === id || h.startsWith(id + '-')) || '';
+        return { cat, sub: cat && h !== cat ? h : '' };
       };
-      const show = (id: string, scroll: boolean) => {
-        groups.forEach((g) => { g.hidden = g.id !== id; });
-        tabs.forEach((t) => t.setAttribute('aria-pressed', String(t.dataset.tab === id)));
-        const active = document.querySelector<HTMLElement>(`.cat-tabs [data-tab="${id}"]`);
-        active?.scrollIntoView({ block: 'nearest', inline: 'center' });
-        if (scroll && bar) {
-          const top = bar.getBoundingClientRect().top + window.scrollY - (document.querySelector('.site-header')?.clientHeight ?? 0);
-          if (window.scrollY > top) window.scrollTo({ top, behavior: 'smooth' });
-        }
+      const showSub = (cat: string, sub: string) => {
+        const nav = subnavs.find((n) => n.dataset.for === cat);
+        subnavs.forEach((n) => { n.hidden = n !== nav; });
+        const sec = document.getElementById(cat);
+        if (!nav || !sec) return;
+        const subIds = [...nav.querySelectorAll<HTMLAnchorElement>('[data-sub]')].map((a) => a.dataset.sub!);
+        const active = subIds.includes(sub) ? sub : subIds[0];
+        sec.querySelectorAll<HTMLElement>('.menu-sub').forEach((el) => { el.hidden = el.id !== active; });
+        nav.querySelectorAll<HTMLAnchorElement>('[data-sub]').forEach((a) => {
+          const on = a.dataset.sub === active;
+          a.setAttribute('aria-current', on ? 'true' : 'false');
+          if (on) a.scrollIntoView({ block: 'nearest', inline: 'center' });
+        });
+      };
+      const show = (cat: string, sub: string, scroll: boolean) => {
+        groups.forEach((g) => { g.hidden = g.id !== cat; });
+        tabs.forEach((t) => t.setAttribute('aria-pressed', String(t.dataset.tab === cat)));
+        document.querySelector<HTMLElement>(`.cat-tabs [data-tab="${cat}"]`)?.scrollIntoView({ block: 'nearest', inline: 'center' });
+        showSub(cat, sub);
+        if (scroll) toTop();
       };
       tabs.forEach((t) => t.addEventListener('click', (e) => {
         e.preventDefault();
-        const id = t.dataset.tab!;
-        history.replaceState(null, '', `#${id}`);
-        show(id, true);
+        history.replaceState(null, '', `#${t.dataset.tab}`);
+        show(t.dataset.tab!, '', true);
       }));
-      const start = fromHash();
-      show(start || ids[0], false);
-      if (start && location.hash.length > start.length + 1) document.getElementById(location.hash.slice(1))?.scrollIntoView();
-      window.addEventListener('hashchange', () => { const id = fromHash(); if (id) show(id, true); });
+      document.querySelectorAll<HTMLAnchorElement>('[data-sub]').forEach((a) => a.addEventListener('click', (e) => {
+        e.preventDefault();
+        history.replaceState(null, '', `#${a.dataset.sub}`);
+        show(a.closest<HTMLElement>('.subtabs')!.dataset.for!, a.dataset.sub!, true);
+      }));
+      const start = parse();
+      show(start.cat || ids[0], start.sub, false);
+      if (start.sub && !document.querySelector(`[data-sub="${start.sub}"]`)) document.getElementById(start.sub)?.scrollIntoView();
+      window.addEventListener('hashchange', () => { const h = parse(); if (h.cat) show(h.cat, h.sub, true); });
     }
   </script>
 </Base>
