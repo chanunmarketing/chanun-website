@@ -10,7 +10,7 @@ const title = pick(d, 'title', lang);
 <article class="card" data-type={d.type}>
   <a href={href(lang, `/articles/${a.id}/`)} class="card-link">
     <div class="card-media">
-      <Img src={d.cover} alt={title} ratio="3 / 2" />
+      <Img src={d.cover} alt={title} ratio="3 / 2" sizes="(max-width: 700px) 100vw, 33vw" />
       {d.youtube && <span class="card-video" aria-hidden="true"></span>}
     </div>
     <p class="card-meta"><span>{(t.type as any)[d.type] ?? d.type}</span><time datetime={d.date.toISOString()}>{formatDate(d.date, lang)}</time></p>

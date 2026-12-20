@@ -26,8 +26,8 @@ prices:
     note_en: "Starting price, depending on the size of the area, finished with a Fresh Aromatic Mask · ask the clinic for other areas"
 suits_th: "หลุมสิว โดยเฉพาะแบบหลุมกว้างขอบชัด (boxcar) และหลุมลาด (rolling) รูขุมขนกว้าง ผิวไม่เรียบ ริ้วรอยเล็กๆ และผิวที่ดูหมอง อยากให้ผิวดีขึ้นโดยไม่มีแผลเปิด"
 suits_en: "Acne scars, especially boxcar and rolling scars, enlarged pores, uneven texture, fine lines and dull-looking skin, for anyone who wants better skin without an open wound."
-seo_title_th: "เลเซอร์หลุมสิว รูขุมขนกว้าง Fine Scan 1550 nm สุขุมวิท 61 | Program Fine Scan Laser"
-seo_title_en: "Fine Scan 1550 nm Fractional Laser for Acne Scars and Pores in Bangkok"
+seo_title_th: "เลเซอร์หลุมสิว รูขุมขน Fine Scan 1550 nm สุขุมวิท 61"
+seo_title_en: "Fine Scan 1550 nm Laser for Acne Scars, Bangkok"
 faq:
   - q_th: "Fine Scan Laser คืออะไร ต่างจาก CO2 Laser อย่างไร"
     a_th: "Fine Scan เป็นเลเซอร์ Erbium Fiber แบบแฟรกชัน ความยาวคลื่น 1550 nm ชนิดไม่ลอกผิว (non-ablative) ความร้อนลงไปถึงหนังแท้ แต่ผิวชั้นบนไม่เปิดแผล ส่วน CO2 Laser เป็นชนิดลอกผิว (ablative) เปิดผิวเป็นจุดเล็กๆ ได้ผลแรงกว่าต่อครั้ง แต่พักฟื้นนานกว่าและมีโอกาสเกิดรอยดำมากกว่า งานเปรียบเทียบพบว่าแบบไม่ลอกผิวเจ็บน้อยกว่าและพักฟื้นสั้นกว่า แต่ต้องทำหลายครั้งกว่า"

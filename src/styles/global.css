@@ -583,3 +583,31 @@ html[lang="th"] .hero-kicker.dark { letter-spacing: 0.03em; font-family: var(--f
 .case-cover.is-poster img { object-position: center; }
 .journey .ba-sets { grid-template-columns: 1fr 1fr; max-width: 600px; gap: 8px; }
 .journey .ba-tile.is-wide { grid-column: 1 / -1; }
+picture { display: contents; }
+
+/* Home — doctor credit + Muses row */
+.statement-cred { margin-top: 0.35rem; font-size: 0.88rem; color: var(--muted, #6b6b6b); }
+.statement-btn { margin-top: 1.4rem; }
+.home-muses .kicker { font-family: var(--f-display); letter-spacing: 0.18em; text-transform: uppercase; font-size: 0.72rem; color: var(--accent-ink); margin: 0 0 0.6rem; }
+.home-muses .center { text-align: center; }
+.home-muses-lede { text-align: center; color: var(--muted, #6b6b6b); max-width: 34em; margin: -0.6rem auto clamp(28px, 4vw, 48px); }
+.muse-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 300px)); justify-content: center; gap: clamp(18px, 2.4vw, 32px); }
+.muse-tile { display: block; text-decoration: none; color: inherit; }
+.muse-tile .img { width: 100%; object-fit: cover; border-radius: 4px; transition: opacity .25s; }
+.muse-tile:hover .img { opacity: .9; }
+.muse-tile-name { display: block; margin-top: 0.9rem; font-family: var(--f-display); font-size: 1.2rem; }
+html[lang="th"] .muse-tile-name { font-family: var(--f-thai-display); }
+.muse-tile-meta { display: block; margin-top: 0.25rem; font-size: 0.82rem; color: var(--muted, #6b6b6b); letter-spacing: 0.02em; }
+@media (max-width: 700px) { .muse-row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } .muse-tile-name { font-size: 1.02rem; } .muse-tile-meta { font-size: 0.76rem; } }
+
+/* Mobile: the LINE / call buttons become a slim bar at the bottom so they never sit on top of text */
+.float-label { display: none; }
+@media (max-width: 700px) {
+  body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
+  .float-chat { left: 0; right: 0; bottom: 0; grid-template-columns: 1.6fr 1fr; gap: 8px; padding: 8px 12px calc(8px + env(safe-area-inset-bottom)); background: color-mix(in srgb, var(--white) 94%, transparent); backdrop-filter: blur(8px); border-top: 1px solid var(--line); }
+  .float-chat a { width: auto; height: 46px; border-radius: 999px; gap: 8px; display: flex; align-items: center; justify-content: center; font-size: 0.9rem; box-shadow: none; }
+  .float-chat a + a { background: transparent; color: var(--text); border: 1px solid var(--text); }
+  .float-chat .float-line { display: none; }
+  .float-label { display: inline; }
+}
+picture > source { display: none; }

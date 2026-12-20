@@ -51,8 +51,8 @@ price_grid:
   footnote_en: "Prices in THB · Course Privilege 3+1: pay for 3 sessions, receive 4 · 5+2: pay for 5, receive 7"
 suits_th: สิวอักเสบ ผิวมัน รูขุมขนกว้าง รอยแดงหรือรอยดำหลังสิว ผิวหมอง รักแร้ดำ มีกลิ่น หรือขนคุด และสิวที่หลัง รวมถึงคนที่ไม่อยากพักหน้า
 suits_en: Inflamed acne, oily skin, large pores, red or dark marks after acne, dull skin, dark underarms, odour or ingrown hairs, back acne, and anyone who wants no downtime.
-seo_title_th: "Plasma Prime พลาสมาเย็นรักษาสิว Plasmalis ลดรอยสิว รักแร้ดำ สุขุมวิท 61"
-seo_title_en: "Plasma Prime: Cold Plasma (Plasmalis) for Acne and Skin in Bangkok"
+seo_title_th: "Plasma Prime พลาสมาเย็นรักษาสิว สุขุมวิท 61"
+seo_title_en: "Plasma Prime Cold Plasma for Acne in Bangkok"
 faq:
   - q_th: "Plasma Prime คืออะไร"
     a_th: "Plasma Prime ใช้เครื่อง Plasmalis ซึ่งเป็นเทคโนโลยี Cold Plasma (พลาสมาเย็น) เครื่องเปลี่ยนอากาศรอบหัวเครื่องให้เป็นพลาสมา เกิดโมเลกุลที่ช่วยลดเชื้อแบคทีเรียและลดการอักเสบบนผิว อุณหภูมิที่ผิวใกล้เคียงอุณหภูมิร่างกาย จึงไม่ได้ใช้ความร้อนแบบเลเซอร์"

@@ -24,8 +24,8 @@ prices:
     note_en: "About 6,967 THB per c.c. Textures can be mixed to suit each area"
 suits_th: "อยากแก้ใต้ตาลึก ร่องแก้ม ขมับตอบ แก้มแบน คาง หรือริมฝีปาก ด้วยฟิลเลอร์คุณภาพดีในงบที่เบากว่า และอยากได้เทคนิคการฉีดของคุณหมอปิงปอง"
 suits_en: "Anyone who wants to soften under-eye hollows or nasolabial folds, or restore temples, cheeks, chin or lips with a well-made filler on a lighter budget, while still having Dr. PP's injection technique."
-seo_title_th: "ฟิลเลอร์ Lorient เกาหลี No.2 No.4 No.6 สุขุมวิท 61 | Program Lorient Korea Filler"
-seo_title_en: "Lorient Korean HA Filler in Bangkok | Program Lorient Korea Filler"
+seo_title_th: "ฟิลเลอร์ Lorient เกาหลี No.2 No.4 No.6 สุขุมวิท 61"
+seo_title_en: "Lorient Korean HA Filler in Bangkok"
 faq:
   - q_th: "ฟิลเลอร์ Lorient คืออะไร"
     a_th: "Lorient เป็นฟิลเลอร์ไฮยาลูรอนิก (HA) แบบเชื่อมโมเลกุล ผลิตโดย Joonghun Pharmaceutical ประเทศเกาหลีใต้ ได้มาตรฐาน CE ของยุโรปตั้งแต่ปี 2020 และส่งออกกว่า 30 ประเทศ ทุกเนื้อมี HA 20 mg/mL ผสมยาชาลิโดเคน 0.3% จึงเจ็บน้อยลงระหว่างฉีด"

@@ -6,7 +6,7 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = ui[lang];
 ---
-<Base lang={lang} title={`${t.contactTitle} | ${t.contactSub}`}>
+<Base lang={lang} title={`${t.contactTitle} | ${t.contactSub}`} description={lang === 'th' ? 'CHANUN Clinic โครงการ Park Lane เอกมัย สุขุมวิท 61 ใกล้ BTS เอกมัย เปิดทุกวัน 11:00–20:00 ยกเว้นวันอังคาร นัดหมายทาง LINE @chanun.aesthetic หรือโทร 098 428 9669' : 'CHANUN Clinic, Park Lane Ekamai, Sukhumvit 61, near BTS Ekkamai. Open 11:00–20:00, closed Tuesdays. Book on LINE @chanun.aesthetic or call 098 428 9669.'}>
   <section class="page-head sand">
     <div class="wrap">
       <p class="hero-kicker dark">{t.contactSub}</p>

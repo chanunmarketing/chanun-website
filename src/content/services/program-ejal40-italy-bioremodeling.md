@@ -18,7 +18,7 @@ prices:
     note_en: About 7,300 THB per box
 suits_th: ผิวที่เริ่มหย่อนและบางลง ผิวขาดน้ำ ริ้วรอยเล็กๆ กรอบหน้าเริ่มไม่ชัด หรืออยากให้ผิวแข็งแรงจากโครงสร้างด้านใน โดยไม่ต้องการเพิ่มรูปทรงแบบฟิลเลอร์
 suits_en: Skin that is starting to loosen and thin, dehydrated skin, fine lines, a softening jawline, or anyone who wants stronger skin from the structure within without adding shape like a filler.
-seo_title_th: "Ejal40 ฉีดผิว Bioremodeling ฟื้นฟูโครงสร้างผิว สุขุมวิท 61"
+seo_title_th: "Ejal40 Bioremodeling ฟื้นฟูโครงสร้างผิว สุขุมวิท 61"
 seo_title_en: "Ejal40 Bioremodeling Skin Booster in Bangkok"
 faq:
   - q_th: "Ejal40 ต่างจากฟิลเลอร์อย่างไร"

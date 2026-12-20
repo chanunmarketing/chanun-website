@@ -217,7 +217,7 @@ price_grid:
 prices: []
 suits_th: ขนที่หน้า หนวด เครา รักแร้ แขน ขา ลำตัว และบิกินี ขนคุด ผู้ที่ไม่อยากโกนหรือแว็กซ์บ่อย ทั้งผู้หญิงและผู้ชาย รวมถึงผิวสีแทน
 suits_en: Hair on the face, moustache, beard, underarms, arms, legs, body and bikini area; ingrown hairs; anyone tired of frequent shaving or waxing, for women and men, including tanned skin.
-seo_title_th: "เลเซอร์กำจัดขน Triwave Diode 3 ความยาวคลื่น รักแร้ บราซิลเลียน สุขุมวิท 61"
+seo_title_th: "เลเซอร์กำจัดขน Triwave Diode สุขุมวิท 61"
 seo_title_en: "Triwave Diode Laser Hair Removal in Bangkok"
 faq:
   - q_th: "เลเซอร์ขนต้องทำกี่ครั้ง"

@@ -7,8 +7,8 @@ concern_th: "รู้สึกว่าหน้าเริ่มหย่อ�
 concern_en: "A face that was starting to sag, especially where the under-eye meets the cheek"
 assessment_th: ""
 assessment_en: ""
-plan_th: "Definisse Italy Filler CORE 1 c.c. เนื้อแน่น วางในชั้นลึกชิดกระดูก คุณหมอเลือกจุดตามโครงหน้าของคุณภัทร"
-plan_en: "1 c.c. of Definisse Italy Filler CORE, a firm gel placed in the deep layer near the bone, at points the doctor chose from Khun Patt's facial structure."
+plan_th: "Definisse Italy Filler CORE 1 c.c. เนื้อแน่น วางในชั้นลึกชิดกระดูก คุณหมอเลือกจุดตามโครงหน้าของคุณภัทร ภาพหลังทำถ่ายทันทีหลังฉีด"
+plan_en: "1 c.c. of Definisse Italy Filler CORE, a firm gel placed in the deep layer near the bone, at points the doctor chose from Khun Patt's facial structure. The after photo was taken right after treatment."
 programs:
   - "src/content/services/program-italy-filler.md"
 aftercare_th: ""
@@ -19,7 +19,7 @@ after_image: "/uploads/muses/patt-italy-filler-front-after.jpg"
 ba_images:
   - "/uploads/muses/patt-italy-filler-angle.jpg"
 treatment_date: "12/04/2026"
-photo_date: "12/04/2026 (หลังทำทันที)"
+photo_date: "12/04/2026"
 approval_no: ""
 date: 2026-04-12
 order: 3

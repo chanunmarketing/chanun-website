@@ -27,7 +27,7 @@ price_grid:
 prices: []
 suits_th: คนที่ผลเลือดพบว่าวิตามินดีต่ำ ทากันแดดทุกวัน เลี่ยงแดด ทำงานในอาคาร หรือทานวิตามินดีรายวันไม่สะดวก
 suits_en: People whose blood test shows low vitamin D, who wear sunscreen daily, avoid the sun, work indoors, or find daily vitamin D tablets inconvenient.
-seo_title_th: "ฉีดวิตามินดี 300,000 IU ตรวจระดับก่อนฉีด รู้ผลใน 1 ชั่วโมง สุขุมวิท 61"
+seo_title_th: "ฉีดวิตามินดี ตรวจระดับก่อนฉีด สุขุมวิท 61"
 seo_title_en: "Vitamin D3 Injection 300,000 IU in Bangkok"
 faq:
   - q_th: "ฉีดวิตามินดีดีอย่างไร"

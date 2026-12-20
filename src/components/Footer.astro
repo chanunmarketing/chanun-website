@@ -43,7 +43,7 @@ const socials = [
   </div>
   <div class="wrap footer-legal">
     <p>{pick(site, 'disclaimer', lang)}</p>
-    <p>{pick(site, 'license', lang)}{site.ad_permit && <span>&nbsp;/&nbsp;{site.ad_permit}</span>}</p>
+    <p>{pick(site, 'license', lang)}{site.ad_permit && !site.ad_permit.includes('[') && <span>&nbsp;/&nbsp;{site.ad_permit}</span>}</p>
     <p>© {new Date().getFullYear()} {site.clinic_name_en}</p>
   </div>
 </footer>

@@ -33,7 +33,7 @@ const ask = lang === 'th'
   ? { text: 'โปรแกรมในหมวดนี้คุณหมอออกแบบให้เฉพาะคนหลังตรวจประเมิน ทัก LINE เพื่อสอบถามรายละเอียดและนัดพบคุณหมอ', btn: 'สอบถามทาง LINE' }
   : { text: 'Programmes in this category are designed for each person after an assessment. Message us on LINE for details or to book a consultation.', btn: 'Ask on LINE' };
 ---
-<Base lang={lang} title={`${t.services} | ${t.servicesSub}`} jsonld={cats.some((c) => c.faq.length || c.groups.some((g: any) => g.faq.length)) ? {
+<Base lang={lang} title={`${t.services} | ${t.servicesSub}`} description={intro} jsonld={cats.some((c) => c.faq.length || c.groups.some((g: any) => g.faq.length)) ? {
   '@context': 'https://schema.org', '@type': 'FAQPage',
   mainEntity: cats.flatMap((c) => [...c.groups.flatMap((g: any) => g.faq), ...c.faq]).map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
 } : undefined}>

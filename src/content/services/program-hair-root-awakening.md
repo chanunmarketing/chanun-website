@@ -25,8 +25,8 @@ prices:
     note_en: "Averages 13,225 THB per session · the doctor chooses Standard or Intensive for the size of the thinning area"
 suits_th: "ผมบางจากพันธุกรรม (ผมบางแบบผู้ชายหรือผู้หญิง) ไรผมเริ่มถอย กลางศีรษะเริ่มบาง แสกผมกว้างขึ้น ผมเส้นเล็กลง หรือผมร่วงมากหลังเจ็บป่วยหรือช่วงเครียด เมื่อคุณหมอตรวจหาสาเหตุแล้ว"
 suits_en: "Hereditary thinning (male or female pattern), a receding hairline, thinning at the crown, a widening part, finer hair, or heavy shedding after illness or stress once the doctor has checked the cause."
-seo_title_th: "ฉีดรักษาผมบาง PN + PRP ผมร่วง สุขุมวิท 61 | Hair Root Awakening"
-seo_title_en: "PN + PRP Hair Loss Treatment in Bangkok | Hair Root Awakening"
+seo_title_th: "ฉีดรักษาผมบาง PN + PRP สุขุมวิท 61"
+seo_title_en: "PN + PRP Hair Loss Treatment in Bangkok"
 faq:
   - q_th: "ผมร่วงผมบางมีสาเหตุจากอะไรบ้าง"
     a_th: "ที่พบบ่อยที่สุดคือผมบางจากพันธุกรรมและฮอร์โมน รากผมค่อยๆ เล็กลง เส้นผมจึงบางและสั้นลงทีละรอบ ส่วนสาเหตุอื่นมีทั้งผมร่วงหลังเจ็บป่วยหรือช่วงเครียด ขาดธาตุเหล็ก ไทรอยด์ผิดปกติ และผมร่วงเป็นหย่อม คุณหมอจึงส่องดูหนังศีรษะและซักประวัติก่อน ถ้าจำเป็นจะแนะนำตรวจเลือดเพิ่ม เพราะแต่ละสาเหตุรักษาต่างกัน"

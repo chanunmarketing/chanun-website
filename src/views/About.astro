@@ -11,7 +11,7 @@ const { lang } = Astro.props;
 const t = ui[lang];
 const doctors = await getDoctors();
 ---
-<Base lang={lang} title={`${t.about} | ${t.aboutSub}`}>
+<Base lang={lang} title={`${t.about} | ${t.aboutSub}`} description={lang === 'th' ? 'รู้จัก CHANUN Clinic และคุณหมอปิงปอง แพทย์ผู้ดูแลแบบ derma longevity ที่สุขุมวิท 61 ตรวจ วางแผน และติดตามผลให้พอดีกับแต่ละคน' : 'Meet CHANUN Clinic and Dr. PP, a physician focused on derma longevity on Sukhumvit 61, who assesses, plans and follows up care that fits each person.'}>
   <section class="page-head sand">
     <div class="wrap">
       <h1 class="h-page is-latin">{t.about}</h1>

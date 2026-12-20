@@ -8,7 +8,7 @@ import site from '../data/site.json';
 import home from '../data/home.json';
 import { type Lang, href, pick, ui } from '../lib/i18n';
 import { md } from '../lib/md';
-import { getArticles, getServices } from '../lib/data';
+import { getArticles, getServices, getDoctors, getMuses, getCases, refToId, museName, treatmentName } from '../lib/data';
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -18,6 +18,18 @@ const featuredAll = services.filter((s) => s.data.featured);
 const featured = (featuredAll.length ? featuredAll : services).slice(0, 4);
 const articles = (await getArticles()).slice(0, 3);
 const videoUrl = home.featured_video || articles.find((a) => a.data.youtube)?.data.youtube || '';
+const doctor = (await getDoctors())[0];
+const cases = await getCases();
+const muses = (await getMuses()).slice(0, 3);
+const museCases = (id: string) => cases.filter((c) => refToId(c.data.muse) === id);
+const museLine = (id: string) => {
+  const list = museCases(id);
+  const kinds = [...new Set(list.map((c) => treatmentName(c.data.treatment)).filter(Boolean))].join(' · ');
+  const n = lang === 'th' ? `${list.length} บันทึก` : `${list.length} ${list.length === 1 ? 'visit' : 'visits'}`;
+  return kinds ? `${kinds} · ${n}` : n;
+};
+const philoImage = doctor?.data.photo || (home as any).philosophy_image;
+const philoAlt = doctor?.data.photo ? pick(doctor.data as any, 'fullname', lang) : pick(home as any, 'philosophy_image_alt', lang);
 const pillars = (home.pillars ?? []).filter((p: any) => p.title_th || p.title_en);
 const origin = Astro.site?.toString().replace(/\/$/, '');
 const jsonld = {
@@ -69,7 +81,7 @@ const jsonld = {
     <section class="pillars" aria-label={lang === 'th' ? 'วิธีทำงานของ Atelier' : 'How the Atelier works'}>
       {pillars.map((p: any) => (
         <article class="pillar">
-          <Img src={p.image} alt="" ratio="auto" />
+          <Img src={p.image} alt="" ratio="auto" sizes="(max-width: 700px) 100vw, 33vw" />
           <div class="pillar-text">
             <h3>{pick(p, 'title', lang)}</h3>
             <p>{pick(p, 'text', lang)}</p>
@@ -80,15 +92,17 @@ const jsonld = {
   )}
 
   <section class="statement">
-    {(home as any).philosophy_image ? (
+    {philoImage ? (
       <div class="wrap">
         <h2 class="h-statement statement-title">{pick(home, 'philosophy_title', lang)}</h2>
         <div class="split statement-pair">
-          <Img src={(home as any).philosophy_image} alt={pick(home as any, 'philosophy_image_alt', lang)} class="statement-img" ratio="4 / 5" />
+          <Img src={philoImage} alt={philoAlt} class="statement-img" ratio="4 / 5" sizes="(max-width: 700px) 100vw, 420px" />
           <div class="statement-body">
             <span class="rule" aria-hidden="true"></span>
             <div class="prose" set:html={md(pick(home, 'philosophy_text', lang))} />
             {pick(home as any, 'philosophy_signature', lang) && <p class="statement-sign">{pick(home as any, 'philosophy_signature', lang)}</p>}
+            {doctor && <p class="statement-cred">{pick(doctor.data as any, 'fullname', lang)}{doctor.data.license && <> · {doctor.data.license}</>}</p>}
+            {doctor && <a class="btn btn-ghost statement-btn" href={href(lang, '/about/')}>{lang === 'th' ? 'รู้จักคุณหมอ' : 'Meet the doctor'}</a>}
           </div>
         </div>
       </div>
@@ -121,8 +135,32 @@ const jsonld = {
     </div>
   </section>
 
+  {muses.length > 0 && (
+    <section class="section sand home-muses">
+      <div class="wrap">
+        <p class="kicker center">Atelier of Muses</p>
+        <h2 class="h-center">{lang === 'th' ? 'เรื่องจริงจาก muse ของเรา' : 'Real stories from our muses'}</h2>
+        <p class="home-muses-lede">{lang === 'th' ? 'ติดตามการดูแลของแต่ละคนตั้งแต่ครั้งแรก เผยแพร่โดยได้รับความยินยอม' : 'Follow each person’s care from the first visit, shared with their consent.'}</p>
+        <div class="muse-row">
+          {muses.map((m) => (
+            <a class="muse-tile" href={href(lang, `/atelier-of-muses/muse/${m.id}/`)}>
+              {m.data.portrait
+                ? <Img src={m.data.portrait} alt={museName(m.data, lang)} ratio="4 / 5" sizes="(max-width: 700px) 100vw, 320px" />
+                : <div class="img img-empty" style="aspect-ratio:4 / 5"><span>{museName(m.data, lang)}</span></div>}
+              <span class="muse-tile-name">{museName(m.data, lang)}</span>
+              <span class="muse-tile-meta">{museLine(m.id)}</span>
+            </a>
+          ))}
+        </div>
+        <div class="actions center">
+          <a class="btn btn-ghost" href={href(lang, '/atelier-of-muses/')}>{lang === 'th' ? 'ดู Muses และ Case Review ทั้งหมด' : 'See all Muses and Case Reviews'}</a>
+        </div>
+      </div>
+    </section>
+  )}
+
   {articles.length > 0 && (
-    <section class="section sand">
+    <section class={`section ${muses.length ? '' : 'sand'}`}>
       <div class="wrap">
         <h2 class="h-center">{lang === 'th' ? 'เรื่อง Longevity ที่หมออยากเล่า' : 'Longevity notes from our doctors'}</h2>
         <div class="journal">

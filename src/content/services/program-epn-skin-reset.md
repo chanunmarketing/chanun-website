@@ -29,8 +29,8 @@ price_grid:
 prices: []
 suits_th: หลุมสิว รูขุมขนกว้าง ผิวไม่เรียบ ริ้วรอยเล็กๆ ผิวหมองขาดความชุ่มชื้น และหนังศีรษะที่ต้องการการดูแล
 suits_en: Acne scars, large pores, uneven texture, fine lines, dull or dehydrated skin, and a scalp that needs care.
-seo_title_th: "EPN Microneedling Electroporation รักษาหลุมสิว รูขุมขน สุขุมวิท 61"
-seo_title_en: "EPN Microneedling with Electroporation for Acne Scars in Bangkok"
+seo_title_th: "EPN รักษาหลุมสิว รูขุมขน สุขุมวิท 61"
+seo_title_en: "EPN Microneedling for Acne Scars in Bangkok"
 faq:
   - q_th: "EPN คืออะไร"
     a_th: "EPN คือเครื่องที่รวม 2 เทคโนโลยีไว้ในหัวเดียว คือ Microneedling ที่ใช้เข็มขนาดเล็กมากเปิดช่องบนผิว กระตุ้นให้ผิวซ่อมแซมตัวเองและสร้าง Collagen กับ Electroporation ที่ใช้กระแสไฟฟ้าอ่อนๆ ช่วยให้สารบำรุงซึมลงผิวได้ลึกและทั่วถึงขึ้น"

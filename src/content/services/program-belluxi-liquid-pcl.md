@@ -16,8 +16,8 @@ prices:
     note_en: "1 c.c. per box. Most sessions use 1–2 boxes, as the doctor advises"
 suits_th: ผิวที่เริ่มหย่อนและบางลง รูขุมขนกว้าง เนื้อผิวไม่เรียบ ใต้ตาที่ผิวบาง คอที่มีริ้วรอย และผิวกายที่เริ่มหย่อน เช่น ต้นแขนหรือหน้าท้อง สำหรับคนที่อยากให้ผิวแน่นขึ้นจากคอลลาเจนของตัวเอง โดยไม่อยากเติมรูปทรง
 suits_en: Skin that has started to loosen and thin, enlarged pores, uneven texture, thin under-eye skin, lines on the neck, and loosening skin on the body such as the upper arms or abdomen, for people who want firmer skin from their own collagen without adding shape.
-seo_title_th: "Belluxi PCL แบบน้ำ กระตุ้นคอลลาเจน ผิวกระชับ รูขุมขน ใต้ตา คอ สุขุมวิท 61 | Program Belluxi Liquid PCL"
-seo_title_en: "Belluxi Liquid PCL Collagen Stimulator in Bangkok | Program Belluxi Liquid PCL"
+seo_title_th: "Belluxi PCL แบบน้ำ กระตุ้นคอลลาเจน สุขุมวิท 61"
+seo_title_en: "Belluxi Liquid PCL Collagen Stimulator, Bangkok"
 faq:
   - q_th: "Belluxi คืออะไร"
     a_th: "Belluxi เป็น PCL (polycaprolactone) แบบน้ำ ผลิตโดย KBH Care ประเทศเกาหลีใต้ PCL เป็นวัสดุทางการแพทย์ที่ร่างกายค่อยๆ ย่อยสลายได้ทั้งหมด เมื่อฉีดเข้าไป PCL จะกระตุ้นให้ผิวสร้างคอลลาเจนขึ้นมาใหม่ทีละน้อย เพราะเป็นของเหลว จึงกระจายตัวในชั้นผิวได้สม่ำเสมอ เหมาะกับงานดูแลคุณภาพผิวเป็นบริเวณกว้าง"

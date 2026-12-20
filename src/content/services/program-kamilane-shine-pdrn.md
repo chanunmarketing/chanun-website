@@ -21,8 +21,8 @@ prices:
     note_en: "About 7,300 THB per box, a full 3-session course"
 suits_th: ผิวหมอง ผิวขาดน้ำ ผิวที่สีไม่สม่ำเสมอ ริ้วรอยตื้น ผิวที่เริ่มดูโทรมหรือไม่สดใส และคนที่อยากได้ผิวฉ่ำแบบไม่เพิ่ม volume ที่หน้า ใช้ได้ทั้งหน้า คอ และหลังมือ
 suits_en: Dull or dehydrated skin, uneven tone, fine lines, skin that looks tired, and anyone who wants a fresh glow without adding facial volume. Suitable for the face, neck and backs of the hands.
-seo_title_th: "ฉีด PDRN Kamilane Shine สกินบูสเตอร์ผิวฉ่ำ PDRN + HA + B3 สุขุมวิท 61 | Program Kamilane Shine PDRN"
-seo_title_en: "Kamilane Shine PDRN Skin Booster (PDRN + HA + B3) in Bangkok | Program Kamilane Shine PDRN"
+seo_title_th: "ฉีด PDRN Kamilane Shine สกินบูสเตอร์ สุขุมวิท 61"
+seo_title_en: "Kamilane Shine PDRN Skin Booster in Bangkok"
 faq:
   - q_th: "Kamilane Shine คืออะไร มีอะไรอยู่ในหลอด"
     a_th: |

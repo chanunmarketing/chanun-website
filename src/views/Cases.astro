@@ -62,7 +62,7 @@ const t = lang === 'th'
             <article class="program">
               <a class="program-link" href={href(lang, `/atelier-of-muses/muse/${m.id}/`)}>
                 {m.data.portrait
-                  ? <div class="program-media"><Img src={m.data.portrait} alt={museName(m.data, lang)} ratio="4 / 5" /></div>
+                  ? <div class="program-media"><Img src={m.data.portrait} alt={museName(m.data, lang)} ratio="4 / 5" sizes="(max-width: 700px) 100vw, 33vw" /></div>
                   : <div class="case-cover is-empty muse-empty"><span>{museName(m.data, lang)}</span></div>}
                 <h3 class="program-title muse-card-name">{museName(m.data, lang)}</h3>
                 {igHandle(m.data.instagram) && <p class="muse-ig">@{igHandle(m.data.instagram)}</p>}

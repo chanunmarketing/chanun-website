@@ -19,10 +19,10 @@
   "banner_title_en": "Treat the right layer, and the result looks natural.",
   "pillars": [
     {
-      "title_th": "แพทย์ลงมือเองทุกเคส",
-      "title_en": "Hand-finished by your doctor",
-      "text_th": "คุณหมอตรวจ วางแผน และทำเองทุกขั้นตอน แนะนำเฉพาะสิ่งที่คุณต้องการจริง แล้วนัดติดตามผลต่อเนื่อง",
-      "text_en": "Your doctor assesses, plans and performs every treatment, recommends only what you need, and follows up with you over time.",
+      "title_th": "แพทย์วางแผนเองทุกเคส",
+      "title_en": "Every plan starts with your doctor",
+      "text_th": "คุณหมอตรวจและวางแผนให้ทุกคนด้วยตัวเอง แนะนำเฉพาะสิ่งที่คุณต้องการจริง แล้วนัดติดตามผลต่อเนื่อง",
+      "text_en": "Your doctor assesses you and plans your care personally, recommends only what you need, and follows up with you over time.",
       "image": "/uploads/pillar-doctor.jpg"
     },
     {

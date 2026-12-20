@@ -14,8 +14,8 @@ prices:
     note_en: "Starting price, including medicine, consultation and Low-Level Light Therapy · depends on the size and number of patches"
 suits_th: "ผมร่วงเป็นหย่อมกลมหรือรี ขอบชัด หนังศีรษะเรียบ อาจเป็นหย่อมเดียวหรือหลายหย่อม รวมถึงหย่อมที่หนวดหรือคิ้ว ในผู้ใหญ่ที่ผมร่วงไม่เกินครึ่งศีรษะ"
 suits_en: "Round or oval patches of hair loss with clear edges and smooth scalp, single or several, including the beard or eyebrows, in adults with less than half of the scalp affected."
-seo_title_th: "รักษาผมร่วงเป็นหย่อม ฉีดยาเฉพาะจุด Alopecia Areata สุขุมวิท 61"
-seo_title_en: "Alopecia Areata Treatment in Bangkok | Patchy Hair Loss Injections"
+seo_title_th: "รักษาผมร่วงเป็นหย่อม Alopecia Areata สุขุมวิท 61"
+seo_title_en: "Alopecia Areata Treatment in Bangkok"
 faq:
   - q_th: "ผมร่วงเป็นหย่อมเกิดจากอะไร"
     a_th: "ผมร่วงเป็นหย่อม (Alopecia Areata) เป็นภาวะที่ภูมิคุ้มกันของร่างกายไปรบกวนรากผม ผมจึงหลุดเป็นหย่อม พบได้ราว 2% ของคนทั่วโลก และบางคนเริ่มเป็นหลังช่วงเครียด รากผมยังอยู่ ไม่ได้ถูกทำลาย ผมจึงขึ้นใหม่ได้เมื่อการอักเสบสงบลง"

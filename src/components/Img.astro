@@ -1,14 +1,29 @@
 ---
-interface Props { src?: string; alt: string; class?: string; ratio?: string; eager?: boolean; mobile?: string }
-const { src, alt, class: cls = '', ratio = '4 / 5', eager = false, mobile = '' } = Astro.props;
+import sharp from 'sharp';
+import path from 'node:path';
+import { widthsFor, variantPath, optimizable } from '../lib/imgsizes.mjs';
+interface Props { src?: string; alt: string; class?: string; ratio?: string; eager?: boolean; mobile?: string; sizes?: string }
+const { src, alt, class: cls = '', ratio = '4 / 5', eager = false, mobile = '', sizes = '100vw' } = Astro.props;
+
+// Build a WebP srcset for files in /public/uploads. Anything else is used as is.
+async function srcsetFor(s?: string) {
+  if (!optimizable(s)) return '';
+  try {
+    const { width } = await sharp(path.join(process.cwd(), 'public', s!)).metadata();
+    return widthsFor(width!).map((w) => `${variantPath(s!, w)} ${w}w`).join(', ');
+  } catch { return ''; }
+}
+const main = await srcsetFor(src);
+const mob = mobile ? await srcsetFor(mobile) : '';
+const loading = eager ? 'eager' : 'lazy';
 ---
-{src && mobile ? (
+{src ? (
   <picture>
-    <source media="(max-width: 700px)" srcset={mobile} />
-    <img class={`img ${cls}`} src={src} alt={alt} loading={eager ? 'eager' : 'lazy'} decoding="async" style={`aspect-ratio:${ratio}`} />
+    {mobile && mob && <source media="(max-width: 700px)" type="image/webp" srcset={mob} sizes="100vw" />}
+    {mobile && <source media="(max-width: 700px)" srcset={mobile} />}
+    {main && <source type="image/webp" srcset={main} sizes={sizes} />}
+    <img class={`img ${cls}`} src={src} alt={alt} loading={loading} decoding="async" fetchpriority={eager ? 'high' : undefined} style={`aspect-ratio:${ratio}`} />
   </picture>
-) : src ? (
-  <img class={`img ${cls}`} src={src} alt={alt} loading={eager ? 'eager' : 'lazy'} decoding="async" style={`aspect-ratio:${ratio}`} />
 ) : (
   <div class={`img img-empty ${cls}`} role="img" aria-label={alt} style={`aspect-ratio:${ratio}`}><span>CHANUN</span></div>
 )}

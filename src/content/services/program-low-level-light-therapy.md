@@ -24,7 +24,7 @@ prices:
     note_en: "Averages 1,329 THB per session · covers the first 3 months the doctor recommends"
 suits_th: "ผมบางจากพันธุกรรมระยะแรกถึงปานกลาง ผมร่วงง่าย คนที่อยากเสริมผลของการฉีดบำรุงรากผมหรือยาที่ใช้อยู่ หรือคนที่ยังไม่พร้อมฉีด"
 suits_en: "Early to moderate hereditary thinning, easy shedding, anyone who wants to support injections or medication they already use, or people not yet ready for injections."
-seo_title_th: "Low-Level Light Therapy แสงกระตุ้นรากผม ผมบาง สุขุมวิท 61"
+seo_title_th: "แสงกระตุ้นรากผม LLLT ผมบาง สุขุมวิท 61"
 seo_title_en: "Low-Level Light Therapy for Hair Loss in Bangkok"
 faq:
   - q_th: "แสงช่วยเรื่องผมได้จริงไหม"

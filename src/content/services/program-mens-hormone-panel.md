@@ -21,7 +21,7 @@ price_grid:
 prices: []
 suits_th: ผู้ชายวัย 35 ปีขึ้นไป หรือผู้ชายที่เหนื่อยง่าย ไม่มีแรง ความต้องการทางเพศลดลง กล้ามเนื้อลดลง ไขมันหน้าท้องเพิ่ม และผู้ที่อยู่ระหว่างดูแลฮอร์โมนกับแพทย์ที่ต้องตรวจติดตาม
 suits_en: Men aged 35 and over, or men with fatigue, low energy, reduced sex drive, muscle loss or more belly fat, and anyone under a doctor's hormone care who needs follow-up tests.
-seo_title_th: "ตรวจฮอร์โมนเพศชาย Testosterone E2 รู้ผลใน 1 ชั่วโมง สุขุมวิท 61"
+seo_title_th: "ตรวจฮอร์โมนเพศชาย รู้ผลใน 1 ชั่วโมง สุขุมวิท 61"
 seo_title_en: "Men's Hormone Test (Testosterone and E2) in Bangkok"
 faq:
   - q_th: "ฮอร์โมนเพศชายต่ำมีอาการอย่างไร"

@@ -10,7 +10,7 @@ const first = d.price_from || d.prices.find((p: any) => p.price)?.price || '';
 ---
 <article class="program">
   <a href={href(lang, `/services/${s.id}/`)} class="program-link">
-    <div class="program-media"><Img src={img} alt={d.name_en} ratio="4 / 5" /></div>
+    <div class="program-media"><Img src={img} alt={d.name_en} ratio="4 / 5" sizes="(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 25vw" /></div>
     <h3 class="program-title">{d.name_en}</h3>
     {lang === 'th' && d.name_th && <p class="program-th">{d.name_th}</p>}
     <p class="program-summary">{pick(d, 'summary', lang)}</p>

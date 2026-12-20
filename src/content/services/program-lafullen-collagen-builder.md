@@ -20,8 +20,8 @@ prices:
     note_en: "About 15,450 THB per c.c. Can be shared across several areas as the doctor advises"
 suits_th: "ร่องแก้มลึก ร่องข้างปาก ขมับตอบ แก้มหรือคางที่ขาดโครง ใต้ตาที่ผิวบางหรือดูตอบ และคนที่ผิวเริ่มบางลง ต้องการเติม volume ในผิวชั้นกลางพร้อมแก้เนื้อผิว ริ้วรอยตื้น และรูขุมขนในชั้นบน โดยอยากให้ผลอยู่นานกว่าสกินบูสเตอร์ทั่วไป"
 suits_en: "Deep nasolabial folds, marionette lines, hollow temples, or cheeks and chin that lack support. Thin or hollow-looking under-eye skin. Also skin that has started to thin, for people who want volume in the mid layers of the skin while improving texture, fine lines and pores at the surface, with a longer-lasting result than a typical skin booster."
-seo_title_th: "ฟิลเลอร์ PCL Lafullen กระตุ้นคอลลาเจน เติมโครงหน้าและงานผิว สุขุมวิท 61 | Program Lafullen Collagen Builder"
-seo_title_en: "Lafullen PCL Collagen-Stimulating Filler in Bangkok | Program Lafullen Collagen Builder"
+seo_title_th: "ฟิลเลอร์ PCL Lafullen กระตุ้นคอลลาเจน สุขุมวิท 61"
+seo_title_en: "Lafullen PCL Collagen-Stimulating Filler, Bangkok"
 faq:
   - q_th: "Lafullen คืออะไร ต่างจากฟิลเลอร์ HA อย่างไร"
     a_th: "Lafullen เป็นฟิลเลอร์จาก Samyang Holdings ประเทศเกาหลีใต้ ได้รับอนุญาตจาก MFDS เกาหลีในปี 2021 เนื้อฟิลเลอร์คือเม็ด PCL (polycaprolactone) ขนาดเล็กมาก 30% อยู่ในเจล CMC 70% เจลช่วยเติมรูปทรงได้ทันที ส่วนเม็ด PCL ค่อยๆ กระตุ้นให้ผิวสร้างคอลลาเจนรอบๆ ฟิลเลอร์ HA เติมด้วยตัวเจลเป็นหลัก ส่วน Lafullen ใช้ทั้งเจลและคอลลาเจนของคุณเอง"

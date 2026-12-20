@@ -59,8 +59,8 @@ price_grid:
 prices: []
 suits_th: ริ้วรอยหน้าผาก หางตา ระหว่างคิ้ว กรามใหญ่ อยากให้หน้าดูเรียว รูขุมขนกว้างและผิวมัน เหงื่อออกมากที่รักแร้ น่องใหญ่ และไหล่ตึงจาก office syndrome รวมถึงผู้ชายที่อยากดูสดชื่นแต่ยังคมเข้ม
 suits_en: Forehead lines, crow's feet, frown lines, a wide jaw, a slimmer-looking face, large pores and oily skin, heavy underarm sweating, bulky calves and tight shoulders from office syndrome, including men who want to look fresh while staying sharp and masculine.
-seo_title_th: "ฉีดโบทูลินัมท็อกซิน เลือกยี่ห้อได้ เปิดขวดต่อหน้า สุขุมวิท 61"
-seo_title_en: "Botulinum Toxin in Bangkok: Choose Your Brand, Opened in Front of You"
+seo_title_th: "ฉีดโบทูลินัมท็อกซิน เลือกยี่ห้อได้ สุขุมวิท 61"
+seo_title_en: "Botulinum Toxin in Bangkok, Your Choice of Brand"
 faq:
   - q_th: "Botulinum Toxin (โบทูลินัมท็อกซิน) คืออะไร ฉีดตรงไหนได้บ้าง"
     a_th: "Botulinum Toxin ช่วยให้กล้ามเนื้อหรือต่อมที่ฉีดคลายการทำงานลงชั่วคราว ใช้ได้หลายส่วน เช่น ริ้วรอยหน้าผาก หางตา ระหว่างคิ้ว ลดกราม ปรับหน้าให้ดูเรียว ฉีดผิวเพื่อรูขุมขนและความมัน ลดเหงื่อรักแร้ ปรับน่อง และคลายไหล่ คุณหมอปิงปองฉีดได้ทุกส่วน แต่จะประเมินก่อนเสมอว่าจุดไหนควรฉีดและฉีดเท่าไหร่"

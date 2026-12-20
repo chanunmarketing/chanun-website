@@ -63,7 +63,7 @@ price_grid:
 prices: []
 suits_th: คนที่อยากติดตามสุขภาพต่อเนื่องทุก 6 เดือน ไม่ได้ตรวจมานาน กำลังจะเริ่มทำ IV Drip ออกกำลังกายหนัก หรืออยู่ระหว่างปรับอาหารและการใช้ชีวิต
 suits_en: People who want to follow their health every six months, haven't been tested in a while, are starting IV drips, train hard, or are changing their diet and lifestyle.
-seo_title_th: "ตรวจเลือดสุขภาพทุก 6 เดือน รู้ผลใน 1 ชั่วโมง ตับ ไต ไขมัน น้ำตาล สุขุมวิท 61"
+seo_title_th: "ตรวจเลือดสุขภาพ รู้ผลใน 1 ชั่วโมง สุขุมวิท 61"
 seo_title_en: "Blood Test Health Panel, Results in 1 Hour, Bangkok"
 faq:
   - q_th: "ตรวจเลือดสุขภาพที่ CHANUN ต่างจากที่อื่นอย่างไร"

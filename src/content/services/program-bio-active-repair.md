@@ -23,8 +23,8 @@ prices:
     note_en: "Separate tubes for the scalp or the face, same price"
 suits_th: "ผมบาง ผมร่วง หรือเส้นผมเล็กลง และผิวหน้าที่ดูเหนื่อย หมองคล้ำ ขาดความชุ่มชื้น หรืออยากฟื้นฟูผิวด้วยสารจากร่างกายของตัวเอง"
 suits_en: "Thinning hair, shedding or finer hair, and facial skin that looks tired, dull or dehydrated, for people who prefer a treatment made from their own body."
-seo_title_th: "ฉีด PRP ผมบาง ผมร่วง ฟื้นฟูผิวหน้า สุขุมวิท 61 | Program Bio-Active Repair"
-seo_title_en: "PRP for Hair Loss and Skin in Bangkok | Program Bio-Active Repair"
+seo_title_th: "ฉีด PRP ผมบาง ผมร่วง และฟื้นฟูผิว สุขุมวิท 61"
+seo_title_en: "PRP for Hair Loss and Skin in Bangkok"
 faq:
   - q_th: "PRPS คืออะไร ต่างจาก PRP ทั่วไปอย่างไร"
     a_th: "PRPS คือพลาสมาที่มีเกล็ดเลือดเข้มข้น (Platelet-Rich Plasma) เตรียมจากเลือดของคุณเอง เราใช้ระบบ Selphyl จากอเมริกา ซึ่งได้มาตรฐาน CE และผ่านการรับรองจาก FDA สหรัฐอเมริกาเป็นเครื่องมือแพทย์ ระบบนี้แยกเม็ดเลือดแดงและเม็ดเลือดขาวออกเกือบทั้งหมด ได้พลาสมาที่สม่ำเสมอ และมีหลอดแยกสำหรับฉีดหนังศีรษะและฉีดผิวหน้า"
