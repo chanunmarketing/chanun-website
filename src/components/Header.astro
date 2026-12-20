@@ -7,13 +7,15 @@ const { lang, path } = Astro.props;
 const t = ui[lang];
 const other: Lang = lang === 'th' ? 'en' : 'th';
 const hasCases = (await getCases()).length > 0 || (await getMuses()).length > 0;
+// Thai pages get a small Thai hint under each English menu label.
+const th = lang === 'th';
 const links = [
-  { label: t.about, to: '/about/' },
-  { label: t.services, to: '/services/' },
-  { label: t.articles, to: '/articles/' },
-  ...(hasCases ? [{ label: t.muses, to: '/atelier-of-muses/' }] : []),
-  { label: t.membership, to: '/membership/' },
-  { label: t.contact, to: '/contact/' },
+  { label: t.about, sub: th ? 'เกี่ยวกับเรา' : '', to: '/about/' },
+  { label: t.services, sub: th ? 'โปรแกรมและราคา' : '', to: '/services/' },
+  { label: t.articles, sub: th ? 'บทความ' : '', to: '/articles/' },
+  ...(hasCases ? [{ label: t.muses, sub: th ? 'เคสจริง' : '', to: '/atelier-of-muses/' }] : []),
+  { label: t.membership, sub: th ? 'สมาชิก' : '', to: '/membership/' },
+  { label: t.contact, sub: th ? 'ติดต่อเรา' : '', to: '/contact/' },
 ];
 const norm = (p: string) => p.replace(/\/$/, '');
 const isActive = (to: string) => norm(path).startsWith(norm(href(lang, to)));
@@ -26,7 +28,7 @@ const isActive = (to: string) => norm(path).startsWith(norm(href(lang, to)));
     </a>
     <nav class="nav" aria-label="Main">
       {links.map((l) => (
-        <a href={href(lang, l.to)} aria-current={isActive(l.to) ? 'page' : undefined}>{l.label}</a>
+        <a href={href(lang, l.to)} aria-current={isActive(l.to) ? 'page' : undefined}><span class="nav-en">{l.label}</span>{l.sub && <span class="nav-th">{l.sub}</span>}</a>
       ))}
     </nav>
     <div class="header-actions">
@@ -35,7 +37,7 @@ const isActive = (to: string) => norm(path).startsWith(norm(href(lang, to)));
       <details class="menu">
         <summary aria-label={t.menu}><span></span><span></span></summary>
         <div class="menu-panel">
-          {links.map((l) => <a href={href(lang, l.to)}>{l.label}</a>)}
+          {links.map((l) => <a href={href(lang, l.to)}>{l.label}{l.sub && <span class="menu-th"> · {l.sub}</span>}</a>)}
           <a href={site.line_url} target="_blank" rel="noopener">{t.book}</a>
         </div>
       </details>

@@ -42,11 +42,15 @@ const ask = lang === 'th'
       <p class="hero-kicker dark">{t.servicesSub}</p>
       <h1 class="h-page is-latin">{t.services}</h1>
       <p class="lede">{intro}</p>
-      <nav class="chips" aria-label={t.services}>
-        {cats.map((c) => <a class="chip is-latin" href={`#${c.id}`}>{c.label}</a>)}
-      </nav>
     </div>
   </section>
+  <div class="tabbar">
+    <div class="wrap">
+      <nav class="chips cat-tabs" aria-label={t.services}>
+        {cats.map((c) => <a class="chip is-latin" href={`#${c.id}`} data-tab={c.id}>{c.label}</a>)}
+      </nav>
+    </div>
+  </div>
   <div class="wrap services-page">
     {cats.map((c) => (
       <section class="menu-group" id={c.id}>
@@ -109,7 +113,7 @@ const ask = lang === 'th'
           </div>
         )}
         {c.faq.length > 0 && (
-          <div class="faq menu-faq">
+          <div class="faq menu-faq" data-faq={c.id}>
             <h3 class="menu-sub-title is-latin">{lang === 'th' ? `${c.label} · คำถามที่พบบ่อย` : `${c.label} · FAQ`}</h3>
             {c.faq.map((f) => (
               <details>
@@ -119,8 +123,49 @@ const ask = lang === 'th'
             ))}
           </div>
         )}
+        <nav class="other-cats" aria-label={lang === 'th' ? 'หมวดอื่น' : 'Other categories'}>
+          <p class="other-cats-label">{lang === 'th' ? 'ดูหมวดอื่น' : 'Other categories'}</p>
+          <div class="chips">
+            {cats.filter((o) => o.id !== c.id).map((o) => <a class="chip is-latin" href={`#${o.id}`} data-tab={o.id}>{o.label}</a>)}
+          </div>
+        </nav>
       </section>
     ))}
     <p class="fineprint">{pick(site, 'disclaimer', lang)}</p>
   </div>
+  <script>
+    // One category at a time. Without JavaScript every category stays visible and the chips work as anchors.
+    const page = document.querySelector('.services-page');
+    const groups = [...document.querySelectorAll<HTMLElement>('.menu-group')];
+    const tabs = [...document.querySelectorAll<HTMLAnchorElement>('[data-tab]')];
+    const bar = document.querySelector<HTMLElement>('.tabbar');
+    if (page && groups.length > 1) {
+      page.classList.add('tabs-on');
+      const ids = groups.map((g) => g.id);
+      const fromHash = () => {
+        const h = decodeURIComponent(location.hash.slice(1));
+        return ids.find((id) => h === id || h.startsWith(id + '-')) || '';
+      };
+      const show = (id: string, scroll: boolean) => {
+        groups.forEach((g) => { g.hidden = g.id !== id; });
+        tabs.forEach((t) => t.setAttribute('aria-pressed', String(t.dataset.tab === id)));
+        const active = document.querySelector<HTMLElement>(`.cat-tabs [data-tab="${id}"]`);
+        active?.scrollIntoView({ block: 'nearest', inline: 'center' });
+        if (scroll && bar) {
+          const top = bar.getBoundingClientRect().top + window.scrollY - (document.querySelector('.site-header')?.clientHeight ?? 0);
+          if (window.scrollY > top) window.scrollTo({ top, behavior: 'smooth' });
+        }
+      };
+      tabs.forEach((t) => t.addEventListener('click', (e) => {
+        e.preventDefault();
+        const id = t.dataset.tab!;
+        history.replaceState(null, '', `#${id}`);
+        show(id, true);
+      }));
+      const start = fromHash();
+      show(start || ids[0], false);
+      if (start && location.hash.length > start.length + 1) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+      window.addEventListener('hashchange', () => { const id = fromHash(); if (id) show(id, true); });
+    }
+  </script>
 </Base>

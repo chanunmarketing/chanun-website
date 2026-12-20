@@ -49,7 +49,7 @@ body_en: |
   At CHANUN, every plan starts with an assessment of your face. If you would like to know whether Solid Stim suits you, book a consultation with Dr. PP.
 ---
 
-คุณหมอปิงปอง (นพ.ชนัณวัชร์ ธนัชเจริญวิทย์) เพิ่งกลับจาก **Masterclass High Precision Biostimulator** ที่สถาบันโรคผิวหนัง จัดโดย Menarini ร่วมกับ VA Academy หัวข้อหลักคือการฝังเส้นใย P(LA-CL) ด้วยเทคนิค Solid Stim ซึ่ง CHANUN ใช้ดูแลผิวและกรอบหน้าอยู่แล้ว
+คุณหมอปิงปอง (นพ.ชณันวัชร์ ธนัชเจริญวิทย์) เพิ่งกลับจาก **Masterclass High Precision Biostimulator** ที่สถาบันโรคผิวหนัง จัดโดย Menarini ร่วมกับ VA Academy หัวข้อหลักคือการฝังเส้นใย P(LA-CL) ด้วยเทคนิค Solid Stim ซึ่ง CHANUN ใช้ดูแลผิวและกรอบหน้าอยู่แล้ว
 
 คลาสนี้เป็นการอัปเดตเทคนิคแบบลงมือทำ หมอแต่ละคนทำกับคนไข้จริง โดยมีอาจารย์ยืนดูอยู่ข้างเตียงตลอด จบแล้วได้ใบรับรองการเข้าร่วม
 

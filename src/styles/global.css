@@ -611,3 +611,23 @@ html[lang="th"] .muse-tile-name { font-family: var(--f-thai-display); }
   .float-label { display: inline; }
 }
 picture > source { display: none; }
+
+/* The Collection — category tabs */
+.tabbar { position: sticky; top: 78px; z-index: 30; background: color-mix(in srgb, var(--white) 94%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.tabbar .chips { margin: 0; padding: 12px 0; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+.tabbar .chips::-webkit-scrollbar { display: none; }
+.tabbar .chip { white-space: nowrap; flex: none; }
+.other-cats { display: none; margin-top: clamp(40px, 5vw, 64px); padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.tabs-on .other-cats { display: block; }
+.other-cats-label { font-size: 0.85rem; color: var(--muted); margin: 0 0 0.75rem; }
+.other-cats .chips { margin-top: 0; }
+.tabs-on .menu-group { padding-top: clamp(32px, 4vw, 56px); }
+@media (max-width: 700px) { .tabbar { top: 66px; } .tabbar .chip { padding: 0.6rem 0.95rem; min-height: 36px; font-size: 0.86rem; } }
+
+/* Thai hint under English menu labels */
+.nav a { display: inline-flex; flex-direction: column; align-items: center; line-height: 1.15; }
+.nav-th { font-size: 0.68rem; color: var(--on-ink-muted); margin-top: 3px; letter-spacing: 0.02em; }
+.nav a:hover .nav-th, .nav a[aria-current="page"] .nav-th { color: var(--on-ink); }
+.menu-th { color: var(--on-ink-muted); font-size: 0.85em; }
+@media (max-width: 1180px) { .nav { gap: 1.4rem; } }
+.menu-group[hidden] { display: none; }
