@@ -638,6 +638,9 @@ content:
       - { name: transport_th, label: การเดินทาง (TH), type: string }
       - { name: transport_en, label: การเดินทาง (EN), type: string }
       - { name: map_url, label: ลิงก์ Google Maps, type: string }
+      - { name: google_rating, label: "คะแนนรีวิว Google (เช่น 4.9) เว้นว่างเพื่อซ่อน", type: string }
+      - { name: google_reviews, label: "จำนวนรีวิว Google (เช่น 71)", type: string }
+      - { name: google_reviews_url, label: "ลิงก์เมื่อกดดาว (เว้นว่าง = ใช้ลิงก์ Google Maps)", type: string }
       - { name: map_embed, label: "ลิงก์ฝังแผนที่ (Google Maps > แชร์ > ฝังแผนที่ > คัดลอกเฉพาะ src)", type: string }
       - name: hours
         label: เวลาทำการ

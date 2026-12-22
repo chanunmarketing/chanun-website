@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import site from '../data/site.json';
+import GoogleRating from '../components/GoogleRating.astro';
 import { type Lang, pick, ui } from '../lib/i18n';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -16,6 +17,7 @@ const t = ui[lang];
         <a class="btn btn-solid" href={site.line_url} target="_blank" rel="noopener">{t.book}</a>
         <a class="btn btn-line" href={`tel:${site.phone.replace(/\s/g, '')}`}>{t.call} {site.phone}</a>
       </div>
+      <GoogleRating lang={lang} class="contact-rating" />
     </div>
   </section>
   <section class="section section-tight">

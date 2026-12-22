@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Img from '../components/Img.astro';
+import GoogleRating from '../components/GoogleRating.astro';
 import YouTube from '../components/YouTube.astro';
 import ServiceCard from '../components/ServiceCard.astro';
 import ArticleCard from '../components/ArticleCard.astro';
@@ -64,6 +65,7 @@ const jsonld = {
       <p class="hero-kicker">{pick(home, 'hero_kicker', lang)}</p>
       <h1 class="hero-title">{pick(home, 'hero_title', lang)}</h1>
     </div>
+    <GoogleRating lang={lang} tone="light" class="hero-rating" />
   </section>
 
   <section class="welcome sand">

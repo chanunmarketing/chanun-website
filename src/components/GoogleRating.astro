@@ -1,0 +1,27 @@
+---
+import site from '../data/site.json';
+import type { Lang } from '../lib/i18n';
+interface Props { lang: Lang; tone?: 'light' | 'dark'; class?: string }
+const { lang, tone = 'dark', class: cls = '' } = Astro.props;
+const s: any = site;
+const rating = parseFloat(s.google_rating);
+const count = parseInt(s.google_reviews, 10);
+const show = rating > 0 && count > 0;
+const pct = Math.max(0, Math.min(100, (rating / 5) * 100));
+const url = s.google_reviews_url || s.map_url;
+const star = 'M12 2.6l2.8 6.1 6.6.7-4.9 4.5 1.4 6.5L12 17.1l-5.9 3.3 1.4-6.5-4.9-4.5 6.6-.7z';
+const label = lang === 'th'
+  ? `คะแนน ${rating.toFixed(1)} เต็ม 5 จาก ${count} รีวิวบน Google`
+  : `Rated ${rating.toFixed(1)} out of 5 from ${count} Google reviews`;
+---
+{show && (
+  <a class={`g-rating g-rating--${tone} ${cls}`} href={url} target="_blank" rel="noopener" aria-label={label}>
+    <span class="g-stars" aria-hidden="true">
+      <span class="g-stars-row g-stars-empty">{[0,1,2,3,4].map(() => <svg viewBox="0 0 24 24"><path d={star} /></svg>)}</span>
+      <span class="g-stars-row g-stars-full" style={`width:${pct}%`}>{[0,1,2,3,4].map(() => <svg viewBox="0 0 24 24"><path d={star} /></svg>)}</span>
+    </span>
+    <span class="g-score">{rating.toFixed(1)}</span>
+    <span class="g-sep" aria-hidden="true"></span>
+    <span class="g-text">{lang === 'th' ? <>{count} รีวิวบน <span class="is-latin">Google</span></> : <>{count} reviews on Google</>}</span>
+  </a>
+)}
