@@ -46,6 +46,7 @@ avoid_th: "ตั้งครรภ์หรือให้นมบุตร �
 avoid_en: "Pregnancy or breastfeeding; blood disorders or low platelets; blood thinners or antiplatelet drugs (please tell the doctor first); fever or an active infection; wounds, infection or an active skin condition at the area; current cancer treatment or chemotherapy."
 featured: false
 order: 2
+prep_type: "prp"
 published: true
 body_en: |
   **What PRPS is**

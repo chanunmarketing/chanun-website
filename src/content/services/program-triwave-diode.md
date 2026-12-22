@@ -252,6 +252,7 @@ avoid_th: ตั้งครรภ์ ผิวไหม้แดดหรือ
 avoid_en: "Pregnancy; sunburn or recent strong sun exposure; isotretinoin within 6 months; medicines that make the skin light-sensitive; wounds, infection or cold sores in the area; unchecked moles or skin lesions in the area. Please tell the doctor first about keloids, scars, tattoos, or past treatments, topical or oral medicines and lasers."
 featured: false
 order: 1
+prep_type: "none"
 published: true
 body_en: |
   **What is Triwave Diode?**

@@ -62,6 +62,7 @@ avoid_en: "Pregnancy or breastfeeding; G6PD deficiency and kidney disease (for t
 youtube: ""
 featured: false
 order: 2
+prep_type: "iv_plasma"
 published: true
 body_en: |
   **Why pair them**

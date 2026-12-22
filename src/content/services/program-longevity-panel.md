@@ -102,6 +102,7 @@ avoid_th: ไม่มีข้อห้ามเฉพาะ แต่ควร
 avoid_en: "No specific restrictions, but please tell the doctor first if you are pregnant, take blood thinners, have fainted during blood draws, or take regular medicines or supplements, as some can affect the results."
 featured: false
 order: 3
+prep_type: "lab_fasting"
 published: true
 body_en: |
   **Know your body before you plan**

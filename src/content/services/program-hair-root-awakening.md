@@ -56,6 +56,7 @@ avoid_th: "ตั้งครรภ์หรือให้นมบุตร �
 avoid_en: "Pregnancy or breastfeeding; allergy to fish or seafood (PN is derived from salmon DNA); blood disorders or low platelets; blood thinners or antiplatelet drugs (please tell the doctor first); fever or an active infection; wounds, infection or an active skin condition on the scalp; current cancer treatment or chemotherapy; an active autoimmune flare."
 featured: false
 order: 1
+prep_type: "prp"
 published: true
 body_en: |
   **Why hair thins**

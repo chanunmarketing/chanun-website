@@ -94,6 +94,8 @@ avoid_th: ตั้งครรภ์หรือให้นมบุตร โ
 avoid_en: "Pregnancy or breastfeeding; neuromuscular disorders such as myasthenia gravis; allergy to botulinum toxin or any ingredient; infection at the injection site. Please tell the doctor first if you take aminoglycoside antibiotics or blood thinners, or have had botulinum toxin within the last 3 months."
 featured: true
 order: 0
+prep_type: "injectable"
+authentic: true
 published: true
 body_en: |
   **Every area, planned for your face**

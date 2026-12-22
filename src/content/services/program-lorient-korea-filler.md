@@ -69,6 +69,7 @@ avoid_th: ตั้งครรภ์หรือให้นมบุตร แ
 avoid_en: Pregnancy or breastfeeding; allergy to hyaluronic acid or lidocaine-type anaesthetics, or a history of anaphylaxis; infection, inflamed acne or cold sores at the area; a tendency to raised scars; uncontrolled epilepsy; porphyria; non-dissolvable fillers (such as silicone) previously injected in the area. Please tell the doctor first if you take blood thinners, antiplatelet drugs, NSAID painkillers or supplements such as garlic or ginkgo; have an autoimmune condition or take immunosuppressants; have multiple allergies; or have recently had laser or a deep peel.
 featured: true
 order: 4
+prep_type: "injectable"
 published: true
 body_en: |
   Program Lorient Korea Filler is our premium Korean filler, for patients who want a well-made filler on a lighter budget and still want Dr. PP's technique. The price is lower; the way he works is not.

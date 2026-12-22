@@ -57,6 +57,7 @@ avoid_th: ตั้งครรภ์ วางแผนตั้งครรภ
 avoid_en: Pregnancy, planning a pregnancy, or breastfeeding; a pacemaker or other implanted electronic device; metal implants in the area; a wound, skin disease or infection in the area; reduced skin sensation; diabetes; blood cancer or a platelet disorder. Please wait before treatment if you have had botulinum toxin within 3 months, a thread lift within 6 months, ablative laser or a deep peel within 3 months, or isotretinoin within 12 months.
 featured: false
 order: 2
+prep_type: "device"
 published: true
 body_en: |
   Program Exilis Elite Monopolar-RF uses a device that holds the European CE mark and is FDA-cleared in the United States for the treatment of wrinkles. It sends high-frequency radio waves (Monopolar RF) together with ultrasound to warm the deeper skin across the whole face and neck.

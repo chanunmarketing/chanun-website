@@ -43,6 +43,7 @@ avoid_th: "แพ้แสงหรือมีโรคที่ไวต่อ
 avoid_en: "Light sensitivity or a light-sensitive condition; medicines that make skin sensitive to light (please tell the doctor first); wounds, infection or unexplained spots on the scalp; pregnancy (please ask the doctor first)."
 featured: false
 order: 3
+prep_type: "hair_light"
 published: true
 body_en: |
   **How it works**

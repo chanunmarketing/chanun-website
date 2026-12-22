@@ -12,6 +12,7 @@ interface Props {
   image?: string;
   jsonld?: Record<string, any> | Record<string, any>[];
   type?: 'website' | 'article';
+  lineHref?: string;
 }
 const { lang, title, description, image, jsonld, type = 'website' } = Astro.props;
 const path = Astro.url.pathname;
@@ -58,7 +59,7 @@ const t = ui[lang];
     <main id="main"><slot /></main>
     <Footer lang={lang} />
     <div class="float-chat" aria-label={t.book}>
-      <a href={site.line_url} target="_blank" rel="noopener" aria-label={`LINE ${site.line_id}`}><span class="float-line">LINE</span><span class="float-label">{t.book}</span></a>
+      <a href={Astro.props.lineHref || site.line_url} target="_blank" rel="noopener" aria-label={`LINE ${site.line_id}`}><span class="float-line">LINE</span><span class="float-label">{t.book}</span></a>
       <a href={`tel:${site.phone.replace(/\s/g, '')}`} aria-label={`${t.call} ${site.phone}`}>
         <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg><span class="float-label">{t.call}</span>
       </a>

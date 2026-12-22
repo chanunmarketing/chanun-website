@@ -3,9 +3,11 @@ import Base from '../layouts/Base.astro';
 import Img from '../components/Img.astro';
 import YouTube from '../components/YouTube.astro';
 import site from '../data/site.json';
-import { type Lang, href, pick, priceLabel, ui } from '../lib/i18n';
+import { type Lang, href, pick, priceLabel, ui, lineMessageUrl } from '../lib/i18n';
+import ServiceCard from '../components/ServiceCard.astro';
+import prep from '../data/prep.json';
 import { md } from '../lib/md';
-import { catName, getCases, refToId } from '../lib/data';
+import { catName, getCases, getServices, refToId } from '../lib/data';
 interface Props { lang: Lang; s: any }
 const { lang, s } = Astro.props;
 const d = s.data;
@@ -17,14 +19,47 @@ const summary = pick(d, 'summary', lang);
 const related = (await getCases()).filter((c) => c.data.programs.some((r: string) => refToId(r) === s.id)).slice(0, 4);
 const relTitle = lang === 'th' ? 'เคสจริงของโปรแกรมนี้' : 'Real cases with this programme';
 const relRead = lang === 'th' ? 'อ่านบันทึกของคุณหมอ' : "Read the doctor's notes";
+const th = lang === 'th';
+// LINE opens with the programme name already typed, so the team knows which page the patient came from.
+const lineHref = lineMessageUrl(site.line_id, th ? `สนใจ ${d.name_en} อยากนัดปรึกษาคุณหมอ` : `Hi, I'm interested in ${d.name_en} and would like to book a consultation.`);
+const prepList: string[] = d.prep_type && d.prep_type !== 'none' ? ((prep.types as any)[d.prep_type]?.[lang] ?? []) : [];
+const prepTitle = th ? prep.title_th : prep.title_en;
+// Up to 3 related programmes: same skin group first, then same category, then shared "also in".
+const others = (await getServices()).filter((o) => o.id !== s.id);
+const score = (o: any) => {
+  const od = o.data; let n = 0;
+  if (d.subgroup && od.subgroup === d.subgroup) n += 4;
+  if (od.category === d.category) n += 2;
+  const mine = [d.category, d.subgroup, ...(d.also_in ?? [])].filter(Boolean);
+  const theirs = [od.category, od.subgroup, ...(od.also_in ?? [])].filter(Boolean);
+  if (theirs.some((x: string) => mine.includes(x))) n += 1;
+  return n;
+};
+const morePrograms = others.map((o) => ({ o, n: score(o) })).filter((x) => x.n > 0).sort((a, b) => b.n - a.n || a.o.data.order - b.o.data.order).slice(0, 3).map((x) => x.o);
+const hasPrices = (d.price_grid && d.price_grid.rows.length > 0) || d.prices.length > 0;
+const toc = [
+  hasPrices && { id: 'prices', label: th ? 'ราคา' : 'Prices' },
+  (pick(d, 'suits', lang) || pick(d, 'avoid', lang)) && { id: 'suits', label: th ? 'เหมาะกับใคร' : 'Who it suits' },
+  prepList.length > 0 && { id: 'prep', label: th ? 'เตรียมตัวก่อนทำ' : 'Before your visit' },
+  body && { id: 'details', label: th ? 'รายละเอียด' : 'Details' },
+  faq.length > 0 && { id: 'faq', label: th ? 'คำถามที่พบบ่อย' : 'FAQ' },
+  related.length > 0 && { id: 'cases', label: th ? 'เคสจริง' : 'Real cases' },
+].filter(Boolean) as { id: string; label: string }[];
+const fromPrice = d.price_from ? `${t.from} ${priceLabel(d.price_from, lang)}` : '';
 ---
-<Base lang={lang} title={pick(d, 'seo_title', lang) || d.name_en} description={summary} image={d.image} jsonld={faq.length ? {
+<Base lang={lang} title={pick(d, 'seo_title', lang) || d.name_en} description={summary} image={d.image} lineHref={lineHref} jsonld={faq.length ? {
   '@context': 'https://schema.org', '@type': 'FAQPage',
   mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
 } : undefined}>
   <article class="wrap detail">
     <div class="detail-media">
-      <Img src={d.image} alt={d.name_en} ratio="4 / 5" eager />
+      <Img src={d.image} alt={d.name_en} ratio="4 / 5" eager sizes="(max-width: 900px) 100vw, 45vw" />
+      <aside class="book-card" aria-label={t.book}>
+        <p class="book-card-name is-latin">{d.name_en}</p>
+        {fromPrice && <p class="book-card-price">{fromPrice}</p>}
+        <a class="btn btn-solid" href={lineHref} target="_blank" rel="noopener">{th ? 'นัดโปรแกรมนี้ทาง LINE' : 'Book this on LINE'}</a>
+        <a class="book-card-call" href={`tel:${site.phone.replace(/\s/g, '')}`}>{t.call} {site.phone}</a>
+      </aside>
     </div>
     <div class="detail-body">
       <a class="text-link back" href={href(lang, '/services/')}>{t.back}</a>
@@ -32,6 +67,14 @@ const relRead = lang === 'th' ? 'อ่านบันทึกของคุ�
       <h1 class="h-page is-latin">{d.name_en}</h1>
       {lang === 'th' && d.name_th && <p class="detail-th">{d.name_th}</p>}
       <p class="lede">{summary}</p>
+      {toc.length > 2 && (
+        <nav class="detail-toc" aria-label={th ? 'ในหน้านี้' : 'On this page'}>
+          <span class="detail-toc-label">{th ? 'ในหน้านี้' : 'On this page'}</span>
+          {toc.map((x) => <a href={`#${x.id}`}>{x.label}</a>)}
+        </nav>
+      )}
+
+      <div id="prices" class="anchor">
 
       {d.price_grid && d.price_grid.rows.length > 0 && (
         <section class="price-box">
@@ -97,14 +140,34 @@ const relRead = lang === 'th' ? 'อ่านบันทึกของคุ�
         </section>
       )}
 
-      <div class="two-notes">
+      </div>
+
+      {d.authentic && (
+        <section class="authentic">
+          <h2 class="h-small">{th ? 'ของแท้ ตรวจสอบได้' : 'Genuine, and you can check'}</h2>
+          <ul>
+            <li>{th ? 'เปิดกล่องใหม่ต่อหน้าคุณทุกครั้ง' : 'A new box opened in front of you every time'}</li>
+            <li>{th ? 'ดูฉลาก เลขล็อต และวันหมดอายุได้ก่อนฉีด' : 'See the label, lot number and expiry date before the injection'}</li>
+            <li>{th ? 'นำกล่องกลับบ้านได้' : 'Take the box home with you'}</li>
+          </ul>
+        </section>
+      )}
+
+      <div class="two-notes anchor" id="suits">
         {pick(d, 'suits', lang) && <div><h2 class="h-small">{t.suits}</h2><p>{pick(d, 'suits', lang)}</p></div>}
         {pick(d, 'avoid', lang) && <div><h2 class="h-small">{t.avoid}</h2><p>{pick(d, 'avoid', lang)}</p></div>}
       </div>
 
-      {body && <div class="prose" set:html={md(body)} />}
+      {prepList.length > 0 && (
+        <section class="prep anchor" id="prep">
+          <h2 class="h-small">{prepTitle}</h2>
+          <ul>{prepList.map((x) => <li>{x}</li>)}</ul>
+        </section>
+      )}
+
+      {body && <div class="prose anchor" id="details" set:html={md(body)} />}
       {faq.length > 0 && (
-        <section class="faq mt">
+        <section class="faq mt anchor" id="faq">
           <h2 class="h-small">{faqTitle}</h2>
           {faq.map((f: any) => (
             <details>
@@ -116,7 +179,7 @@ const relRead = lang === 'th' ? 'อ่านบันทึกของคุ�
       )}
       {d.youtube && <YouTube url={d.youtube} title={d.name_en} class="mt" />}
       {related.length > 0 && (
-        <section class="mt related-cases">
+        <section class="mt related-cases anchor" id="cases">
           <h2 class="h-small">{relTitle}</h2>
           <ul class="related-list">
             {related.map((c) => (
@@ -133,10 +196,20 @@ const relRead = lang === 'th' ? 'อ่านบันทึกของคุ�
       )}
 
       <div class="actions mt">
-        <a class="btn btn-solid" href={site.line_url} target="_blank" rel="noopener">{t.book}</a>
+        <a class="btn btn-solid" href={lineHref} target="_blank" rel="noopener">{th ? 'นัดโปรแกรมนี้ทาง LINE' : 'Book this on LINE'}</a>
         <a class="btn btn-line" href={`tel:${site.phone.replace(/\s/g, '')}`}>{t.call} {site.phone}</a>
       </div>
       <p class="fineprint">{pick(site, 'disclaimer', lang)}</p>
     </div>
   </article>
+  {morePrograms.length > 0 && (
+    <section class="section sand more-programs">
+      <div class="wrap">
+        <h2 class="h-small more-title">{th ? 'โปรแกรมที่เกี่ยวข้อง' : 'Related programmes'}</h2>
+        <div class="programs programs-3">
+          {morePrograms.map((o) => <ServiceCard s={o} lang={lang} />)}
+        </div>
+      </div>
+    </section>
+  )}
 </Base>

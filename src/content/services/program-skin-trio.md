@@ -47,6 +47,7 @@ avoid_th: ตั้งครรภ์หรือให้นมบุตร แ
 avoid_en: Pregnancy or breastfeeding; allergy to hyaluronic acid, local anaesthetic, or fish and seafood (PN is derived from salmon); infection, inflamed acne or cold sores at the area; a tendency to raised scars. Please tell the doctor first if you take blood thinners or antiplatelet drugs, have an autoimmune condition, or have recently had laser or a deep peel.
 featured: false
 order: 1
+prep_type: "injectable"
 published: true
 body_en: |
   Program Skin Trio is a formula Dr. PP designed around the Triple Derma Layer technique. Instead of booking three separate treatments, three actives that work in different ways are combined in one session, so all three layers of the skin are cared for together, from the surface down to the deep layer where collagen, elastin and the ECM hold the skin up.

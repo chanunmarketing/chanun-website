@@ -50,6 +50,7 @@ avoid_th: ตั้งครรภ์หรือให้นมบุตร ม
 avoid_en: Pregnancy or breastfeeding; an open wound, inflamed acne, a flaring skin condition or infection in the area; metal, a pacemaker or other implanted electronic device; skin laxity so advanced that surgery is the better option. Please tell the doctor first if you have a history of raised or keloid scars, slow wound healing, or are a heavy smoker.
 featured: true
 order: 1
+prep_type: "device"
 published: true
 body_en: |
   HIFU (High-Intensity Focused Ultrasound) gathers ultrasound energy into tiny points that reach the SMAS, the deeper layer that holds the face up. It works deeper than RF, which makes it a good fit for the jawline, cheeks that are starting to drop and the under-chin.

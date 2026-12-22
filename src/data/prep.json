@@ -1,0 +1,160 @@
+{
+  "title_th": "เตรียมตัวก่อนทำ",
+  "title_en": "Before your visit",
+  "types": {
+    "injectable": {
+      "th": [
+        "แจ้งคุณหมอเรื่องยาที่ทานประจำ อาหารเสริม และประวัติแพ้ยาหรือยาชา",
+        "งดแอสไพริน ยาแก้ปวดกลุ่ม NSAIDs น้ำมันปลา วิตามินอี และแปะก๊วย 5–7 วันก่อนทำ เพื่อลดโอกาสช้ำ ถ้าเป็นยาที่แพทย์สั่ง อย่าหยุดเอง ปรึกษาคุณหมอก่อน",
+        "งดแอลกอฮอล์ 24 ชั่วโมงก่อนทำ",
+        "ถ้ามีงานสำคัญ นัดล่วงหน้าอย่างน้อย 2 สัปดาห์ เผื่อเวลาให้รอยช้ำหรืออาการบวมยุบ",
+        "ถ้ามีไข้ เป็นหวัด หรือผิวบริเวณที่จะทำอักเสบหรือเป็นเริม แจ้งเพื่อเลื่อนนัดก่อน",
+        "มาหน้าสดได้เลย หรือล้างหน้าที่คลินิกก่อนทำ"
+      ],
+      "en": [
+        "Tell the doctor about any regular medicines, supplements and allergies, including to local anaesthetic",
+        "Avoid aspirin, NSAID painkillers, fish oil, vitamin E and ginkgo for 5–7 days before, to lower the chance of bruising. If a doctor prescribed it, don't stop on your own; ask us first",
+        "No alcohol for 24 hours before",
+        "If you have an important event, book at least 2 weeks ahead so any bruising or swelling has time to settle",
+        "If you have a fever, a cold, or inflamed skin or a cold sore in the area, let us know so we can reschedule",
+        "Come without make-up, or cleanse at the clinic before treatment"
+      ]
+    },
+    "device": {
+      "th": [
+        "งดยาหรือครีมที่ทำให้ผิวบางหรือระคายเคือง เช่น เรตินอยด์ AHA และ BHA 3–5 วันก่อนทำ",
+        "เลี่ยงไม่ให้ผิวไหม้แดดช่วงก่อนนัด ถ้าผิวยังแดงหรือลอกจากแดด แจ้งเพื่อเลื่อนนัด",
+        "แจ้งคุณหมอถ้าตั้งครรภ์ มีโลหะหรืออุปกรณ์ฝังในร่างกาย หรือเป็นแผลเป็นนูนง่าย",
+        "ถ้าผิวบริเวณที่จะทำอักเสบหรือเป็นเริม แจ้งเพื่อเลื่อนนัดก่อน",
+        "มาหน้าสดได้เลย หรือล้างหน้าที่คลินิกก่อนทำ"
+      ],
+      "en": [
+        "Pause products that thin or irritate the skin, such as retinoids, AHA and BHA, for 3–5 days before",
+        "Avoid sunburn before your visit. If your skin is still red or peeling from the sun, let us know so we can reschedule",
+        "Tell the doctor if you are pregnant, have metal or a device implanted in your body, or scar easily (raised scars)",
+        "If the skin in the area is inflamed or you have a cold sore, let us know so we can reschedule",
+        "Come without make-up, or cleanse at the clinic before treatment"
+      ]
+    },
+    "prp": {
+      "th": [
+        "ทานอาหารและดื่มน้ำให้พอก่อนมา เพราะต้องเจาะเลือดเพื่อเตรียมพลาสมา",
+        "งดแอสไพริน ยาแก้ปวดกลุ่ม NSAIDs น้ำมันปลา และวิตามินอี 5–7 วันก่อนทำ เพราะมีผลต่อการทำงานของเกล็ดเลือด ถ้าเป็นยาที่แพทย์สั่ง ปรึกษาคุณหมอก่อนหยุด",
+        "งดแอลกอฮอล์ 24 ชั่วโมงก่อนทำ",
+        "ถ้าทำที่หนังศีรษะ สระผมให้สะอาดในวันนัด และไม่ใส่เจลหรือสเปรย์จัดแต่งทรง",
+        "แจ้งคุณหมอเรื่องยาที่ทานประจำ โรคเลือด หรือเกล็ดเลือดต่ำ"
+      ],
+      "en": [
+        "Eat and drink enough before you come, as we draw blood to prepare the plasma",
+        "Avoid aspirin, NSAID painkillers, fish oil and vitamin E for 5–7 days before, as they affect how platelets work. If a doctor prescribed it, ask us before stopping",
+        "No alcohol for 24 hours before",
+        "If we are treating the scalp, wash your hair on the day and skip gels and styling sprays",
+        "Tell the doctor about regular medicines, any blood disorder or a low platelet count"
+      ]
+    },
+    "hair": {
+      "th": [
+        "สระผมให้สะอาดในวันนัด และไม่ใส่เจลหรือสเปรย์จัดแต่งทรง",
+        "แจ้งคุณหมอเรื่องยาและยาทาผมที่ใช้อยู่ และโรคประจำตัว เช่น เบาหวาน",
+        "ถ้าตั้งครรภ์หรือให้นมบุตร แจ้งก่อนทำ"
+      ],
+      "en": [
+        "Wash your hair on the day and skip gels and styling sprays",
+        "Tell the doctor about any medicines or scalp treatments you use, and conditions such as diabetes",
+        "Let us know if you are pregnant or breastfeeding"
+      ]
+    },
+    "hair_light": {
+      "th": [
+        "สระผมให้สะอาด และไม่ใส่เจลหรือสเปรย์จัดแต่งทรง เพื่อให้แสงลงถึงหนังศีรษะ",
+        "แจ้งคุณหมอถ้าทานยาหรือใช้ครีมที่ทำให้ผิวไวต่อแสง",
+        "ถ้าตั้งครรภ์ แจ้งก่อนทำ"
+      ],
+      "en": [
+        "Wash your hair and skip gels and styling sprays so the light reaches the scalp",
+        "Tell the doctor if you take medicines or use creams that make skin sensitive to light",
+        "Let us know if you are pregnant"
+      ]
+    },
+    "iv": {
+      "th": [
+        "ทานอาหารเบาๆ และดื่มน้ำก่อนมา จะหาเส้นง่ายขึ้นและไม่หน้ามืด",
+        "แจ้งคุณหมอเรื่องโรคประจำตัว โดยเฉพาะโรคไต โรคหัวใจ หรือภาวะพร่องเอนไซม์ G6PD และยาที่ทานอยู่",
+        "ใส่เสื้อแขนสั้น หรือเสื้อที่พับแขนขึ้นได้ง่าย"
+      ],
+      "en": [
+        "Have a light meal and some water before you come; it makes the vein easier to find and helps prevent dizziness",
+        "Tell the doctor about any conditions, especially kidney or heart disease or G6PD deficiency, and any medicines you take",
+        "Wear short sleeves or sleeves that roll up easily"
+      ]
+    },
+    "iv_plasma": {
+      "th": [
+        "ทานอาหารเบาๆ และดื่มน้ำก่อนมา จะหาเส้นง่ายขึ้นและไม่หน้ามืด",
+        "แจ้งคุณหมอเรื่องโรคประจำตัว โดยเฉพาะโรคไต โรคหัวใจ หรือภาวะพร่องเอนไซม์ G6PD และยาที่ทานอยู่",
+        "ใส่เสื้อแขนสั้น หรือเสื้อที่พับแขนขึ้นได้ง่าย",
+        "มาหน้าสดได้เลย หรือล้างหน้าที่คลินิกก่อนทำ Plasma Prime"
+      ],
+      "en": [
+        "Have a light meal and some water before you come; it makes the vein easier to find and helps prevent dizziness",
+        "Tell the doctor about any conditions, especially kidney or heart disease or G6PD deficiency, and any medicines you take",
+        "Wear short sleeves or sleeves that roll up easily",
+        "Come without make-up, or cleanse at the clinic before Plasma Prime"
+      ]
+    },
+    "lab_fasting": {
+      "th": [
+        "งดอาหาร 8 ชั่วโมงก่อนเจาะเลือด จิบน้ำเปล่าและทานยาประจำได้",
+        "นัดช่วงแรกของวันจะงดอาหารได้ง่ายที่สุด",
+        "แจ้งคุณหมอเรื่องยาและอาหารเสริมที่ทานอยู่",
+        "รู้ผลภายใน 1 ชั่วโมง คุณหมออ่านผลให้ในนัดเดียว"
+      ],
+      "en": [
+        "Fast for 8 hours before the blood test. Sips of water and your regular medicines are fine",
+        "An early appointment makes fasting easiest",
+        "Tell the doctor about the medicines and supplements you take",
+        "Results within an hour, and the doctor goes through them with you in the same visit"
+      ]
+    },
+    "lab": {
+      "th": [
+        "ไม่ต้องงดอาหาร เจาะเลือดได้ทุกเวลาทำการ",
+        "แจ้งคุณหมอเรื่องยาและอาหารเสริมที่ทานอยู่ โดยเฉพาะฮอร์โมนหรือผลิตภัณฑ์เสริมกล้ามเนื้อ",
+        "รู้ผลภายใน 1 ชั่วโมง ถ้าผลต่ำ คุณหมออาจนัดเจาะซ้ำเพื่อยืนยัน"
+      ],
+      "en": [
+        "No fasting needed; we can draw blood at any time during opening hours",
+        "Tell the doctor about medicines and supplements you take, especially hormones or muscle-building products",
+        "Results within an hour. If a result is low, the doctor may repeat the test to confirm"
+      ]
+    },
+    "vitd": {
+      "th": [
+        "ไม่ต้องงดอาหาร",
+        "ถ้ามีผลตรวจวิตามินดีภายใน 3 เดือน นำผลมาด้วย",
+        "แจ้งคุณหมอถ้าทานวิตามินดีหรือแคลเซียมเสริมอยู่ หรือเคยเป็นนิ่วในไต โรคไต หรือแคลเซียมในเลือดสูง"
+      ],
+      "en": [
+        "No fasting needed",
+        "If you have a vitamin D result from the last 3 months, bring it with you",
+        "Tell the doctor if you take vitamin D or calcium supplements, or have had kidney stones, kidney disease or high blood calcium"
+      ]
+    },
+    "scar": {
+      "th": [
+        "แจ้งคุณหมอเรื่องยาที่ทานประจำ และถ้าเป็นแผลเป็นนูนหรือคีลอยด์ง่าย",
+        "งดแอสไพริน ยาแก้ปวดกลุ่ม NSAIDs น้ำมันปลา และวิตามินอี 5–7 วันก่อนทำ ถ้าเป็นยาที่แพทย์สั่ง ปรึกษาคุณหมอก่อนหยุด",
+        "งดเรตินอยด์ AHA และ BHA 3–5 วันก่อนทำ และเลี่ยงไม่ให้ผิวไหม้แดด",
+        "ถ้าเคยทานยารักษาสิวชนิดรับประทานภายใน 12 เดือน แจ้งคุณหมอก่อน",
+        "ถ้ามีงานสำคัญ เผื่อเวลาอย่างน้อย 2 สัปดาห์"
+      ],
+      "en": [
+        "Tell the doctor about regular medicines, and whether you tend to form raised scars or keloids",
+        "Avoid aspirin, NSAID painkillers, fish oil and vitamin E for 5–7 days before. If a doctor prescribed it, ask us before stopping",
+        "Pause retinoids, AHA and BHA for 3–5 days before, and avoid sunburn",
+        "If you have taken oral acne medication in the last 12 months, tell the doctor first",
+        "If you have an important event, allow at least 2 weeks"
+      ]
+    }
+  }
+}

@@ -62,6 +62,7 @@ avoid_th: ตั้งครรภ์หรือให้นมบุตร แ
 avoid_en: "Pregnancy or breastfeeding; allergy to fish or seafood (PDRN is derived from fish DNA); allergy to lidocaine or hyaluronic acid; infection, inflamed acne or cold sores at the area; an active autoimmune flare. Please tell the doctor first if you take blood thinners or antiplatelet drugs, bruise or bleed easily, tend to form raised scars, or have recently had laser or a deep peel."
 featured: false
 order: 3
+prep_type: "injectable"
 published: true
 body_en: |
   Program Kamilane Shine PDRN is for skin that looks dull, dry or uneven, and for anyone who wants a fresh glow without adding volume to the face.

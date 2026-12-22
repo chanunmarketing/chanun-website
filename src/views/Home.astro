@@ -30,6 +30,17 @@ const museLine = (id: string) => {
 };
 const philoImage = doctor?.data.photo || (home as any).philosophy_image;
 const philoAlt = doctor?.data.photo ? pick(doctor.data as any, 'fullname', lang) : pick(home as any, 'philosophy_image_alt', lang);
+// Concern shortcuts into The Collection tabs and sub-tabs.
+const concerns = [
+  { th: 'หน้าหย่อน กรอบหน้าไม่คม', en: 'Sagging & contour', hash: '#lifting' },
+  { th: 'ฝ้า กระ จุดด่างดำ', en: 'Melasma & dark spots', hash: '#skin-pigment' },
+  { th: 'หลุมสิว แผลเป็น', en: 'Acne scars & scars', hash: '#scar' },
+  { th: 'ผิวแห้ง ไม่ฉ่ำ', en: 'Dry, dull skin', hash: '#skin-hydration' },
+  { th: 'ริ้วรอย รูขุมขน', en: 'Lines & pores', hash: '#skin-pore' },
+  { th: 'สิว', en: 'Acne', hash: '#skin-acne' },
+  { th: 'ผมบาง ผมร่วง', en: 'Thinning hair', hash: '#hair' },
+  { th: 'ตรวจสุขภาพ วิตามิน', en: 'Health checks & vitamins', hash: '#wellness' },
+];
 const pillars = (home.pillars ?? []).filter((p: any) => p.title_th || p.title_en);
 const origin = Astro.site?.toString().replace(/\/$/, '');
 const jsonld = {
@@ -63,6 +74,12 @@ const jsonld = {
       <div class="actions">
         <a class="btn btn-ghost" href={href(lang, '/about/')}>{lang === 'th' ? 'รู้จัก CHANUN' : 'Discover CHANUN'}</a>
       </div>
+      <nav class="concerns" aria-label={lang === 'th' ? 'เริ่มจากสิ่งที่คุณกังวล' : 'Start with your concern'}>
+        <p class="concerns-label">{lang === 'th' ? 'เริ่มจากสิ่งที่คุณกังวล' : 'Start with your concern'}</p>
+        <div class="concerns-list">
+          {concerns.map((c) => <a class="concern" href={href(lang, '/services/') + c.hash}>{lang === 'th' ? c.th : c.en}</a>)}
+        </div>
+      </nav>
     </div>
     {home.banner_image && (
       <div class="wrap">

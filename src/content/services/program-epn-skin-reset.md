@@ -56,6 +56,7 @@ avoid_th: ตั้งครรภ์หรือให้นมบุตร ใ
 avoid_en: "Pregnancy or breastfeeding; a pacemaker or other implanted electronic device; metal implants in the area; inflamed acne, cold sores or infection in the area; a tendency to raised or keloid scars. Please tell the doctor first if you take blood thinners, have taken isotretinoin within 6 months, or have recently had laser or a deep peel."
 featured: false
 order: 2
+prep_type: "device"
 published: true
 body_en: |
   **What is EPN?**

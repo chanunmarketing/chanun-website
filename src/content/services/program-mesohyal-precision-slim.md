@@ -42,6 +42,7 @@ avoid_th: ตั้งครรภ์หรือให้นมบุตร แ
 avoid_en: Pregnancy or breastfeeding; allergy to any ingredient; infection or inflamed acne at the area; severe liver or kidney disease; uncontrolled heart disease or epilepsy. Please tell the doctor first if you take blood thinners or antiplatelet drugs, bruise or bleed easily, or have any long-term condition.
 featured: false
 order: 4
+prep_type: "injectable"
 published: true
 body_en: |
   Program Mesohyal Precision Slim reduces fat in specific areas of the face by injection, using Mesohyal from mesoestetic in Spain.

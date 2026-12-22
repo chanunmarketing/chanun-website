@@ -34,6 +34,7 @@ avoid_th: แพ้ส่วนผสมของมาสก์ไฮโดร�
 avoid_en: Allergy to hydrogel mask ingredients or seaweed, and infected skin or wounds the doctor has not yet checked.
 featured: false
 order: 9
+prep_type: "none"
 published: true
 body_en: |
   Program Pure BIM Sterile Mask is a hydrogel mask we use after laser and other treatments. Made in Korea, every sheet is sterilised by electron beam (E-beam) and made without preservatives, so it can go straight onto skin that has just been treated.

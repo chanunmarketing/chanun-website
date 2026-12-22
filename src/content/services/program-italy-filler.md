@@ -57,6 +57,7 @@ avoid_th: ตั้งครรภ์หรือให้นมบุตร แ
 avoid_en: Pregnancy or breastfeeding; allergy to hyaluronic acid or lidocaine-type anaesthetics, or a history of anaphylaxis; infection, inflamed acne or cold sores at the area; a tendency to raised scars; uncontrolled epilepsy; porphyria; non-dissolvable fillers (such as silicone) previously injected in the area. Please tell the doctor first if you take blood thinners, antiplatelet drugs, NSAID painkillers or supplements such as garlic or ginkgo; have an autoimmune condition or take immunosuppressants; have multiple allergies; or have recently had laser or a deep peel.
 featured: true
 order: 3
+prep_type: "injectable"
 published: true
 body_en: |
   Program Definisse Italy Filler uses a filler from Italy with a smooth texture that settles softly into the skin and holds its shape well. It comes in a glass syringe.

@@ -134,6 +134,7 @@ avoid_th: ตั้งครรภ์หรือให้นมบุตร ภ
 avoid_en: "Pregnancy or breastfeeding; G6PD deficiency and kidney disease (for high-dose vitamin C formulas). Please always tell the doctor first if you have a long-term condition such as kidney disease, heart disease or asthma, have ever reacted to injected medicines or vitamins, or take any regular medication."
 featured: false
 order: 1
+prep_type: "iv"
 published: true
 body_en: |
   **Why give vitamins through a vein**

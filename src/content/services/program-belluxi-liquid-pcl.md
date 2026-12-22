@@ -59,6 +59,7 @@ avoid_th: ตั้งครรภ์หรือให้นมบุตร แ
 avoid_en: Pregnancy or breastfeeding; allergy to any ingredient, or a history of anaphylaxis; infection, inflamed acne or cold sores at the area; a tendency to raised scars; an active autoimmune condition; non-dissolvable fillers (such as silicone) previously injected in the area. Please tell the doctor first if you take blood thinners, antiplatelet drugs, NSAID painkillers or supplements such as garlic or ginkgo; bruise or bleed easily; take immunosuppressants; have had another filler in the same area; or have recently had laser or a deep peel.
 featured: false
 order: 4
+prep_type: "injectable"
 published: true
 body_en: |
   Program Belluxi Liquid PCL is for skin that has started to loosen and thin, on the face, under the eyes, on the neck or on the body. It firms the skin from your own collagen, without adding volume.

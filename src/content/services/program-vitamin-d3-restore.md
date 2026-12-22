@@ -60,6 +60,7 @@ avoid_th: แคลเซียมในเลือดสูง เคยเก
 avoid_en: "High blood calcium; previous vitamin D toxicity; severe kidney disease; sarcoidosis. Please talk to the doctor first if you are pregnant or breastfeeding, have had kidney stones, already take high-dose vitamin D or calcium, or take blood thinners."
 featured: false
 order: 4
+prep_type: "vitd"
 published: true
 body_en: |
   **Why vitamin D matters**

@@ -17,6 +17,7 @@ avoid_en: Lots of active acne, currently taking isotretinoin (stop first, as adv
 youtube: ""
 featured: false
 order: 7
+prep_type: "scar"
 published: true
 body_en: |
   Acne scars come in several shapes: ice pick, boxcar and rolling. Each responds to a different method, which is why one technique alone rarely gives a complete result. Treatment usually runs over several sessions and the plan is adjusted as the skin responds.

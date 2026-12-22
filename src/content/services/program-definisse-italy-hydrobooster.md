@@ -53,6 +53,7 @@ avoid_th: ตั้งครรภ์หรือให้นมบุตร แ
 avoid_en: Pregnancy or breastfeeding; allergy to hyaluronic acid or glycerol; infection, inflamed acne or cold sores at the area; a tendency to raised scars; an active autoimmune flare. Please tell the doctor first if you take blood thinners or antiplatelet drugs, bruise or bleed easily, or have recently had laser or a deep peel.
 featured: false
 order: 3
+prep_type: "injectable"
 published: true
 body_en: |
   **About Definisse Italy Hydrobooster**

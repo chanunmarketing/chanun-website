@@ -82,6 +82,7 @@ avoid_th: ตั้งครรภ์ ใส่เครื่องกระต
 avoid_en: "Pregnancy; a pacemaker or other implanted electronic device; metal implants in the area; epilepsy; cold sores or a viral skin infection in the area. Please tell the doctor first if you have a long-term skin condition, light-sensitive skin, or take medicines that make the skin light-sensitive."
 featured: false
 order: 1
+prep_type: "device"
 published: true
 body_en: |
   **What is Plasma Prime?**

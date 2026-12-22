@@ -644,3 +644,34 @@ picture > source { display: none; }
 .menu-group:has(.menu-sub[hidden]) .menu-sub { margin-top: 0; }
 .tabs-on .menu-group, .tabs-on .menu-sub { scroll-margin-top: 190px; }
 @media (max-width: 700px) { .tabs-on .menu-group, .tabs-on .menu-sub { scroll-margin-top: 170px; } }
+
+/* Programme page — contents, booking card, prep, authenticity, related */
+.detail-toc { display: flex; flex-wrap: wrap; gap: 0.4rem 1.1rem; align-items: baseline; margin: 1.2rem 0 0.4rem; padding: 0.9rem 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); font-size: 0.9rem; }
+.detail-toc-label { color: var(--muted); font-size: 0.8rem; letter-spacing: 0.04em; margin-right: 0.2rem; }
+.detail-toc a { color: var(--text); text-decoration: none; border-bottom: 1px solid transparent; }
+.detail-toc a:hover { border-color: var(--text); }
+.anchor { scroll-margin-top: 100px; }
+.book-card { margin-top: 1.25rem; padding: 1.25rem 1.25rem 1.1rem; border: 1px solid var(--line); border-radius: 6px; background: var(--white); display: grid; gap: 0.55rem; }
+.book-card-name { margin: 0; font-size: 1.05rem; }
+.book-card-price { margin: 0; color: var(--accent-ink); font-size: 0.95rem; }
+.book-card .btn { width: 100%; justify-content: center; text-align: center; margin-top: 0.3rem; }
+.book-card-call { font-size: 0.88rem; color: var(--muted); text-align: center; text-decoration: none; }
+.book-card-call:hover { color: var(--text); }
+.prep { margin: 2rem 0; padding: 1.4rem 1.5rem; background: var(--sand, #EEEBE4); border-radius: 6px; }
+.prep ul { margin: 0.6rem 0 0; padding-left: 1.1rem; display: grid; gap: 0.45rem; font-size: 0.97rem; }
+.authentic { margin: 1.5rem 0 0; padding: 1.1rem 1.3rem; border: 1px solid var(--line); border-left: 2px solid var(--accent-ink); border-radius: 4px; }
+.authentic ul { margin: 0.5rem 0 0; padding-left: 1.1rem; display: grid; gap: 0.3rem; font-size: 0.95rem; }
+.more-title { text-align: center; margin-bottom: clamp(24px, 3vw, 40px); }
+@media (max-width: 900px) { .book-card { display: none; } }
+@media (min-width: 901px) {
+  .detail-media { position: static; align-self: stretch; }
+  .book-card { position: sticky; top: 110px; }
+}
+
+/* Home — concern shortcuts */
+.concerns { margin-top: clamp(36px, 5vw, 56px); padding-top: clamp(24px, 3vw, 32px); border-top: 1px solid var(--line); }
+.concerns-label { font-size: 0.85rem; letter-spacing: 0.06em; color: var(--muted); margin: 0 0 1rem; }
+.concerns-list { display: flex; flex-wrap: wrap; gap: 0.6rem; max-width: 860px; }
+.concern { padding: 0.55rem 1.05rem; border: 1px solid var(--line); border-radius: 999px; font-size: 0.92rem; color: var(--text); text-decoration: none; background: var(--white); transition: border-color .2s, background .2s; }
+.concern:hover { border-color: var(--text); }
+@media (max-width: 700px) { .concern { font-size: 0.85rem; padding: 0.5rem 0.85rem; } }

@@ -201,6 +201,29 @@ content:
         description: เลขน้อยขึ้นก่อน
         type: number
         default: 50
+      - name: prep_type
+        label: เตรียมตัวก่อนทำ
+        description: "เลือกชุดคำแนะนำที่ตรงกับหัตถการ ข้อความแก้ได้ที่ src/data/prep.json"
+        type: select
+        options:
+          values:
+            - { value: injectable, label: "งานฉีด (ฟิลเลอร์ โบทูลินัม สกินบูสเตอร์ PCL)" }
+            - { value: device, label: "เครื่อง / เลเซอร์ / HIFU / RF / Plasma" }
+            - { value: prp, label: "PRP / เจาะเลือดเตรียมพลาสมา" }
+            - { value: hair, label: "ฉีดหนังศีรษะ" }
+            - { value: hair_light, label: "แสงกระตุ้นรากผม" }
+            - { value: iv, label: "IV Drip" }
+            - { value: iv_plasma, label: "IV Drip + Plasma Prime" }
+            - { value: lab_fasting, label: "ตรวจเลือด (งดอาหาร)" }
+            - { value: lab, label: "ตรวจเลือด (ไม่ต้องงดอาหาร)" }
+            - { value: vitd, label: "วิตามินดี" }
+            - { value: scar, label: "หลุมสิว / แผลเป็น" }
+            - { value: none, label: "ไม่แสดง" }
+      - name: authentic
+        label: แสดงกล่อง "ของแท้ ตรวจสอบได้"
+        description: "เปิดเฉพาะโปรแกรมที่เปิดกล่องใหม่ต่อหน้าคนไข้และให้นำกล่องกลับบ้านได้"
+        type: boolean
+        default: false
       - name: published
         label: แสดงบนเว็บ
         type: boolean

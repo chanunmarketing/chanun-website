@@ -67,3 +67,8 @@ export function priceLabel(p: string, lang: Lang): string {
   if (m) return `${Number(m[1].replace(/,/g, '')).toLocaleString('en-US')} ${ui[lang].baht}${m[2] ? m[2].replace(/\s+/g, '') : ''}`;
   return v;
 }
+
+// LINE OA link that opens a chat with a message already typed, e.g. the programme name.
+export function lineMessageUrl(lineId: string, text: string) {
+  return `https://line.me/R/oaMessage/${lineId.toLowerCase()}/?${encodeURIComponent(text)}`;
+}

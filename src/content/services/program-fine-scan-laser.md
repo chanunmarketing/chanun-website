@@ -57,6 +57,7 @@ avoid_th: ตั้งครรภ์ ผิวไหม้แดดหรือ
 avoid_en: Pregnancy; sunburn or recent strong sun exposure; infection, heavily inflamed acne or cold sores at the area; a tendency to raised or keloid scars; vitiligo or another active skin condition. Please tell the doctor first if you get cold sores often, have melasma, take oral vitamin-A acne medicine or drugs that make skin sensitive to light, or have recently had laser, a peel or waxing in the area.
 featured: false
 order: 3
+prep_type: "device"
 published: true
 body_en: |
   Program Fine Scan Laser uses a 1550 nm erbium fiber fractional laser of the non-ablative type. It fires very fine beams into the dermis in a grid of tiny dots. Each dot becomes a small column of heat, while the untouched skin around it stays healthy and helps it repair quickly. The skin responds by building new collagen, and the surface is never opened.

@@ -45,6 +45,7 @@ avoid_th: "ผมร่วงเกินครึ่งศีรษะ ผม�
 avoid_en: "Hair loss over more than half the scalp, total scalp or body hair loss, or rapidly spreading patches (these need other treatment; the doctor will assess and advise); children (usually start with creams); pregnancy or breastfeeding (please ask the doctor first); wounds or infection on the scalp; scarring hair loss."
 featured: false
 order: 4
+prep_type: "hair"
 published: true
 body_en: |
   **What alopecia areata is**

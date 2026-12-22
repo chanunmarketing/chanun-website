@@ -44,6 +44,7 @@ avoid_th: ตั้งครรภ์หรือให้นมบุตร ม
 avoid_en: "Pregnancy or breastfeeding; a history of blood clots (in the veins, lungs, heart or brain); a clotting disorder; allergy to the medicine; wounds, infection or cold sores in the area. Please tell the doctor first if you take the contraceptive pill or hormones, smoke, have kidney disease or take blood thinners."
 featured: false
 order: 1
+prep_type: "injectable"
 published: true
 body_en: |
   **Why inject right into the melasma**

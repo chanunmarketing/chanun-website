@@ -50,6 +50,8 @@ const services = defineCollection({
     body_en: str,
     featured: bool(false),
     order: z.number().nullish().transform((v) => v ?? 99),
+    prep_type: str,
+    authentic: bool(false),
     published: bool(true),
   }),
 });

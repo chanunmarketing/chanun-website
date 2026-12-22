@@ -48,6 +48,7 @@ avoid_th: ไม่มีข้อห้ามเฉพาะ แต่ควร
 avoid_en: "No specific restrictions, but please tell the doctor if you use hormones or medicines that affect hormones, take blood thinners, or have fainted during blood draws."
 featured: false
 order: 5
+prep_type: "lab"
 published: true
 body_en: |
   **Why test male hormones**
