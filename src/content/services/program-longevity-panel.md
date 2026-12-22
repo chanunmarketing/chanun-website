@@ -41,7 +41,7 @@ price_grid:
       note_th: "ระดับวิตามินดีในเลือด ดูภาวะขาดวิตามินดี และติดตามผลหลังเสริม"
       note_en: "Vitamin D level, to check for deficiency and follow up after supplementing"
       cells:
-        - { price: "1290" }
+        - { price: "1690" }
     - group_th: "ตรวจเพิ่มเฉพาะรายการ"
       group_en: "Single tests"
       name_th: "CRP"
