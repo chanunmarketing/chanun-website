@@ -37,6 +37,7 @@ avoid_en: "Pregnancy or breastfeeding; allergy to any ingredient; wounds, infect
 featured: false
 order: 2
 prep_type: "injectable"
+authentic: true
 published: true
 body_en: |
   **A formula for melasma, freckles and dark spots**

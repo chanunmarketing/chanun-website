@@ -9,7 +9,7 @@
         "งดแอลกอฮอล์ 24 ชั่วโมงก่อนทำ",
         "ถ้ามีงานสำคัญ นัดล่วงหน้าอย่างน้อย 2 สัปดาห์ เผื่อเวลาให้รอยช้ำหรืออาการบวมยุบ",
         "ถ้ามีไข้ เป็นหวัด หรือผิวบริเวณที่จะทำอักเสบหรือเป็นเริม แจ้งเพื่อเลื่อนนัดก่อน",
-        "มาหน้าสดได้เลย หรือล้างหน้าที่คลินิกก่อนทำ"
+        "แต่งหน้ามาได้ ทีมงานทำความสะอาดผิวให้ก่อนทำหัตถการทุกครั้ง"
       ],
       "en": [
         "Tell the doctor about any regular medicines, supplements and allergies, including to local anaesthetic",
@@ -17,7 +17,7 @@
         "No alcohol for 24 hours before",
         "If you have an important event, book at least 2 weeks ahead so any bruising or swelling has time to settle",
         "If you have a fever, a cold, or inflamed skin or a cold sore in the area, let us know so we can reschedule",
-        "Come without make-up, or cleanse at the clinic before treatment"
+        "Make-up is fine. Our team cleanses your skin before every treatment"
       ]
     },
     "device": {
@@ -26,14 +26,14 @@
         "เลี่ยงไม่ให้ผิวไหม้แดดช่วงก่อนนัด ถ้าผิวยังแดงหรือลอกจากแดด แจ้งเพื่อเลื่อนนัด",
         "แจ้งคุณหมอถ้าตั้งครรภ์ มีโลหะหรืออุปกรณ์ฝังในร่างกาย หรือเป็นแผลเป็นนูนง่าย",
         "ถ้าผิวบริเวณที่จะทำอักเสบหรือเป็นเริม แจ้งเพื่อเลื่อนนัดก่อน",
-        "มาหน้าสดได้เลย หรือล้างหน้าที่คลินิกก่อนทำ"
+        "แต่งหน้ามาได้ ทีมงานทำความสะอาดผิวให้ก่อนทำหัตถการทุกครั้ง"
       ],
       "en": [
         "Pause products that thin or irritate the skin, such as retinoids, AHA and BHA, for 3–5 days before",
         "Avoid sunburn before your visit. If your skin is still red or peeling from the sun, let us know so we can reschedule",
         "Tell the doctor if you are pregnant, have metal or a device implanted in your body, or scar easily (raised scars)",
         "If the skin in the area is inflamed or you have a cold sore, let us know so we can reschedule",
-        "Come without make-up, or cleanse at the clinic before treatment"
+        "Make-up is fine. Our team cleanses your skin before every treatment"
       ]
     },
     "prp": {
@@ -93,13 +93,13 @@
         "ทานอาหารเบาๆ และดื่มน้ำก่อนมา จะหาเส้นง่ายขึ้นและไม่หน้ามืด",
         "แจ้งคุณหมอเรื่องโรคประจำตัว โดยเฉพาะโรคไต โรคหัวใจ หรือภาวะพร่องเอนไซม์ G6PD และยาที่ทานอยู่",
         "ใส่เสื้อแขนสั้น หรือเสื้อที่พับแขนขึ้นได้ง่าย",
-        "มาหน้าสดได้เลย หรือล้างหน้าที่คลินิกก่อนทำ Plasma Prime"
+        "แต่งหน้ามาได้ ทีมงานทำความสะอาดผิวให้ก่อนทำ Plasma Prime"
       ],
       "en": [
         "Have a light meal and some water before you come; it makes the vein easier to find and helps prevent dizziness",
         "Tell the doctor about any conditions, especially kidney or heart disease or G6PD deficiency, and any medicines you take",
         "Wear short sleeves or sleeves that roll up easily",
-        "Come without make-up, or cleanse at the clinic before Plasma Prime"
+        "Make-up is fine. Our team cleanses your skin before Plasma Prime"
       ]
     },
     "lab_fasting": {

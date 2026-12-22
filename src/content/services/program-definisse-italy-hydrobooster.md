@@ -54,6 +54,7 @@ avoid_en: Pregnancy or breastfeeding; allergy to hyaluronic acid or glycerol; in
 featured: false
 order: 3
 prep_type: "injectable"
+authentic: true
 published: true
 body_en: |
   **About Definisse Italy Hydrobooster**

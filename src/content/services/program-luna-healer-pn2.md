@@ -49,6 +49,7 @@ avoid_en: "Pregnancy or breastfeeding; allergy to fish or seafood (PN is derived
 featured: false
 order: 2
 prep_type: "injectable"
+authentic: true
 published: true
 body_en: |
   **About Luna Healer PN2%**

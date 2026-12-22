@@ -58,6 +58,7 @@ avoid_en: Pregnancy or breastfeeding; allergy to hyaluronic acid or lidocaine-ty
 featured: true
 order: 3
 prep_type: "injectable"
+authentic: true
 published: true
 body_en: |
   Program Definisse Italy Filler uses a filler from Italy with a smooth texture that settles softly into the skin and holds its shape well. It comes in a glass syringe.

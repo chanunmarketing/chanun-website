@@ -54,6 +54,7 @@ avoid_en: Pregnancy or breastfeeding; allergy to hyaluronic acid; infection, inf
 featured: false
 order: 2
 prep_type: "injectable"
+authentic: true
 published: true
 body_en: |
   **What is bioremodeling?**

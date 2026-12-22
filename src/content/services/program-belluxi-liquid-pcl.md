@@ -60,6 +60,7 @@ avoid_en: Pregnancy or breastfeeding; allergy to any ingredient, or a history of
 featured: false
 order: 4
 prep_type: "injectable"
+authentic: true
 published: true
 body_en: |
   Program Belluxi Liquid PCL is for skin that has started to loosen and thin, on the face, under the eyes, on the neck or on the body. It firms the skin from your own collagen, without adding volume.

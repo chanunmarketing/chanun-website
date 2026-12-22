@@ -63,6 +63,7 @@ avoid_en: "Pregnancy or breastfeeding; allergy to fish or seafood (PDRN is deriv
 featured: false
 order: 3
 prep_type: "injectable"
+authentic: true
 published: true
 body_en: |
   Program Kamilane Shine PDRN is for skin that looks dull, dry or uneven, and for anyone who wants a fresh glow without adding volume to the face.

@@ -70,6 +70,7 @@ avoid_en: Pregnancy or breastfeeding; allergy to hyaluronic acid or lidocaine-ty
 featured: true
 order: 4
 prep_type: "injectable"
+authentic: true
 published: true
 body_en: |
   Program Lorient Korea Filler is our premium Korean filler, for patients who want a well-made filler on a lighter budget and still want Dr. PP's technique. The price is lower; the way he works is not.

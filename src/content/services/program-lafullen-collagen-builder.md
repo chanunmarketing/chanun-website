@@ -74,6 +74,7 @@ avoid_en: Pregnancy or breastfeeding; allergy to any filler ingredient, or a his
 featured: false
 order: 5
 prep_type: "injectable"
+authentic: true
 published: true
 body_en: |
   Program Lafullen Collagen Builder is for people who want structure that lasts. The filler restores shape on the day, then your skin builds its own collagen to help hold it over the following months.
