@@ -10,20 +10,26 @@ price_grid:
   columns:
     - { th: "ราคา", en: "Price" }
   rows:
-    - name_th: "Vitamin D3 300,000 IU · 1 เข็ม"
-      name_en: "Vitamin D3 300,000 IU · 1 injection"
-      note_th: "สำหรับคนที่มีผลตรวจวิตามินดีล่าสุดแล้ว"
-      note_en: "For those with a recent vitamin D result"
+    - name_th: "ตรวจวิตามินดี"
+      name_en: "Vitamin D test"
+      note_th: "ตรวจระดับวิตามินดีในเลือด รู้ผลภายใน 1 ชั่วโมง ถ้าระดับปกติ คุณหมอจะไม่ฉีด จ่ายเฉพาะค่าตรวจ"
+      note_en: "Blood vitamin D level, results within an hour. If your level is normal, the doctor won't inject and you pay for the test only"
       cells:
-        - { price: "2900" }
+        - { price: "1690" }
     - name_th: "ตรวจวิตามินดี + ฉีด 1 เข็ม"
       name_en: "Vitamin D test + 1 injection"
-      note_th: "ตรวจระดับวิตามินดี รู้ผลภายใน 1 ชั่วโมง แล้วฉีดตามผลในนัดเดียว"
-      note_en: "Vitamin D test with results within an hour, then the injection guided by your result, in one visit"
+      note_th: "ตรวจแล้วฉีดตามผลในนัดเดียว ใช้ราคานี้ทั้งครั้งแรกและตอนตรวจซ้ำที่ 3 เดือนถ้ายังต่ำ"
+      note_en: "Test and injection guided by your result in one visit; the same price applies at the 3-month recheck if your level is still low"
       cells:
-        - { price: "3690" }
-  footnote_th: "ราคาเป็นบาท · ฉีดเมื่อผลเลือดพบว่าวิตามินดีต่ำ ถ้าระดับปกติ คุณหมอจะไม่ฉีด · ตรวจซ้ำที่ 3 เดือน"
-  footnote_en: "Prices in THB · Given only when your blood level is low; if it's normal, the doctor won't inject · Recheck at 3 months"
+        - { price: "3900" }
+    - name_th: "Vitamin D3 300,000 IU · 1 เข็ม"
+      name_en: "Vitamin D3 300,000 IU · 1 injection"
+      note_th: "สำหรับคนที่มีผลตรวจวิตามินดีภายใน 3 เดือน"
+      note_en: "For those with a vitamin D result from the last 3 months"
+      cells:
+        - { price: "2900" }
+  footnote_th: "ราคาเป็นบาท · ฉีดเมื่อผลเลือดพบว่าวิตามินดีต่ำเท่านั้น · ตรวจซ้ำที่ 3 เดือน"
+  footnote_en: "Prices in THB · Given only when your blood level is low · Recheck at 3 months"
 prices: []
 suits_th: คนที่ผลเลือดพบว่าวิตามินดีต่ำ ทากันแดดทุกวัน เลี่ยงแดด ทำงานในอาคาร หรือทานวิตามินดีรายวันไม่สะดวก
 suits_en: People whose blood test shows low vitamin D, who wear sunscreen daily, avoid the sun, work indoors, or find daily vitamin D tablets inconvenient.
