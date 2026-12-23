@@ -3,7 +3,7 @@ name_en: Program Profhilo Italy Bio-Remodeling
 name_th: HA เข้มข้นสองขนาดโมเลกุล ดูแลคุณภาพผิวหน้าและคอ
 category: skin
 subgroup: hydration
-image: ""
+image: /uploads/svc-profhilo.jpg
 summary_th: "ไฮยาลูรอนิกเข้มข้น 64 mg ต่อ 2 c.c. จากอิตาลี รวมโมเลกุลใหญ่กับเล็กไว้ด้วยกันโดยไม่ใช้สารเชื่อม ช่วยให้ผิวอุ้มน้ำ และกระตุ้นให้ผิวสร้างคอลลาเจนกับอีลาสตินเอง คุณหมอเลือกจุดฉีดและเทคนิคตามโครงหน้าและผิวของคุณ ผิวจึงค่อยๆ แน่นและยืดหยุ่นขึ้น"
 summary_en: "Concentrated hyaluronic acid from Italy, 64 mg per 2 ml, combining large and small molecules without chemical cross-linkers. It helps the skin hold water and encourages it to build its own collagen and elastin. Dr. PP chooses the injection points and technique for your face and skin, so it gradually looks firmer and more supple."
 price_from: "18900"
