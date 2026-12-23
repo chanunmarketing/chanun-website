@@ -3,7 +3,7 @@ name_en: Program Plinest PN 40 mg
 name_th: PN-HPT จากอิตาลี ฟื้นคุณภาพผิวหน้า คอ และเนินอก
 category: skin
 subgroup: regeneration
-image: ""
+image: /uploads/svc-plinest.jpg
 summary_th: "PN-HPT 40 mg ต่อ 2 c.c. จาก Mastelli อิตาลี สาย DNA จากปลาเทราต์ที่ผ่านการทำให้บริสุทธิ์สูง ช่วยให้ผิวชุ่มชื้น แข็งแรง และสร้างคอลลาเจนใหม่ได้ดีขึ้น คุณหมอเลือกจุดฉีด ความลึก และเทคนิคตามผิวของคุณ ผิวจึงค่อยๆ เรียบ แน่น และดูสดใสขึ้น"
 summary_en: "PN-HPT, 40 mg per 2 ml, from Mastelli in Italy: highly purified DNA chains from trout. It helps the skin stay hydrated, grow stronger and build new collagen. Dr. PP chooses the points, depth and technique for your skin, so it gradually looks smoother, firmer and brighter."
 price_from: "16900"
