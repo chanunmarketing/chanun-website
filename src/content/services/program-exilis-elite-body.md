@@ -2,7 +2,7 @@
 name_en: Program Exilis Elite Mono-RF For Body
 name_th: Monopolar RF กระชับผิวและสัดส่วน ต้นแขน หน้าท้อง ต้นขา
 category: body
-image: ""
+image: /uploads/svc-exilis-body.jpg
 summary_th: "Monopolar RF ส่งความร้อนลงถึงชั้นไขมันใต้ผิวและชั้นคอลลาเจน ช่วยให้ผิวที่ต้นแขน หน้าท้อง และต้นขาดูกระชับและเรียบขึ้น สัดส่วนดูเข้ารูปขึ้น ไม่มีแผล ไม่ต้องพักฟื้น คุณหมอประเมินบริเวณและตั้งค่าพลังงานตามผิวและรูปร่างของคุณ ทุกครั้งรวม Lapex Low-Level Laser 30 นาที"
 summary_en: "Monopolar RF that heats down to the fat layer and the collagen beneath the skin, helping the upper arms, abdomen and thighs look firmer and smoother and the body look more contoured. No incisions, no downtime. The doctor assesses the area and sets the energy for your skin and shape, and every session includes 30 minutes of Lapex low-level laser."
 price_from: "2900"
@@ -22,6 +22,11 @@ prices:
     price: "3900"
     note_th: รวม Lapex Low-Level Laser 30 นาที
     note_en: Includes 30 minutes of Lapex low-level laser
+  - item_th: หลัง ไขมันขอบบรา หรือสะโพก · 1 ครั้ง
+    item_en: Back, bra line or hips · 1 session
+    price: "2900"
+    note_th: ราคาต่อบริเวณ รวม Lapex Low-Level Laser 30 นาที
+    note_en: Per area; includes 30 minutes of Lapex low-level laser
   - item_th: "Course Privilege · ต้นแขน 4 ครั้ง (ชำระ 3 ครั้ง)"
     item_en: "Course Privilege · upper arms, 4 sessions (pay for 3)"
     price: "8700"
@@ -37,6 +42,11 @@ prices:
     price: "11700"
     note_th: เฉลี่ย 2,925 บาท/ครั้ง
     note_en: About 2,925 THB per session
+  - item_th: "Course Privilege · หลัง ขอบบรา หรือสะโพก 4 ครั้ง (ชำระ 3 ครั้ง)"
+    item_en: "Course Privilege · back, bra line or hips, 4 sessions (pay for 3)"
+    price: "8700"
+    note_th: เฉลี่ย 2,175 บาท/ครั้ง ต่อบริเวณ
+    note_en: About 2,175 THB per session, per area
 suits_th: ไขมันสะสมเฉพาะจุดที่หน้าท้อง เอว ต้นแขน ต้นขา หลัง หรือขอบบรา ที่ดูแลอาหารและออกกำลังกายแล้วยังไม่ลดลงตามที่อยากได้ ผิวที่เริ่มหย่อนหรือไม่เรียบหลังน้ำหนักลด หรือหลังคลอด และคนที่อยากกระชับสัดส่วนโดยไม่ผ่าตัด ไม่มีแผล และกลับไปใช้ชีวิตได้ทันที
 suits_en: Stubborn fat on the abdomen, waist, upper arms, thighs, back or bra line that diet and exercise haven't shifted as much as you'd like; skin that has loosened or become uneven after weight loss or pregnancy; and anyone who wants a more contoured shape without surgery, incisions or time off.
 seo_title_th: "Exilis Elite กระชับสัดส่วน ต้นแขน หน้าท้อง ต้นขา สุขุมวิท 61"
@@ -59,9 +69,9 @@ faq:
     q_en: "What is the Lapex low-level laser included in the programme?"
     a_en: "Lapex is a low-level laser device by Meridian of Korea that does not damage the skin. It is US FDA-cleared to raise tissue temperature, temporarily increase local circulation and relax muscles. The clinic includes 30 minutes after every Exilis Elite session."
   - q_th: "ทำบริเวณอื่นนอกจากต้นแขน หน้าท้อง และต้นขาได้ไหม"
-    a_th: "ได้ เช่น หลัง ไขมันขอบบรา และสะโพก ราคาขึ้นกับขนาดพื้นที่ คุณหมอประเมินให้ก่อน หรือสอบถามทาง LINE ได้"
+    a_th: "ได้ หลัง ไขมันขอบบรา และสะโพก ราคาบริเวณละ 2,900 บาทต่อครั้ง ถ้าอยากทำบริเวณอื่นนอกจากนี้ คุณหมอประเมินให้ก่อน หรือสอบถามทาง LINE ได้"
     q_en: "Can other areas be treated?"
-    a_en: "Yes, such as the back, bra line and hips. The price depends on the size of the area; the doctor assesses it first, or you can ask us on LINE."
+    a_en: "Yes. The back, bra line and hips are 2,900 THB per area per session. For other areas, the doctor assesses first, or you can ask us on LINE."
 avoid_th: ตั้งครรภ์ วางแผนตั้งครรภ์ หรือให้นมบุตร ใส่เครื่องกระตุ้นหัวใจหรืออุปกรณ์อิเล็กทรอนิกส์ฝังในร่างกาย มีโลหะฝังในบริเวณที่จะทำ (รวมถึงห่วงคุมกำเนิดชนิดโลหะ ถ้าทำหน้าท้อง ควรแจ้งคุณหมอ) มีแผล โรคผิวหนัง หรือการติดเชื้อบริเวณที่จะทำ ผิวรับความรู้สึกผิดปกติ เบาหวานที่ยังคุมไม่ได้ มะเร็ง ภาวะเลือดออกผิดปกติหรือความผิดปกติของเกล็ดเลือด และเพิ่งผ่าตัดบริเวณที่จะทำ
 avoid_en: Pregnancy, planning a pregnancy, or breastfeeding; a pacemaker or other implanted electronic device; metal implants in the area (tell the doctor about a metal IUD if the abdomen is being treated); a wound, skin disease or infection in the area; reduced skin sensation; poorly controlled diabetes; cancer; a bleeding or platelet disorder; recent surgery in the area.
 featured: false
