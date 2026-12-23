@@ -65,7 +65,7 @@ body_en: |
 
   Most creams do not reach the deeper dermis. Caring for the ECM therefore means two things: protecting it from breaking down, and prompting the body to rebuild it. At CHANUN the doctor groups the options into three.
 
-  ![ECM remodeling at CHANUN Clinic](/uploads/article-ecm-remodeling.jpg)
+  ![ECM remodeling at CHANUN Clinic](/uploads/article-ecm-remodeling-v2.jpg)
 
   1. **Restoring tension in the deep layer.** Collagen stimulators such as PCL ([Program Lafullen Collagen Builder](/en/services/program-lafullen-collagen-builder/), [Program Belluxi Liquid PCL](/en/services/program-belluxi-liquid-pcl/)) give cells a framework to hold on to, and the body builds collagen around it. A study of HA filler in sun-damaged skin found the same idea at work: stretching the fibroblasts prompted them to make new collagen.
   2. **Restoring the cells' environment.** PN and PDRN ([Program Vitaran PN2%](/en/services/program-vitaran-pn2/), [Program Luna Healer PN2%](/en/services/program-luna-healer-pn2/), [Program Kamilane Shine PDRN](/en/services/program-kamilane-shine-pdrn/)) calm inflammation and supply building blocks that cells use to repair.
@@ -122,7 +122,7 @@ body_en: |
 
 ครีมส่วนใหญ่ซึมไปไม่ถึงชั้นหนังแท้ส่วนลึก การดูแล ECM จึงมี 2 ทาง คือป้องกันไม่ให้มันพังเร็ว และกระตุ้นให้ร่างกายสร้างใหม่ ที่ CHANUN คุณหมอแบ่งตัวเลือกเป็น 3 กลุ่ม
 
-![ECM Remodeling ที่ CHANUN Clinic](/uploads/article-ecm-remodeling.jpg)
+![ECM Remodeling ที่ CHANUN Clinic](/uploads/article-ecm-remodeling-v2.jpg)
 
 1. **คืนแรงตึงให้ชั้นลึก** สารกระตุ้นคอลลาเจนอย่าง PCL ([Program Lafullen Collagen Builder](/services/program-lafullen-collagen-builder/), [Program Belluxi Liquid PCL](/services/program-belluxi-liquid-pcl/)) เป็นโครงให้เซลล์ยึดเกาะ ร่างกายจะค่อยๆ สร้างคอลลาเจนรอบๆ มีงานวิจัยฉีด HA ในผิวที่ถูกแดดทำร้ายพบหลักการเดียวกัน คือเมื่อไฟโบรบลาสต์ถูกยืดออก มันจะเริ่มสร้างคอลลาเจนใหม่
 2. **ฟื้นสภาพแวดล้อมของเซลล์** PN และ PDRN ([Program Vitaran PN2%](/services/program-vitaran-pn2/), [Program Luna Healer PN2%](/services/program-luna-healer-pn2/), [Program Kamilane Shine PDRN](/services/program-kamilane-shine-pdrn/)) ช่วยลดการอักเสบ และเป็นวัตถุดิบให้เซลล์ใช้ซ่อมแซมตัวเอง
