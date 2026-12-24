@@ -2,7 +2,7 @@
 name_en: Program Metabolic Care
 name_th: ดูแลน้ำหนักและเมตาบอลิซึมกับคุณหมอ
 category: wellness
-image: ""
+image: /uploads/svc-metabolic-care.jpg
 summary_th: "ดูแลน้ำหนักโดยมีคุณหมออยู่ด้วยตั้งแต่นัดแรก เริ่มจากตรวจร่างกายและตรวจเลือดดูน้ำตาล ไขมัน ตับ และไต แล้วคุณหมอวางแผนเรื่องอาหาร การขยับร่างกาย และการนอนให้เข้ากับชีวิตของคุณ พร้อมนัดติดตามผลต่อเนื่อง"
 summary_en: "Weight care with a doctor from the first visit. It starts with an examination and blood tests for sugar, lipids, liver and kidneys, then the doctor plans food, movement and sleep around your life, with regular follow-up."
 price_from: "2080"
