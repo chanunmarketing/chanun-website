@@ -3,7 +3,7 @@ name_en: Program Re2O Korea ECM Booster
 name_th: เติม ECM ให้ผิวโดยตรง ผิวแน่น เรียบ และชุ่มชื้นขึ้น
 category: skin
 subgroup: regeneration
-image: ""
+image: /uploads/svc-re2o.jpg
 summary_th: "Re2O เป็นเมทริกซ์ผิว (ECM) ที่ผ่านการขจัดเซลล์ออกแล้ว มีคอลลาเจนและอีลาสตินเป็นหลัก ฉีดเข้าชั้นหนังแท้เพื่อเติมโครงสร้างผิวโดยตรง คุณหมอผสมไฮยาลูรอนิกแบบไม่เชื่อมโมเลกุลให้ทุกเคส และเลือกจุดกับความลึกตามผิวของคุณ ผิวจึงค่อยๆ แน่น เรียบ และอิ่มน้ำขึ้น"
 summary_en: "Re2O is a dermal matrix (ECM) with the cells removed, made mostly of collagen and elastin. Injected into the dermis, it adds skin structure directly. Dr. PP mixes it with non-cross-linked hyaluronic acid in every case and chooses the points and depth for your skin, so it gradually looks firmer, smoother and better hydrated."
 price_from: "16900"
