@@ -760,3 +760,35 @@ picture > source { display: none; }
   .edit-lead-body { padding: 4px 8px 10px; }
   .edit-lead .edit-lead-text { -webkit-line-clamp: 3; }
 }
+
+/* The Atelier Privileges */
+.priv-kicker { font-family: var(--f-display); letter-spacing: 0.18em; text-transform: uppercase; font-size: 0.72rem; color: var(--accent-ink); margin: 0 0 0.5rem; }
+.priv-month { margin-bottom: 0.5rem; }
+.priv-chips { margin: 1.4rem 0 0.4rem; }
+.priv-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(24px, 3vw, 44px); margin-top: clamp(28px, 3.4vw, 44px); }
+.priv-card { display: flex; flex-direction: column; }
+.priv-card[hidden] { display: none; }
+.priv-poster { display: block; padding: 0; border: 0; background: none; cursor: zoom-in; border-radius: 6px; overflow: hidden; box-shadow: 0 14px 34px -22px rgba(30, 35, 55, .5); }
+.priv-poster .img { width: 100%; object-fit: cover; transition: transform .6s ease; }
+.priv-poster:hover .img { transform: scale(1.02); }
+.priv-body { padding-top: 1.1rem; display: flex; flex-direction: column; flex: 1; }
+.priv-cat { font-family: var(--f-display); letter-spacing: 0.12em; text-transform: uppercase; font-size: 0.7rem; color: var(--muted); margin: 0 0 0.4rem; }
+.priv-name { font-size: 1.2rem; line-height: 1.35; margin: 0; }
+.priv-price { margin: 0.5rem 0 0; font-size: 1rem; color: var(--accent-ink); }
+.priv-details { margin: 0.5rem 0 0; font-size: 0.9rem; line-height: 1.7; color: var(--muted); }
+.priv-until { margin: 0.6rem 0 0; font-size: 0.85rem; color: var(--text); }
+.priv-actions { margin-top: auto; padding-top: 1rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1.2rem; }
+.priv-empty { margin-top: 1.5rem; color: var(--muted); }
+.priv-course-list { list-style: none; margin: 1.5rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 clamp(24px, 4vw, 64px); }
+.priv-course-list > li { padding: 1.1rem 0; border-top: 1px solid var(--line); break-inside: avoid; }
+.priv-course-name { font-family: var(--f-display); font-size: 1.08rem; color: var(--text); text-decoration: none; }
+.priv-course-name:hover { color: var(--accent-ink); }
+.priv-course-list ul { list-style: none; margin: 0.5rem 0 0; padding: 0; }
+.priv-course-row { display: flex; justify-content: space-between; gap: 1rem; font-size: 0.92rem; padding: 0.25rem 0; }
+.priv-course-row small { display: block; color: var(--muted); font-size: 0.82rem; }
+.priv-course-price { white-space: nowrap; }
+.priv-circle-inner { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem 3rem; flex-wrap: wrap; border: 1px solid var(--line); border-radius: 8px; padding: clamp(24px, 3vw, 40px); }
+.priv-circle-inner .h-section { margin-bottom: 0.4rem; }
+@media (max-width: 1000px) { .priv-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .priv-grid, .priv-course-list { grid-template-columns: 1fr; } }
+.edit-priv { display: block; color: var(--accent-ink); margin-top: 0.5rem; }

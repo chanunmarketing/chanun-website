@@ -315,6 +315,58 @@ content:
         options:
           format: markdown
 
+  - name: privileges
+    label: "Privileges (สิทธิ์ประจำเดือน)"
+    type: collection
+    path: src/content/privileges
+    filename: "{fields.slug}.md"
+    view:
+      fields: [title_th, end, published]
+      primary: title_th
+      sort: [order, end]
+      default:
+        sort: order
+        order: asc
+    fields:
+      - name: slug
+        label: ชื่อไฟล์
+        description: "ภาษาอังกฤษตัวเล็ก ใช้ - แทนช่องว่าง เช่น 2027-01-re2o-set"
+        type: string
+        required: true
+        pattern:
+          regex: "^[a-z0-9-]+$"
+          message: ใช้ได้เฉพาะ a-z 0-9 และ -
+      - { name: title_th, label: ชื่อชุด (TH), description: "ขึ้นต้นด้วย Program เช่น Program Re2O Full Atelier Set", type: string, required: true }
+      - { name: title_en, label: ชื่อชุด (EN), type: string }
+      - { name: poster, label: "โปสเตอร์ (แนวตั้ง 4:5 เช่น 1080 × 1350 px)", description: "ใช้โปสเตอร์ที่ผ่าน สบส. แล้ว ห้ามมีราคาขีดฆ่า ลด ฟรี แถม", type: image }
+      - name: category
+        label: หมวด
+        type: select
+        options:
+          values:
+            - { value: lifting, label: Facial Contour }
+            - { value: skin, label: Derma Longevity }
+            - { value: scar, label: Scar Revision }
+            - { value: hair, label: Hair & Scalp }
+            - { value: body, label: Figure Contour }
+            - { value: wellness, label: Longevity Wellness }
+      - name: program
+        label: ลิงก์ไปหน้าโปรแกรม (ไม่ใส่ก็ได้)
+        type: reference
+        options:
+          collection: services
+          value: "{path}"
+          label: "{name_en}"
+      - { name: price_th, label: ราคา (TH), description: "เช่น Course Privilege 23,900 บาท (ห้ามใส่ราคาปกติเทียบ)", type: string }
+      - { name: price_en, label: ราคา (EN), type: string }
+      - { name: details_th, label: ในชุดมี / เงื่อนไขสั้นๆ (TH), type: text }
+      - { name: details_en, label: ในชุดมี / เงื่อนไขสั้นๆ (EN), type: text }
+      - { name: line_keyword, label: คำให้พิมพ์ใน LINE, description: "เช่น RE2O", type: string }
+      - { name: start, label: วันเริ่ม, description: "ก่อนวันนี้จะยังไม่ขึ้นเว็บ", type: date }
+      - { name: end, label: วันหมดเขต, description: "เลยวันนี้การ์ดจะหายเอง", type: date }
+      - { name: order, label: ลำดับ, description: "เลขน้อยขึ้นก่อน", type: number, default: 10 }
+      - { name: published, label: แสดงบนเว็บ, type: boolean, default: false }
+
   - name: muses
     label: Atelier of Muses · Muses (รายคน)
     type: collection

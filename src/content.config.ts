@@ -135,4 +135,24 @@ const cases = defineCollection({
   }),
 });
 
-export const collections = { services, articles, doctors, cases, muses };
+const privileges = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/privileges' }),
+  schema: z.object({
+    title_th: z.string(),
+    title_en: str,
+    poster: str,
+    category: str,
+    program: str,
+    price_th: str,
+    price_en: str,
+    details_th: str,
+    details_en: str,
+    line_keyword: str,
+    start: z.coerce.date().nullish(),
+    end: z.coerce.date().nullish(),
+    order: z.number().nullish().transform((v) => v ?? 10),
+    published: bool(false),
+  }),
+});
+
+export const collections = { services, articles, doctors, cases, muses, privileges };

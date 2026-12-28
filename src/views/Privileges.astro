@@ -1,0 +1,152 @@
+---
+import Base from '../layouts/Base.astro';
+import Img from '../components/Img.astro';
+import Lightbox from '../components/Lightbox.astro';
+import site from '../data/site.json';
+import cats from '../data/categories.json';
+import { type Lang, href, pick, priceLabel, ui } from '../lib/i18n';
+import { getPrivileges, getServices, refToId } from '../lib/data';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const th = lang === 'th';
+const t = ui[lang];
+const services = await getServices();
+const today = new Date(); today.setHours(0, 0, 0, 0);
+// Hide finished offers at build time too (the script below re-checks in the browser).
+const items = (await getPrivileges()).filter((p) => !p.data.end || p.data.end >= today);
+const catName = (id: string) => (cats as any).categories.find((c: any) => c.id === id)?.name || '';
+const usedCats = [...new Set(items.map((p) => p.data.category).filter(Boolean))];
+const iso = (d?: Date | null) => (d ? d.toISOString().slice(0, 10) : '');
+const fmt = (d?: Date | null) => d ? d.toLocaleDateString(th ? 'th-TH-u-ca-buddhist' : 'en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Bangkok' }) : '';
+const monthLabel = today.toLocaleDateString(th ? 'th-TH-u-ca-buddhist' : 'en-GB', { month: 'long', year: 'numeric', timeZone: 'Asia/Bangkok' });
+const lineUrl = site.line_url;
+// Course Privilege rows already written on each program page.
+const courses = services
+  .map((s) => ({ s, rows: (s.data.prices ?? []).filter((r: any) => /Course Privilege/i.test(r.item_th || r.item_en || '') && r.price) }))
+  .filter((x) => x.rows.length);
+const title = 'The Atelier Privileges';
+const intro = th
+  ? 'สิทธิ์สำหรับคอร์สและชุดดูแลพิเศษของแต่ละเดือน ทุกชุดเริ่มจากคุณหมอประเมินก่อน แล้วปรับให้พอดีกับคุณ'
+  : 'Course privileges and special care sets for the month. Every set starts with a doctor’s assessment, then is fitted to you.';
+---
+<Base lang={lang} title={title} description={intro}>
+  <section class="page-head sand">
+    <div class="wrap">
+      <p class="hero-kicker dark">Privileges</p>
+      <h1 class="h-page is-latin">{title}</h1>
+      <p class="lede">{intro}</p>
+      <div class="actions">
+        <a class="btn btn-solid" href={lineUrl} target="_blank" rel="noopener">{th ? `สอบถามทาง LINE ${site.line_id}` : `Ask on LINE ${site.line_id}`}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-tight priv">
+    <div class="wrap">
+      <p class="priv-kicker">The Monthly Edit</p>
+      <h2 class="h-section priv-month">{th ? 'สิทธิ์ประจำเดือน' : 'Privileges for'} <span data-month>{monthLabel}</span></h2>
+
+      {usedCats.length > 1 && (
+        <div class="chips priv-chips" role="group" aria-label={th ? 'เลือกหมวด' : 'Filter by category'}>
+          <button class="chip" type="button" data-cat="" aria-pressed="true">{th ? 'ทั้งหมด' : 'All'}</button>
+          {usedCats.map((c) => <button class="chip is-latin" type="button" data-cat={c} aria-pressed="false">{catName(c)}</button>)}
+        </div>
+      )}
+
+      <div class="priv-grid">
+        {items.map((p) => {
+          const d = p.data;
+          const prog = d.program ? services.find((s) => s.id === refToId(d.program)) : undefined;
+          const name = pick(d as any, 'title', lang);
+          return (
+            <article class="priv-card" data-cat={d.category} data-start={iso(d.start)} data-end={iso(d.end)}>
+              <button class="priv-poster" type="button" data-lightbox={d.poster} data-caption={name} aria-label={name}>
+                <Img src={d.poster} alt={name} ratio="4 / 5" sizes="(max-width: 700px) 100vw, 33vw" />
+              </button>
+              <div class="priv-body">
+                {d.category && <p class="priv-cat">{catName(d.category)}</p>}
+                <h3 class="priv-name">{name}</h3>
+                {pick(d as any, 'price', lang) && <p class="priv-price">{pick(d as any, 'price', lang)}</p>}
+                {pick(d as any, 'details', lang) && <p class="priv-details">{pick(d as any, 'details', lang)}</p>}
+                {d.end && <p class="priv-until">{th ? 'ถึง' : 'Until'} {fmt(d.end)}</p>}
+                <div class="priv-actions">
+                  <a class="btn btn-solid btn-sm" href={lineUrl} target="_blank" rel="noopener">
+                    {d.line_keyword ? (th ? `ทัก LINE พิมพ์ "${d.line_keyword}"` : `LINE us: type "${d.line_keyword}"`) : (th ? 'ทัก LINE' : 'Ask on LINE')}
+                  </a>
+                  {prog && <a class="text-link" href={href(lang, `/services/${prog.id}/`)}>{th ? 'ดูรายละเอียดโปรแกรม' : 'Program details'}</a>}
+                </div>
+              </div>
+            </article>
+          );
+        })}
+      </div>
+      <p class="priv-empty" hidden={items.length > 0}>
+        {th ? 'สิทธิ์ของเดือนนี้กำลังจะมา ระหว่างนี้ดู Course Privilege ด้านล่าง หรือทัก LINE ถามคุณหมอได้เลย' : 'This month’s privileges are on their way. Meanwhile, see the course privileges below or message us on LINE.'}
+      </p>
+    </div>
+  </section>
+
+  {courses.length > 0 && (
+    <section class="section sand priv-courses">
+      <div class="wrap">
+        <p class="priv-kicker">Course Privilege</p>
+        <h2 class="h-section">{th ? 'ราคาคอร์สของแต่ละโปรแกรม' : 'Course prices by program'}</h2>
+        <ul class="priv-course-list">
+          {courses.map(({ s, rows }) => (
+            <li>
+              <a class="priv-course-name" href={href(lang, `/services/${s.id}/`)}>{s.data.name_en}</a>
+              <ul>
+                {rows.map((r: any) => (
+                  <li class="priv-course-row">
+                    <span>{pick(r, 'item', lang)}{pick(r, 'note', lang) && <small>{pick(r, 'note', lang)}</small>}</span>
+                    <span class="priv-course-price">{priceLabel(r.price, lang)}</span>
+                  </li>
+                ))}
+              </ul>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
+
+  <section class="section priv-circle">
+    <div class="wrap priv-circle-inner">
+      <div>
+        <p class="priv-kicker">The Atelier Circle</p>
+        <h2 class="h-section">{th ? 'ราคาสมาชิกสำหรับคนไข้ของเรา' : 'Member pricing for our patients'}</h2>
+        <p class="muted">{th ? 'สะสมดาวทุกครั้งที่ดูแลกับเรา รายละเอียดสิทธิ์ดูได้ในบัตรสมาชิกบน LINE' : 'Collect stars every visit. Full details are on your membership card in LINE.'}</p>
+      </div>
+      <a class="btn btn-ghost" href={href(lang, '/membership/')}>{th ? 'ดู The Atelier Circle' : 'See The Atelier Circle'}</a>
+    </div>
+    <div class="wrap"><p class="fineprint">{th ? 'ทุกสิทธิ์ต้องผ่านการประเมินจากแพทย์ก่อน เงื่อนไขเป็นไปตามที่คลินิกกำหนด ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล' : 'Every privilege requires a doctor’s assessment first. Terms set by the clinic apply. Results vary from person to person.'}</p></div>
+  </section>
+  <Lightbox />
+</Base>
+
+<script>
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  const ymd = (d: Date) => d.toISOString().slice(0, 10);
+  const now = new Date(today.getTime() - today.getTimezoneOffset() * 60000);
+  const todayStr = ymd(now);
+  const cards = [...document.querySelectorAll<HTMLElement>('.priv-card')];
+  cards.forEach((c) => {
+    const s = c.dataset.start, e = c.dataset.end;
+    if ((s && s > todayStr) || (e && e < todayStr)) c.remove();
+  });
+  const live = () => [...document.querySelectorAll<HTMLElement>('.priv-card')];
+  const empty = document.querySelector<HTMLElement>('.priv-empty');
+  if (empty) empty.hidden = live().length > 0;
+  const m = document.querySelector<HTMLElement>('[data-month]');
+  if (m) {
+    const th = document.documentElement.lang === 'th';
+    m.textContent = new Date().toLocaleDateString(th ? 'th-TH-u-ca-buddhist' : 'en-GB', { month: 'long', year: 'numeric', timeZone: 'Asia/Bangkok' });
+  }
+  document.querySelectorAll<HTMLButtonElement>('.priv-chips .chip').forEach((b) => {
+    b.addEventListener('click', () => {
+      document.querySelectorAll('.priv-chips .chip').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      const cat = b.dataset.cat;
+      live().forEach((c) => { c.hidden = !!cat && c.dataset.cat !== cat; });
+    });
+  });
+</script>
