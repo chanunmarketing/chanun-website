@@ -7,7 +7,7 @@ import ServiceCard from '../components/ServiceCard.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import site from '../data/site.json';
 import home from '../data/home.json';
-import { type Lang, href, pick, ui } from '../lib/i18n';
+import { type Lang, href, pick, priceLabel, ui } from '../lib/i18n';
 import { md } from '../lib/md';
 import { getArticles, getServices, getDoctors, getMuses, getCases, refToId, museName, treatmentName } from '../lib/data';
 
@@ -17,6 +17,15 @@ const t = ui[lang];
 const services = await getServices();
 const featuredAll = services.filter((s) => s.data.featured);
 const featured = (featuredAll.length ? featuredAll : services).slice(0, 4);
+// The Atelier Edit: one lead program + up to three picks, chosen in the CMS.
+const hx = home as any;
+const byRef = (r: string) => services.find((s) => s.id === refToId(r));
+const editLead = hx.edit_show === false ? undefined : (hx.edit_lead ? byRef(hx.edit_lead) : undefined);
+const pickRefs = (hx.edit_picks ?? []).map(byRef).filter(Boolean);
+const editPicks = (pickRefs.length ? pickRefs : featured).filter((s: any) => s.id !== editLead?.id).slice(0, 3);
+const showEdit = hx.edit_show !== false && (editLead || editPicks.length);
+const firstPrice = (d: any) => d.price_from || d.prices?.find((p: any) => p.price)?.price || '';
+const priceText = (d: any) => { const f = firstPrice(d); return f ? `${t.from} ${priceLabel(f, lang)}` : t.askPrice; };
 const articles = (await getArticles()).slice(0, 3);
 const videoUrl = home.featured_video || articles.find((a) => a.data.youtube)?.data.youtube || '';
 const doctor = (await getDoctors())[0];
@@ -67,6 +76,50 @@ const jsonld = {
     </div>
     <GoogleRating lang={lang} tone="light" class="hero-rating" />
   </section>
+
+  {showEdit && (
+    <section class="edit" aria-labelledby="edit-title">
+      <div class="wrap">
+        <p class="edit-kicker">The Atelier Edit</p>
+        <h2 id="edit-title" class="edit-title">{pick(hx, 'edit_title', lang)}</h2>
+        <div class={`edit-grid ${editLead ? '' : 'no-lead'}`}>
+          {editLead && (
+            <a class="edit-lead" href={href(lang, `/services/${editLead.id}/`)}>
+              <div class="edit-lead-media"><Img src={editLead.data.image} alt={editLead.data.name_en} ratio="4 / 5" sizes="(max-width: 700px) 100vw, 30vw" /></div>
+              <div class="edit-lead-body">
+                {pick(hx, 'edit_lead_label', lang) && <p class="edit-label">{pick(hx, 'edit_lead_label', lang)}</p>}
+                <h3 class="edit-lead-name">{editLead.data.name_en}</h3>
+                {lang === 'th' && editLead.data.name_th && <p class="edit-lead-th">{editLead.data.name_th}</p>}
+                <p class="edit-lead-text">{pick(hx, 'edit_lead_text', lang) || pick(editLead.data as any, 'summary', lang)}</p>
+                <p class="edit-price">{priceText(editLead.data)}</p>
+                <span class="btn btn-solid btn-sm edit-cta">{lang === 'th' ? 'ดูรายละเอียด' : 'View details'}</span>
+              </div>
+            </a>
+          )}
+          {editPicks.length > 0 && (
+            <div class="edit-picks">
+              <p class="edit-label">{pick(hx, 'edit_picks_label', lang)}</p>
+              <ul>
+                {editPicks.map((s: any) => (
+                  <li>
+                    <a class="edit-pick" href={href(lang, `/services/${s.id}/`)}>
+                      <div class="edit-pick-media"><Img src={s.data.image} alt={s.data.name_en} ratio="4 / 5" sizes="120px" /></div>
+                      <div>
+                        <h3 class="edit-pick-name">{s.data.name_en}</h3>
+                        {lang === 'th' && s.data.name_th && <p class="edit-pick-th">{s.data.name_th}</p>}
+                        <p class="edit-pick-price">{priceText(s.data)}</p>
+                      </div>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+              <a class="edit-all" href={href(lang, '/services/')}>{t.allServices} →</a>
+            </div>
+          )}
+        </div>
+      </div>
+    </section>
+  )}
 
   <section class="welcome sand">
     <div class="wrap">
@@ -142,17 +195,6 @@ const jsonld = {
     </figure>
   )}
 
-  <section class="section">
-    <div class="wrap">
-      <h2 class="h-center">{lang === 'th' ? 'โปรแกรมจาก Atelier' : 'From the Atelier'}</h2>
-      <div class="programs">
-        {featured.map((s) => <ServiceCard s={s} lang={lang} />)}
-      </div>
-      <div class="actions center">
-        <a class="btn btn-ghost" href={href(lang, '/services/')}>{t.allServices}</a>
-      </div>
-    </div>
-  </section>
 
   {muses.length > 0 && (
     <section class="section sand home-muses">
