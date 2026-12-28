@@ -8,11 +8,37 @@ summary_th: "Re2O เป็นเมทริกซ์ผิว (ECM) ที่�
 summary_en: "Re2O is a dermal matrix (ECM) with the cells removed, made mostly of collagen and elastin. Injected into the dermis, it adds skin structure directly. Dr. PP mixes it with non-cross-linked hyaluronic acid in every case and chooses the points and depth for your skin, so it gradually looks firmer, smoother and better hydrated."
 price_from: "16900"
 prices:
-  - item_th: Program Re2O Korea ECM Booster · 1 กล่อง (150 mg)
-    item_en: Program Re2O Korea ECM Booster · 1 box (150 mg)
+  - item_th: Program Re2O Korea ECM Booster
+    item_en: Program Re2O Korea ECM Booster
     price: "16900"
-    note_th: รวมไฮยาลูรอนิกแบบไม่เชื่อมโมเลกุลที่คุณหมอผสมให้ทุกเคส แนะนำ 3 ครั้ง ห่างกันประมาณ 4 สัปดาห์
-    note_en: Includes the non-cross-linked hyaluronic acid Dr. PP mixes in every case; 3 sessions about 4 weeks apart are recommended
+    note_th: |-
+      Re2O 1 กล่อง (150 mg) + Italy HYA 2 c.c.
+      Italy HYA คือไฮยาลูรอนิกแบบไม่เชื่อมโมเลกุลที่คุณหมอผสมกับ Re2O ทุกเคส แนะนำ 3 ครั้ง ห่างกันประมาณ 4 สัปดาห์
+    note_en: |-
+      Re2O 1 box (150 mg) + Italy HYA 2 c.c.
+      Italy HYA is the non-cross-linked hyaluronic acid Dr. PP mixes with Re2O in every case. 3 sessions about 4 weeks apart are recommended.
+  - item_th: Program Re2O + Italy HYA 4 c.c.
+    item_en: Program Re2O + Italy HYA 4 c.c.
+    price: "18900"
+    note_th: |-
+      Re2O 1 กล่อง (150 mg) + Italy HYA 4 c.c.
+      สำหรับผิวที่แห้งมาก หรืออยากได้ความชุ่มชื้นมากขึ้น
+    note_en: |-
+      Re2O 1 box (150 mg) + Italy HYA 4 c.c.
+      For very dry skin, or extra hydration
+  - item_th: Program Re2O Full Atelier Set
+    item_en: Program Re2O Full Atelier Set
+    price: "23900"
+    note_th: |-
+      · Re2O 1 กล่อง (150 mg) + Italy HYA 4 c.c.
+      · Program Vitaran PN2% 2 c.c.
+      · Program Definisse Italy Hydrobooster 1 c.c.
+      · Program Vera Skin 2 c.c. คุณหมอเลือกสูตร Bright, Glow หรือ Plump ตามผิว
+    note_en: |-
+      · Re2O 1 box (150 mg) + Italy HYA 4 c.c.
+      · Program Vitaran PN2% 2 c.c.
+      · Program Definisse Italy Hydrobooster 1 c.c.
+      · Program Vera Skin 2 c.c., in the Bright, Glow or Plump formula chosen for your skin
 suits_th: ผิวบาง ผิวแห้งขาดน้ำ ผิวเริ่มหย่อนและไม่แน่นเหมือนเดิม รูขุมขนกว้าง ผิวไม่เรียบ ริ้วรอยเล็กๆ และคนที่อยากดูแลคุณภาพผิวแบบเป็นธรรมชาติโดยไม่เปลี่ยนรูปหน้า
 suits_en: Thin or dehydrated skin, skin that is starting to loosen, enlarged pores, uneven texture and fine lines, and anyone who wants better skin quality without changing the shape of their face.
 seo_title_th: "Re2O รีทูโอ สกินบูสเตอร์ ECM เติมโครงสร้างผิว สุขุมวิท 61"
@@ -22,6 +48,20 @@ faq:
     a_th: "Re2O (รีทูโอ) หรือ Elravie Re2O จากเกาหลีใต้ ทำจากชั้นหนังแท้ของผิวหนังที่ได้รับบริจาค นำมาขจัดเซลล์และไขมันออกจนเหลือแต่โครงสร้างนอกเซลล์ (ECM) แล้วบดเป็นผงละเอียด ส่วนใหญ่เป็นคอลลาเจน มีอีลาสตินและสารในกลุ่ม GAGs ร่วมด้วย ในเกาหลีจัดเป็นผลิตภัณฑ์เนื้อเยื่อมนุษย์ ผลิตโดย L&C Bio ในไทยนำเข้าโดย ParagonCare เลข อย. 69-2-1-2-0009146"
     q_en: "What is Re2O and what is it made from?"
     a_en: "Re2O (Elravie Re2O) from South Korea is made from the dermis of donated human skin. The cells and fat are removed, leaving the extracellular matrix (ECM), which is then milled into a fine powder. It is mostly collagen, with elastin and GAGs. In Korea it is classed as a human tissue product, made by L&C Bio. In Thailand it is imported by ParagonCare, Thai FDA no. 69-2-1-2-0009146."
+  - q_th: "ควรเลือกชุดไหนดี"
+    a_th: |-
+      คุณหมอจะประเมินผิวก่อนแล้วแนะนำ โดยทั่วไป
+
+      - **Program Re2O Korea ECM Booster** (Italy HYA 2 c.c.) เหมาะกับคนที่เริ่มทำ Re2O ครั้งแรก และอยากดูแลโครงสร้างผิวเป็นหลัก
+      - **Program Re2O + Italy HYA 4 c.c.** เหมาะกับผิวที่แห้งมาก หรืออยากได้ความชุ่มชื้นมากขึ้นในครั้งเดียวกัน
+      - **Program Re2O Full Atelier Set** เหมาะกับคนที่อยากดูแลหลายเรื่องในนัดเดียว PN ช่วยฟื้นคุณภาพผิว Hydrobooster ช่วยให้ผิวชั้นบนอุ้มน้ำ และ Vera Skin คุณหมอเลือกสูตรตามสิ่งที่ผิวต้องการ
+    q_en: "Which option should I choose?"
+    a_en: |-
+      The doctor assesses your skin first and recommends one. As a rule:
+
+      - **Program Re2O Korea ECM Booster** (Italy HYA 2 c.c.) suits a first Re2O treatment, focused on skin structure.
+      - **Program Re2O + Italy HYA 4 c.c.** suits very dry skin, or anyone who wants more hydration in the same visit.
+      - **Program Re2O Full Atelier Set** suits anyone who wants to address several things in one visit: PN for skin quality, Hydrobooster to help the upper skin hold water, and Vera Skin in the formula your skin needs.
   - q_th: "Re2O ต่างจากสกินบูสเตอร์ตัวอื่นอย่างไร"
     a_th: "สกินบูสเตอร์ส่วนใหญ่ใช้ไฮยาลูรอนิก PN หรือ PCL ไปช่วยอุ้มน้ำหรือกระตุ้นให้ผิวสร้างคอลลาเจนเอง Re2O ใช้วิธีเติมวัสดุโครงสร้างผิวเข้าไปโดยตรง คือคอลลาเจนและอีลาสตินจากเมทริกซ์ผิว เหมาะกับผิวที่บางหรือโครงสร้างเริ่มหลวม และใช้ร่วมกับตัวอื่นในแผนเดียวกันได้ คุณหมอจะช่วยเลือกให้"
     q_en: "How is Re2O different from other skin boosters?"
