@@ -49,6 +49,8 @@ const services = defineCollection({
     youtube: str,
     body_en: str,
     featured: bool(false),
+    privilege_order: z.number().nullish().transform((v) => v ?? 99),
+    privilege_image: str,
     order: z.number().nullish().transform((v) => v ?? 99),
     prep_type: str,
     authentic: bool(false),

@@ -55,6 +55,7 @@ faq:
 avoid_th: "ตั้งครรภ์หรือให้นมบุตร แพ้ปลาหรืออาหารทะเล (PN สกัดจาก DNA ของปลาแซลมอน) มีโรคเลือดหรือเกล็ดเลือดต่ำ ทานยาละลายลิ่มเลือดหรือยาต้านเกล็ดเลือด (แจ้งคุณหมอก่อน) มีไข้หรือติดเชื้อในร่างกาย มีแผล การติดเชื้อ หรือโรคผิวหนังที่กำลังกำเริบบนหนังศีรษะ กำลังรักษามะเร็งหรือรับเคมีบำบัด และโรคภูมิคุ้มกันที่กำลังกำเริบ"
 avoid_en: "Pregnancy or breastfeeding; allergy to fish or seafood (PN is derived from salmon DNA); blood disorders or low platelets; blood thinners or antiplatelet drugs (please tell the doctor first); fever or an active infection; wounds, infection or an active skin condition on the scalp; current cancer treatment or chemotherapy; an active autoimmune flare."
 featured: false
+privilege_order: 12
 order: 1
 prep_type: "prp"
 published: true

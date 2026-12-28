@@ -49,6 +49,7 @@ faq:
 avoid_th: ตั้งครรภ์หรือให้นมบุตร มีแผลเปิด สิวอักเสบ ผื่นหรือโรคผิวหนังที่กำลังกำเริบ หรือการติดเชื้อบริเวณที่จะทำ มีโลหะ ใส่เครื่องกระตุ้นหัวใจ หรืออุปกรณ์อิเล็กทรอนิกส์ฝังในร่างกาย ผิวหย่อนคล้อยมากจนการผ่าตัดเหมาะกว่า และควรแจ้งคุณหมอก่อนถ้ามีประวัติแผลเป็นนูนหรือคีลอยด์ แผลหายช้า หรือสูบบุหรี่จัด
 avoid_en: Pregnancy or breastfeeding; an open wound, inflamed acne, a flaring skin condition or infection in the area; metal, a pacemaker or other implanted electronic device; skin laxity so advanced that surgery is the better option. Please tell the doctor first if you have a history of raised or keloid scars, slow wound healing, or are a heavy smoker.
 featured: true
+privilege_order: 1
 order: 1
 prep_type: "device"
 published: true

@@ -23,7 +23,8 @@ const lineUrl = site.line_url;
 // Course Privilege rows already written on each program page.
 const courses = services
   .map((s) => ({ s, rows: (s.data.prices ?? []).filter((r: any) => /Course Privilege/i.test(r.item_th || r.item_en || '') && r.price) }))
-  .filter((x) => x.rows.length);
+  .filter((x) => x.rows.length)
+  .sort((a, b) => a.s.data.privilege_order - b.s.data.privilege_order);
 const courseCats = (cats as any).categories.map((c: any) => c.id).filter((id: string) => courses.some((x) => x.s.data.category === id));
 const title = 'The Atelier Privileges';
 const intro = th
@@ -102,7 +103,7 @@ const intro = th
           {courses.map(({ s, rows }) => (
             <li class="priv-course" data-cat={s.data.category}>
               <a class="priv-course-media" href={href(lang, `/services/${s.id}/`)} tabindex="-1" aria-hidden="true">
-                <Img src={s.data.image} alt="" ratio="4 / 5" sizes="140px" />
+                <Img src={s.data.privilege_image || s.data.image} alt="" ratio="4 / 5" sizes="140px" />
               </a>
               <div class="priv-course-body">
                 <p class="priv-cat">{catName(s.data.category)}</p>

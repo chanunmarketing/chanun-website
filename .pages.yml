@@ -196,6 +196,13 @@ content:
         label: แสดงในหน้าแรก
         type: boolean
         default: false
+      - name: privilege_order
+        label: "ลำดับในหน้า Privileges (ราคาคอร์ส)"
+        description: "เลขน้อยขึ้นก่อน ใช้ดันโปรแกรมที่อยากให้คนไข้เห็นก่อน ไม่ใส่ = ท้ายสุด"
+        type: number
+      - name: privilege_image
+        label: "รูปในหน้า Privileges (แนวตั้ง 4:5) ไม่ใส่ = ใช้รูปหลักของโปรแกรม"
+        type: image
       - name: order
         label: ลำดับ
         description: เลขน้อยขึ้นก่อน

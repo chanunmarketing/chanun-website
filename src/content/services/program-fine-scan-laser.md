@@ -56,6 +56,7 @@ faq:
 avoid_th: ตั้งครรภ์ ผิวไหม้แดดหรือเพิ่งตากแดดจัด มีการติดเชื้อ สิวอักเสบมาก หรือเริมบริเวณที่จะทำ มีแนวโน้มเกิดแผลเป็นนูนหรือคีลอยด์ โรคด่างขาวหรือโรคผิวหนังที่กำเริบอยู่ และควรแจ้งคุณหมอก่อนถ้าเป็นเริมบ่อย เป็นฝ้า ทานยารักษาสิวชนิดรับประทานกลุ่มวิตามินเอ ยาที่ทำให้ผิวไวต่อแสง หรือเพิ่งทำเลเซอร์ พีล หรือแว็กซ์ขนบริเวณนั้น
 avoid_en: Pregnancy; sunburn or recent strong sun exposure; infection, heavily inflamed acne or cold sores at the area; a tendency to raised or keloid scars; vitiligo or another active skin condition. Please tell the doctor first if you get cold sores often, have melasma, take oral vitamin-A acne medicine or drugs that make skin sensitive to light, or have recently had laser, a peel or waxing in the area.
 featured: false
+privilege_order: 8
 order: 3
 prep_type: "device"
 published: true

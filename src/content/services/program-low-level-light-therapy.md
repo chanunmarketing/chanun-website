@@ -42,6 +42,7 @@ faq:
 avoid_th: "แพ้แสงหรือมีโรคที่ไวต่อแสง ทานยาที่ทำให้ผิวไวต่อแสง (แจ้งคุณหมอก่อน) มีแผล การติดเชื้อ หรือรอยโรคที่ยังไม่ได้ตรวจบนหนังศีรษะ และตั้งครรภ์ (ควรปรึกษาคุณหมอก่อน)"
 avoid_en: "Light sensitivity or a light-sensitive condition; medicines that make skin sensitive to light (please tell the doctor first); wounds, infection or unexplained spots on the scalp; pregnancy (please ask the doctor first)."
 featured: false
+privilege_order: 13
 order: 3
 prep_type: "hair_light"
 published: true

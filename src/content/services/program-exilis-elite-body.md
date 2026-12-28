@@ -75,6 +75,7 @@ faq:
 avoid_th: ตั้งครรภ์ วางแผนตั้งครรภ์ หรือให้นมบุตร ใส่เครื่องกระตุ้นหัวใจหรืออุปกรณ์อิเล็กทรอนิกส์ฝังในร่างกาย มีโลหะฝังในบริเวณที่จะทำ (รวมถึงห่วงคุมกำเนิดชนิดโลหะ ถ้าทำหน้าท้อง ควรแจ้งคุณหมอ) มีแผล โรคผิวหนัง หรือการติดเชื้อบริเวณที่จะทำ ผิวรับความรู้สึกผิดปกติ เบาหวานที่ยังคุมไม่ได้ มะเร็ง ภาวะเลือดออกผิดปกติหรือความผิดปกติของเกล็ดเลือด และเพิ่งผ่าตัดบริเวณที่จะทำ
 avoid_en: Pregnancy, planning a pregnancy, or breastfeeding; a pacemaker or other implanted electronic device; metal implants in the area (tell the doctor about a metal IUD if the abdomen is being treated); a wound, skin disease or infection in the area; reduced skin sensation; poorly controlled diabetes; cancer; a bleeding or platelet disorder; recent surgery in the area.
 featured: false
+privilege_order: 11
 order: 1
 prep_type: "device"
 published: true
