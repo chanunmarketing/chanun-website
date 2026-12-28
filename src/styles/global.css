@@ -792,3 +792,23 @@ picture > source { display: none; }
 @media (max-width: 1000px) { .priv-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 640px) { .priv-grid, .priv-course-list { grid-template-columns: 1fr; } }
 .edit-priv { display: block; color: var(--accent-ink); margin-top: 0.5rem; }
+/* Course Privilege cards with program photo */
+.course-chips { margin: 1.2rem 0 0.4rem; }
+.priv-course-list { gap: clamp(16px, 2vw, 24px) clamp(20px, 2.6vw, 36px); }
+.priv-course-list > li.priv-course { display: grid; grid-template-columns: 118px minmax(0, 1fr); gap: clamp(16px, 2vw, 24px); align-items: start; background: var(--white); border: 0; border-radius: 8px; padding: clamp(14px, 1.6vw, 20px); box-shadow: 0 10px 26px -22px rgba(30, 35, 55, .45); }
+.priv-course[hidden] { display: none !important; }
+.priv-course-media { display: block; border-radius: 5px; overflow: hidden; }
+.priv-course-media .img { width: 100%; object-fit: cover; transition: transform .6s ease; }
+.priv-course:hover .priv-course-media .img { transform: scale(1.04); }
+.priv-course-body .priv-cat { margin-bottom: 0.25rem; }
+.priv-course-more { display: inline-block; margin-top: 0.6rem; font-size: 0.85rem; color: var(--accent-ink); text-underline-offset: 4px; }
+@media (max-width: 640px) { .priv-course-list > li.priv-course { grid-template-columns: 84px minmax(0, 1fr); } }
+@media (max-width: 640px) {
+  .priv-course-list > li.priv-course { grid-template-columns: 72px minmax(0, 1fr); column-gap: 14px; row-gap: 0; }
+  .priv-course-body { display: contents; }
+  .priv-course-media { grid-column: 1; grid-row: 1 / span 2; align-self: start; }
+  .priv-course-body .priv-cat { grid-column: 2; grid-row: 1; align-self: end; }
+  .priv-course-name { grid-column: 2; grid-row: 2; align-self: start; line-height: 1.35; }
+  .priv-course-body > ul, .priv-course-more { grid-column: 1 / -1; }
+  .priv-course-body > ul { margin-top: 0.9rem; }
+}

@@ -24,6 +24,7 @@ const lineUrl = site.line_url;
 const courses = services
   .map((s) => ({ s, rows: (s.data.prices ?? []).filter((r: any) => /Course Privilege/i.test(r.item_th || r.item_en || '') && r.price) }))
   .filter((x) => x.rows.length);
+const courseCats = (cats as any).categories.map((c: any) => c.id).filter((id: string) => courses.some((x) => x.s.data.category === id));
 const title = 'The Atelier Privileges';
 const intro = th
   ? 'สิทธิ์สำหรับคอร์สและชุดดูแลพิเศษของแต่ละเดือน ทุกชุดเริ่มจากคุณหมอประเมินก่อน แล้วปรับให้พอดีกับคุณ'
@@ -91,18 +92,31 @@ const intro = th
       <div class="wrap">
         <p class="priv-kicker">Course Privilege</p>
         <h2 class="h-section">{th ? 'ราคาคอร์สของแต่ละโปรแกรม' : 'Course prices by program'}</h2>
+        {courseCats.length > 1 && (
+          <div class="chips course-chips" role="group" aria-label={th ? 'เลือกหมวด' : 'Filter by category'}>
+            <button class="chip" type="button" data-cat="" aria-pressed="true">{th ? 'ทั้งหมด' : 'All'}</button>
+            {courseCats.map((c) => <button class="chip is-latin" type="button" data-cat={c} aria-pressed="false">{catName(c)}</button>)}
+          </div>
+        )}
         <ul class="priv-course-list">
           {courses.map(({ s, rows }) => (
-            <li>
-              <a class="priv-course-name" href={href(lang, `/services/${s.id}/`)}>{s.data.name_en}</a>
-              <ul>
-                {rows.map((r: any) => (
-                  <li class="priv-course-row">
-                    <span>{pick(r, 'item', lang)}{pick(r, 'note', lang) && <small>{pick(r, 'note', lang)}</small>}</span>
-                    <span class="priv-course-price">{priceLabel(r.price, lang)}</span>
-                  </li>
-                ))}
-              </ul>
+            <li class="priv-course" data-cat={s.data.category}>
+              <a class="priv-course-media" href={href(lang, `/services/${s.id}/`)} tabindex="-1" aria-hidden="true">
+                <Img src={s.data.image} alt="" ratio="4 / 5" sizes="140px" />
+              </a>
+              <div class="priv-course-body">
+                <p class="priv-cat">{catName(s.data.category)}</p>
+                <a class="priv-course-name" href={href(lang, `/services/${s.id}/`)}>{s.data.name_en}</a>
+                <ul>
+                  {rows.map((r: any) => (
+                    <li class="priv-course-row">
+                      <span>{pick(r, 'item', lang)}{pick(r, 'note', lang) && <small>{pick(r, 'note', lang)}</small>}</span>
+                      <span class="priv-course-price">{priceLabel(r.price, lang)}</span>
+                    </li>
+                  ))}
+                </ul>
+                <a class="priv-course-more" href={href(lang, `/services/${s.id}/`)}>{th ? 'ดูรายละเอียดโปรแกรม →' : 'Program details →'}</a>
+              </div>
             </li>
           ))}
         </ul>
@@ -147,6 +161,13 @@ const intro = th
       document.querySelectorAll('.priv-chips .chip').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
       const cat = b.dataset.cat;
       live().forEach((c) => { c.hidden = !!cat && c.dataset.cat !== cat; });
+    });
+  });
+  document.querySelectorAll<HTMLButtonElement>('.course-chips .chip').forEach((b) => {
+    b.addEventListener('click', () => {
+      document.querySelectorAll('.course-chips .chip').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      const cat = b.dataset.cat;
+      document.querySelectorAll<HTMLElement>('.priv-course').forEach((c) => { c.hidden = !!cat && c.dataset.cat !== cat; });
     });
   });
 </script>
