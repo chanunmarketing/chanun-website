@@ -52,7 +52,7 @@ With Dr. PP's technique, Ejal40 can be used under the eyes too, a technique that
 avoid_th: ตั้งครรภ์หรือให้นมบุตร แพ้ไฮยาลูรอนิกหรือกลีเซอรอล มีการติดเชื้อ สิวอักเสบ หรือเริมบริเวณที่จะฉีด มีแนวโน้มเกิดแผลเป็นนูน โรคภูมิคุ้มกันที่กำลังกำเริบ และควรแจ้งคุณหมอก่อนถ้าทานยาละลายลิ่มเลือดหรือยาต้านเกล็ดเลือด มีภาวะเลือดออกง่าย หรือเพิ่งทำเลเซอร์หรือพีลลึก
 avoid_en: Pregnancy or breastfeeding; allergy to hyaluronic acid or glycerol; infection, inflamed acne or cold sores at the area; a tendency to raised scars; an active autoimmune flare. Please tell the doctor first if you take blood thinners or antiplatelet drugs, bruise or bleed easily, or have recently had laser or a deep peel.
 featured: false
-privilege_order: 7
+privilege_order: 6
 order: 3
 prep_type: "injectable"
 authentic: true

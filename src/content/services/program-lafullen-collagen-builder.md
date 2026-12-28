@@ -72,7 +72,7 @@ faq:
 avoid_th: ตั้งครรภ์หรือให้นมบุตร แพ้ส่วนประกอบของฟิลเลอร์ หรือเคยแพ้รุนแรงจนช็อก มีการติดเชื้อ สิวอักเสบ หรือเริมบริเวณที่จะฉีด มีแนวโน้มเกิดแผลเป็นนูน โรคภูมิคุ้มกันที่ยังไม่สงบ เคยฉีดสารชนิดที่ร่างกายสลายไม่ได้ (เช่น ซิลิโคน) ในบริเวณนั้น และควรแจ้งคุณหมอก่อนถ้าทานยาละลายลิ่มเลือด ยาต้านเกล็ดเลือด ยาแก้ปวดกลุ่ม NSAIDs หรืออาหารเสริมอย่างกระเทียมหรือแปะก๊วย ทานยากดภูมิ แพ้หลายอย่าง เคยฉีดฟิลเลอร์ชนิดอื่นในจุดเดียวกัน หรือเพิ่งทำเลเซอร์หรือพีลลึก
 avoid_en: Pregnancy or breastfeeding; allergy to any filler ingredient, or a history of anaphylaxis; infection, inflamed acne or cold sores at the area; a tendency to raised scars; an active autoimmune condition; non-dissolvable fillers (such as silicone) previously injected in the area. Please tell the doctor first if you take blood thinners, antiplatelet drugs, NSAID painkillers or supplements such as garlic or ginkgo; take immunosuppressants; have multiple allergies; have had another filler in the same area; or have recently had laser or a deep peel.
 featured: false
-privilege_order: 10
+privilege_order: 9
 order: 5
 prep_type: "injectable"
 authentic: true

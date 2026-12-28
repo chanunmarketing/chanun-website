@@ -47,7 +47,7 @@ faq:
 avoid_th: ตั้งครรภ์หรือให้นมบุตร แพ้ปลาหรืออาหารทะเล (PN สกัดจาก DNA ของปลาแซลมอน) มีการติดเชื้อ สิวอักเสบ หรือเริมบริเวณที่จะฉีด โรคภูมิคุ้มกันที่กำลังกำเริบ และควรแจ้งคุณหมอก่อนถ้าทานยาละลายลิ่มเลือดหรือยาต้านเกล็ดเลือด มีภาวะเลือดออกง่าย หรือมีประวัติแผลเป็นนูน
 avoid_en: "Pregnancy or breastfeeding; allergy to fish or seafood (PN is derived from salmon DNA); infection, inflamed acne or cold sores at the area; an active autoimmune flare. Please tell the doctor first if you take blood thinners or antiplatelet drugs, bruise or bleed easily, or tend to form raised scars."
 featured: false
-privilege_order: 6
+privilege_order: 5
 order: 2
 prep_type: "injectable"
 authentic: true
