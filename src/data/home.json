@@ -16,7 +16,11 @@
   "edit_lead_text_en": "",
   "edit_picks_label_th": "คนไข้เลือกบ่อย",
   "edit_picks_label_en": "Most requested",
-  "edit_picks": [],
+  "edit_picks": [
+    "src/content/services/program-mono-rf-exilis-elite.md",
+    "src/content/services/program-hifu-u-one.md",
+    "src/content/services/program-vitaran-pn2.md"
+  ],
   "welcome_title_th": "ยินดีต้อนรับสู่ CHANUN",
   "welcome_title_en": "Welcome to CHANUN",
   "welcome_subtitle_th": "Atelier of Longevity ดูแลคุณแบบ couture จากภายในสู่ภายนอก",
