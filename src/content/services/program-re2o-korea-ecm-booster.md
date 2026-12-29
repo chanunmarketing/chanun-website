@@ -84,6 +84,16 @@ featured: false
 order: 4
 prep_type: "injectable"
 authentic: true
+notes:
+  - image: /uploads/note-re2o-1-what-is.jpg
+    caption_th: "Re2O คืออะไร: skin booster ที่ทำจากชั้นหนังแท้ของผู้บริจาคซึ่งขจัดเซลล์ออกแล้ว เหลือโครงสร้าง ECM ตามธรรมชาติ ช่วยเป็นโครงให้ผิวสร้างคอลลาเจนและอีลาสตินต่อ"
+    caption_en: "What is Re2O: a skin booster made from donated dermis with the cells removed, leaving the skin's natural ECM structure as a scaffold for new collagen and elastin."
+  - image: /uploads/note-re2o-2-why.jpg
+    caption_th: "ทำไมต้อง Re2O: คงโครงสร้างเส้นใยคอลลาเจนตามธรรมชาติของผิวไว้ ผู้ผลิตระบุว่ามีองค์ประกอบ ECM เช่น คอลลาเจน อีลาสติน ไฟโบรเนกติน ลามินิน และ growth factor"
+    caption_en: "Why Re2O: it keeps the skin's natural collagen fibre structure. The maker lists ECM components such as collagen, elastin, fibronectin, laminin and growth factors."
+  - image: /uploads/note-re2o-3-skin-type.jpg
+    caption_th: "Re2O เหมาะกับผิวแบบไหน: ผิวไม่เรียบ รูขุมขนกว้าง ผิวขาดความยืดหยุ่น ริ้วรอยตื้น และผิวบางที่ความหนาแน่นลดลง คุณหมอประเมินผิวก่อนทุกครั้ง"
+    caption_en: "Who Re2O suits: uneven texture, enlarged pores, loss of elasticity, fine lines and thinning skin. The doctor assesses your skin first."
 published: true
 body_en: |
   **About Re2O**
