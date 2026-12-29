@@ -182,6 +182,15 @@ content:
           - { name: a_th, label: คำตอบ (TH), type: text }
           - { name: q_en, label: คำถาม (EN), type: string }
           - { name: a_en, label: คำตอบ (EN), type: text }
+      - name: notes
+        label: "The Atelier Notes · บันทึกจากคุณหมอ (ใบความรู้/อินโฟกราฟิก)"
+        description: "ภาพแนวตั้ง 4:5 เช่น 1080 × 1350 px ขึ้นในหน้านี้ และรวมไว้ใน Journal อัตโนมัติ เขียนคำบรรยายเป็นตัวหนังสือด้วย เพราะ Google อ่านตัวหนังสือในภาพไม่ได้"
+        type: object
+        list: true
+        fields:
+          - { name: image, label: ภาพ, type: image }
+          - { name: caption_th, label: คำบรรยาย (TH) 1–2 ประโยค, type: text }
+          - { name: caption_en, label: คำบรรยาย (EN), type: text }
       - name: avoid_th
         label: ไม่ควรทำถ้า (TH)
         type: text

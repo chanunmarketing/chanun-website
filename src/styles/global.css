@@ -812,3 +812,19 @@ picture > source { display: none; }
   .priv-course-body > ul, .priv-course-more { grid-column: 1 / -1; }
   .priv-course-body > ul { margin-top: 0.9rem; }
 }
+
+/* The Atelier Notes */
+.notes-kicker { font-family: var(--f-display); letter-spacing: 0.18em; text-transform: uppercase; font-size: 0.72rem; color: var(--accent-ink); margin: 0 0 0.35rem; }
+.notes-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 2.4vw, 28px); margin-top: 1rem; }
+.notes-grid-wide { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 1.5rem; }
+.note { margin: 0; }
+.note-img { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; border-radius: 6px; overflow: hidden; box-shadow: 0 12px 30px -22px rgba(30, 35, 55, .5); }
+.note-img .img { width: 100%; object-fit: cover; transition: transform .6s ease; }
+.note-img:hover .img { transform: scale(1.02); }
+.note figcaption { font-size: 0.9rem; line-height: 1.7; color: var(--muted); margin-top: 0.7rem; }
+.note-prog { display: block; font-family: var(--f-display); color: var(--text); text-decoration: none; margin-bottom: 0.2rem; }
+.note-prog:hover { color: var(--accent-ink); }
+.notes-journal-intro { margin-top: 0; }
+.notes-journal[hidden], .journal-all[hidden] { display: none; }
+@media (max-width: 1000px) { .notes-grid-wide { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .notes-grid, .notes-grid-wide { grid-template-columns: 1fr; } }

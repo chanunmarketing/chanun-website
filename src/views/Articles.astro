@@ -2,12 +2,18 @@
 import Base from '../layouts/Base.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import { type Lang, ui } from '../lib/i18n';
-import { getArticles } from '../lib/data';
+import { getArticles, getServices } from '../lib/data';
+import Img from '../components/Img.astro';
+import Lightbox from '../components/Lightbox.astro';
+import { href, pick } from '../lib/i18n';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = ui[lang];
 const articles = await getArticles();
+const notes = (await getServices()).flatMap((s) => s.data.notes.map((n: any) => ({ s, n })));
 const types = ['all', 'article', 'news', 'video'].filter((ty) => ty === 'all' || articles.some((a) => a.data.type === ty));
+if (notes.length) types.push('notes');
+const typeLabel = (ty: string) => ty === 'notes' ? 'The Atelier Notes' : (t.type as any)[ty];
 const intro = lang === 'th'
   ? 'บันทึกเรื่องผิวและ longevity จากงานวิจัยที่คุณหมอปิงปองอ่าน แล้วเล่าให้เข้าใจได้ในไม่กี่นาที พร้อมคลิปจาก Just Talk With Dr.PP'
   : 'Notes on skin and longevity from the research Dr. PP reads, told in a few minutes, with episodes from Just Talk With Dr.PP.';
@@ -20,7 +26,7 @@ const intro = lang === 'th'
       {types.length > 2 && (
         <div class="chips" role="group" aria-label={t.journalTitle}>
           {types.map((ty, i) => (
-            <button type="button" class="chip" data-filter={ty} aria-pressed={i === 0 ? 'true' : 'false'}>{(t.type as any)[ty]}</button>
+            <button type="button" class="chip" data-filter={ty} aria-pressed={i === 0 ? 'true' : 'false'}>{typeLabel(ty)}</button>
           ))}
         </div>
       )}
@@ -30,6 +36,25 @@ const intro = lang === 'th'
     <div class="journal journal-all">
       {articles.map((a) => <ArticleCard a={a} lang={lang} />)}
     </div>
+    {notes.length > 0 && (
+      <div class="notes-journal" hidden>
+        <p class="lede notes-journal-intro">{lang === 'th' ? 'บันทึกจากคุณหมอ ใบความรู้ที่สรุปเรื่องยากให้เข้าใจในภาพเดียว กดภาพเพื่อดูขยาย และไปที่หน้าโปรแกรมนั้น' : 'Notes from the doctor: one-page visual guides. Tap to enlarge and go to the program.'}</p>
+        <div class="notes-grid notes-grid-wide">
+          {notes.map(({ s, n }) => {
+            const cap = pick(n, 'caption', lang);
+            const link = href(lang, `/services/${s.id}/#notes`);
+            return (
+              <figure class="note">
+                <button class="note-img" type="button" data-lightbox={n.image} data-caption={cap} data-link={link} data-link-label={lang === 'th' ? `ดู ${s.data.name_en} →` : `See ${s.data.name_en} →`} aria-label={cap || s.data.name_en}>
+                  <Img src={n.image} alt={cap || s.data.name_en} ratio="4 / 5" sizes="(max-width: 700px) 100vw, 33vw" />
+                </button>
+                <figcaption><a class="note-prog" href={link}>{s.data.name_en}</a>{cap && <span>{cap}</span>}</figcaption>
+              </figure>
+            );
+          })}
+        </div>
+      </div>
+    )}
     <p class="empty" hidden>{t.noArticles}</p>
   </div></div>
   <script>
@@ -39,6 +64,10 @@ const intro = lang === 'th'
     chips.forEach((c) => c.addEventListener('click', () => {
       const f = c.dataset.filter;
       chips.forEach((x) => x.setAttribute('aria-pressed', String(x === c)));
+      const nj = document.querySelector<HTMLElement>('.notes-journal');
+      const grid = document.querySelector<HTMLElement>('.journal-all');
+      if (nj && grid) { nj.hidden = f !== 'notes'; grid.hidden = f === 'notes'; }
+      if (f === 'notes') { if (empty) empty.hidden = true; return; }
       let shown = 0;
       cards.forEach((card) => {
         const ok = f === 'all' || card.dataset.type === f;
@@ -48,4 +77,5 @@ const intro = lang === 'th'
       if (empty) empty.hidden = shown > 0;
     }));
   </script>
+  <Lightbox />
 </Base>

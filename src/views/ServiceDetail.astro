@@ -5,6 +5,7 @@ import YouTube from '../components/YouTube.astro';
 import site from '../data/site.json';
 import { type Lang, href, pick, priceLabel, ui, lineMessageUrl } from '../lib/i18n';
 import ServiceCard from '../components/ServiceCard.astro';
+import Lightbox from '../components/Lightbox.astro';
 import prep from '../data/prep.json';
 import { md } from '../lib/md';
 import { catName, getCases, getServices, refToId } from '../lib/data';
@@ -42,6 +43,7 @@ const toc = [
   (pick(d, 'suits', lang) || pick(d, 'avoid', lang)) && { id: 'suits', label: th ? 'เหมาะกับใคร' : 'Who it suits' },
   prepList.length > 0 && { id: 'prep', label: th ? 'เตรียมตัวก่อนทำ' : 'Before your visit' },
   body && { id: 'details', label: th ? 'รายละเอียด' : 'Details' },
+  d.notes.length > 0 && { id: 'notes', label: th ? 'บันทึกจากคุณหมอ' : 'The Atelier Notes' },
   faq.length > 0 && { id: 'faq', label: th ? 'คำถามที่พบบ่อย' : 'FAQ' },
   related.length > 0 && { id: 'cases', label: th ? 'เคสจริง' : 'Real cases' },
 ].filter(Boolean) as { id: string; label: string }[];
@@ -166,6 +168,25 @@ const fromPrice = d.price_from ? `${t.from} ${priceLabel(d.price_from, lang)}` :
       )}
 
       {body && <div class="prose anchor" id="details" set:html={md(body)} />}
+      {d.notes.length > 0 && (
+        <section class="atelier-notes mt anchor" id="notes">
+          <p class="notes-kicker">The Atelier Notes</p>
+          <h2 class="h-small">{th ? 'บันทึกจากคุณหมอ' : 'Notes from the doctor'}</h2>
+          <div class="notes-grid">
+            {d.notes.map((n: any) => {
+              const cap = pick(n, 'caption', lang);
+              return (
+                <figure class="note">
+                  <button class="note-img" type="button" data-lightbox={n.image} data-caption={cap} aria-label={cap || d.name_en}>
+                    <Img src={n.image} alt={cap || d.name_en} ratio="4 / 5" sizes="(max-width: 700px) 100vw, 360px" />
+                  </button>
+                  {cap && <figcaption>{cap}</figcaption>}
+                </figure>
+              );
+            })}
+          </div>
+        </section>
+      )}
       {faq.length > 0 && (
         <section class="faq mt anchor" id="faq">
           <h2 class="h-small">{faqTitle}</h2>
@@ -212,4 +233,5 @@ const fromPrice = d.price_from ? `${t.from} ${priceLabel(d.price_from, lang)}` :
       </div>
     </section>
   )}
+  <Lightbox />
 </Base>
