@@ -172,15 +172,17 @@ const fromPrice = d.price_from ? `${t.from} ${priceLabel(d.price_from, lang)}` :
         <section class="atelier-notes mt anchor" id="notes">
           <p class="notes-kicker">The Atelier Notes</p>
           <h2 class="h-small">{th ? 'บันทึกจากคุณหมอ' : 'Notes from the doctor'}</h2>
-          <div class="notes-grid">
-            {d.notes.map((n: any) => {
+          <p class="note-hint">{th ? `${d.notes.length} ภาพ · กดเพื่อดูเต็มจอและอ่านคำอธิบาย` : `${d.notes.length} notes · tap to view full size`}</p>
+          <div class="notes-strip">
+            {d.notes.map((n: any, i: number) => {
               const cap = pick(n, 'caption', lang);
+              const ttl = pick(n, 'title', lang) || (th ? `บันทึก ${i + 1}` : `Note ${i + 1}`);
               return (
                 <figure class="note">
-                  <button class="note-img" type="button" data-lightbox={n.image} data-caption={cap} aria-label={cap || d.name_en}>
-                    <Img src={n.image} alt={cap || d.name_en} ratio="4 / 5" sizes="(max-width: 700px) 100vw, 360px" />
+                  <button class="note-img" type="button" data-lightbox={n.image} data-lightbox-group="notes" data-title={ttl} data-caption={cap} aria-label={ttl}>
+                    <Img src={n.image} alt={`${ttl}${cap ? ' · ' + cap : ''}`} ratio="4 / 5" sizes="(max-width: 700px) 60vw, 200px" />
                   </button>
-                  {cap && <figcaption>{cap}</figcaption>}
+                  <figcaption><span class="note-title">{ttl}</span>{cap && <span class="sr-only">{cap}</span>}</figcaption>
                 </figure>
               );
             })}

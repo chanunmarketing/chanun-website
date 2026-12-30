@@ -49,7 +49,7 @@ const services = defineCollection({
     youtube: str,
     body_en: str,
     featured: bool(false),
-    notes: z.array(z.object({ image: z.string(), caption_th: str, caption_en: str })).nullish().transform((v) => v ?? []),
+    notes: z.array(z.object({ image: z.string(), title_th: str, title_en: str, caption_th: str, caption_en: str })).nullish().transform((v) => v ?? []),
     privilege_order: z.number().nullish().transform((v) => v ?? 99),
     privilege_image: str,
     order: z.number().nullish().transform((v) => v ?? 99),

@@ -45,10 +45,10 @@ const intro = lang === 'th'
             const link = href(lang, `/services/${s.id}/#notes`);
             return (
               <figure class="note">
-                <button class="note-img" type="button" data-lightbox={n.image} data-caption={cap} data-link={link} data-link-label={lang === 'th' ? `ดู ${s.data.name_en} →` : `See ${s.data.name_en} →`} aria-label={cap || s.data.name_en}>
+                <button class="note-img" type="button" data-lightbox={n.image} data-lightbox-group="journal-notes" data-title={pick(n, 'title', lang) || s.data.name_en} data-caption={cap} data-link={link} data-link-label={lang === 'th' ? `ดู ${s.data.name_en} →` : `See ${s.data.name_en} →`} aria-label={cap || s.data.name_en}>
                   <Img src={n.image} alt={cap || s.data.name_en} ratio="4 / 5" sizes="(max-width: 700px) 100vw, 33vw" />
                 </button>
-                <figcaption><a class="note-prog" href={link}>{s.data.name_en}</a>{cap && <span>{cap}</span>}</figcaption>
+                <figcaption><a class="note-prog" href={link}>{s.data.name_en}</a>{pick(n, 'title', lang) && <span class="note-title">{pick(n, 'title', lang)}</span>}</figcaption>
               </figure>
             );
           })}

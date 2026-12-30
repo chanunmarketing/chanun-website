@@ -189,7 +189,9 @@ content:
         list: true
         fields:
           - { name: image, label: ภาพ, type: image }
-          - { name: caption_th, label: คำบรรยาย (TH) 1–2 ประโยค, type: text }
+          - { name: title_th, label: "หัวข้อสั้น (TH) ใต้ภาพ เช่น Re2O คืออะไร", type: string }
+          - { name: title_en, label: หัวข้อสั้น (EN), type: string }
+          - { name: caption_th, label: คำบรรยาย (TH) 1–2 ประโยค แสดงตอนเปิดภาพเต็มจอ, type: text }
           - { name: caption_en, label: คำบรรยาย (EN), type: text }
       - name: avoid_th
         label: ไม่ควรทำถ้า (TH)
