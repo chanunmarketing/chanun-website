@@ -85,21 +85,46 @@ order: 4
 prep_type: "injectable"
 authentic: true
 notes:
-  - image: /uploads/note-re2o-1-what-is.jpg
-    title_th: Re2O คืออะไร
-    title_en: What is Re2O
-    caption_th: "Skin booster ที่ทำจากชั้นหนังแท้ของผู้บริจาคซึ่งขจัดเซลล์ออกแล้ว เหลือโครงสร้าง ECM ตามธรรมชาติ ช่วยเป็นโครงให้ผิวสร้างคอลลาเจนและอีลาสตินต่อ"
-    caption_en: "A skin booster made from donated dermis with the cells removed, leaving the skin's natural ECM structure as a scaffold for new collagen and elastin."
-  - image: /uploads/note-re2o-2-why.jpg
-    title_th: ทำไมต้อง Re2O
-    title_en: Why Re2O
-    caption_th: "คงโครงสร้างเส้นใยคอลลาเจนตามธรรมชาติของผิวไว้ ผู้ผลิตระบุว่ามีองค์ประกอบ ECM เช่น คอลลาเจน อีลาสติน ไฟโบรเนกติน ลามินิน และ growth factor"
-    caption_en: "It keeps the skin's natural collagen fibre structure. The maker lists ECM components such as collagen, elastin, fibronectin, laminin and growth factors."
+  - image: /uploads/note-re2o-aging.jpg
+    title_th: ทำไมผิวหย่อนคล้อยและเกิดริ้วรอย
+    title_en: Why skin sags and lines form
+    caption_th: "เมื่ออายุมากขึ้น ECM ในชั้นหนังแท้บางลงและเรียงตัวไม่เป็นระเบียบ คอลลาเจนลดลง อีลาสตินเสื่อมสภาพ Re2O ช่วยเสริมโครงสร้างนี้ด้วย hADM (ภาพวาดประกอบ)"
+    caption_en: "With age the dermal ECM thins and loses its order: less collagen, weaker elastin. Re2O supports this structure with hADM (illustration)."
+  - image: /uploads/note-re2o-hadm.jpg
+    title_th: hADM คืออะไร
+    title_en: What is hADM
+    caption_th: "ชั้นหนังแท้จากผู้บริจาคที่ผ่านการคัดกรอง เก็บในธนาคารเนื้อเยื่อ นำเซลล์ออก แล้วทำเป็นอนุภาคเล็กและฆ่าเชื้อก่อนใช้ ส่วนใหญ่เป็นคอลลาเจน มีอีลาสตินและ GAGs ร่วมด้วย"
+    caption_en: "Screened donor dermis, stored in a tissue bank, decellularised, micronised and sterilised. Mostly collagen, with elastin and GAGs."
+  - image: /uploads/note-re2o-scaffold.jpg
+    title_th: Bio-Scaffold ทำงานอย่างไร
+    title_en: How the bio-scaffold works
+    caption_th: "อนุภาค ECM เป็นโครงให้เซลล์ไฟโบรบลาสต์เข้ามาเกาะและสร้างคอลลาเจน ในห้องทดลองพบคอลลาเจนชนิด I, III และอีลาสตินเพิ่มขึ้น ข้อมูลในคนมาจากงานวิจัย 20 คน ติดตาม 20 สัปดาห์"
+    caption_en: "ECM particles give fibroblasts a scaffold to attach to and build collagen. In the lab, collagen I, III and elastin increased; human data come from one 20-person, 20-week study."
+  - image: /uploads/note-re2o-microscope.jpg
+    title_th: ภาพจริงจากงานวิจัย
+    title_en: Images from the study
+    caption_th: "ภาพจากงานวิจัย Lee และคณะ (IJMS 2026) ใต้กล้องอิเล็กตรอนยังเห็นลายเส้นใยคอลลาเจน 24 ชั่วโมงหลังฉีดในผิวหนังมนุษย์ที่ตัดออกมาทดลองวัสดุอยู่ในชั้นหนังแท้ และในหนูทดลองพบคอลลาเจนใหม่ที่ขอบวัสดุ ผลในห้องทดลองและสัตว์อาจไม่เหมือนในคน"
+    caption_en: "Images from Lee et al. (IJMS 2026): collagen fibre banding under electron microscopy, material sitting in the dermis of ex vivo human skin at 24 hours, and new collagen at its edge in rodents. Lab and animal results may differ in people."
+  - image: /uploads/note-re2o-density.jpg
+    title_th: ความหนาแน่นผิวใน 20 สัปดาห์
+    title_en: Skin density over 20 weeks
+    caption_th: "อาสาสมัคร 20 คน ฉีดคนละข้างบนใบหน้าเดียวกัน ข้าง Re2O + HA ความหนาแน่นผิวเพิ่ม 15.3% ที่สัปดาห์ 20 เทียบกับ 8.8% ในข้าง HA อย่างเดียว สัปดาห์ที่ 8 ยังไม่ต่างกันทางสถิติ"
+    caption_en: "20 volunteers, one product per side of the face. Skin density rose 15.3% at week 20 on the Re2O + HA side vs 8.8% with HA alone; week 8 was not statistically different."
+  - image: /uploads/note-re2o-booster-guide.jpg
+    title_th: เลือกสกินบูสเตอร์อย่างไร
+    title_en: Choosing a skin booster
+    caption_th: "เทียบ Re2O (hADM) กับ PN และ HA ว่าทำงานต่างกันอย่างไร และช่วยดูแลผิวแบบไหน คุณหมอประเมินผิวก่อน แล้วเลือกให้เหมาะกับแต่ละคน"
+    caption_en: "How Re2O (hADM), PN and HA boosters differ and which skin each suits. The doctor assesses your skin first, then chooses."
   - image: /uploads/note-re2o-3-skin-type.jpg
     title_th: เหมาะกับผิวแบบไหน
     title_en: Who it suits
     caption_th: "ผิวไม่เรียบ รูขุมขนกว้าง ผิวขาดความยืดหยุ่น ริ้วรอยตื้น และผิวบางที่ความหนาแน่นลดลง คุณหมอประเมินผิวก่อนทุกครั้ง"
     caption_en: "Uneven texture, enlarged pores, loss of elasticity, fine lines and thinning skin. The doctor assesses your skin first."
+  - image: /uploads/note-re2o-after.jpg
+    title_th: หลังทำผิวเป็นอย่างไร
+    title_en: After your treatment
+    caption_th: "วันแรกอาจแดง บวม หรือนูนเล็กน้อย มักลดลงใน 1–3 วัน รอยช้ำจางในราว 1 สัปดาห์ งดซาวน่าและออกกำลังหนัก 24–48 ชั่วโมง ถ้าปวดมากขึ้น ผิวซีดหรือคล้ำผิดปกติ ให้ติดต่อคลินิกทันที ถ้าตามัวให้ไปห้องฉุกเฉิน"
+    caption_en: "Redness, swelling or small bumps on day one usually settle in 1–3 days; bruising fades in about a week. Skip sauna and hard exercise for 24–48 hours. Call us at once for worsening pain or unusual skin colour; go to the ER for any change in vision."
 published: true
 body_en: |
   **About Re2O**
